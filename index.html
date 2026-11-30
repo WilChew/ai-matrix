@@ -153,17 +153,11 @@
 
 
     .app-wrapper {
-
       position: relative;
-
       z-index: 1;
-
-      max-width: 1180px;
-
+      max-width: 1400px;
       margin: 0 auto;
-
       padding: 0 20px 80px;
-
     }
 
 
@@ -4867,9 +4861,11 @@
       /* Hide redundant top segmented bar on mobile, bottom dock handles view switching */
 
       .mobile-layer-segment {
-
         display: none !important;
+      }
 
+      .nav-social-actions {
+        display: none !important;
       }
 
 
@@ -5804,6 +5800,174 @@
       transform: translateX(-50%) translateY(0);
       opacity: 1;
     }
+
+    /* ==========================================================================
+       Header Single-Row Responsive Layout (No Wrapping / No Overlap)
+       ========================================================================== */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(3, 8, 18, 0.92);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 10px 0;
+      margin-bottom: 24px;
+    }
+
+    .header-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: nowrap;
+    }
+
+    .brand-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: nowrap;
+      min-width: 0;
+      flex: 1;
+      justify-content: flex-end;
+    }
+
+    .jump-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      white-space: nowrap;
+      padding: 2px 0;
+    }
+    .jump-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-pill {
+      color: var(--text-sub);
+      text-decoration: none;
+      background: transparent;
+      font-family: inherit;
+      cursor: pointer;
+      white-space: nowrap;
+      font-size: 0.77rem;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: all 0.2s var(--ease-smooth);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .nav-pill:hover, .nav-pill.active {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+
+    .nav-pill-agent {
+      border-color: rgba(0, 229, 255, 0.35);
+      background: rgba(0, 229, 255, 0.08);
+      color: #e0f2fe;
+    }
+    .nav-pill-agent:hover, .nav-pill-agent.active {
+      background: rgba(0, 229, 255, 0.18);
+      border-color: var(--neon-cyan);
+      color: #ffffff;
+      box-shadow: 0 0 12px rgba(0, 229, 255, 0.28);
+    }
+
+    .nav-social-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .nav-share-btn, .nav-star-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 28px;
+      padding: 0 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      flex-shrink: 0;
+    }
+    .nav-share-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--text-secondary);
+    }
+    .nav-share-btn:hover {
+      background: rgba(0, 229, 255, 0.12);
+      border-color: rgba(0, 229, 255, 0.35);
+      color: var(--accent-cyan);
+      transform: translateY(-1px);
+    }
+    .nav-star-pill {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.15), rgba(245, 158, 11, 0.25));
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      color: #fef3c7;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.15);
+    }
+    .nav-star-pill:hover {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.25), rgba(245, 158, 11, 0.4));
+      border-color: rgba(251, 191, 36, 0.7);
+      color: #fff;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 999px;
+      padding: 2px;
+      flex-shrink: 0;
+    }
+    .lang-switcher .lang-btn {
+      padding: 3px 9px;
+      font-size: 11px;
+      font-weight: 600;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .lang-switcher .lang-btn.active {
+      background: var(--neon-cyan);
+      color: #030812;
+      font-weight: 700;
+    }
 </style>
 
 </head>
@@ -6029,90 +6193,56 @@
     <!-- Sticky Header with Bilingual Toggle -->
 
     <header class="sticky-header">
-
       <div class="header-inner">
-
         <!-- Brand Title -->
-
         <a href="#" class="brand-title-wrap">
-
           <div class="brand-badge">AI</div>
-
           <span class="brand-text">Frontier Matrix</span>
-
         </a>
 
-
-
         <!-- Mobile Segmented Layer Control -->
-
         <div class="mobile-layer-segment" role="tablist" aria-label="View Layer">
-
           <button type="button" class="segment-btn active" data-seg="models" onclick="switchLayer('models')">
-
             <span class="seg-icon">🌐</span> <span data-i18n="segModels">Models</span>
-
           </button>
-
           <button type="button" class="segment-btn" data-seg="agents" onclick="switchLayer('agents')">
-
             <span class="seg-icon">🤖</span> <span data-i18n="segAgents">AI Agents</span>
-
           </button>
-
         </div>
 
-
-
-        <!-- Desktop Quick Navigation & Language Toggle -->
-
+        <!-- Desktop Quick Navigation, Social Actions & Language Toggle -->
         <div class="header-right">
-
           <nav class="jump-nav" aria-label="Quick jump to model section">
-      <div class="jump-nav-inner">
-        <a href="#sec-timeline" class="nav-pill active" data-layer="models" aria-current="page"><span class="icon">⏳</span><span data-i18n="navTimeline">Timeline</span></a>
-        <a href="#sec-gemini" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-gemini"/></svg><span>Gemini</span></a>
-        <a href="#sec-chatgpt" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-openai"/></svg><span>ChatGPT</span></a>
-        <a href="#sec-claude" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-claude"/></svg><span>Claude</span></a>
-        <a href="#sec-copilot" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-copilot"/></svg><span>Copilot</span></a>
-        <a href="#sec-grok" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-grok"/></svg><span>Grok</span></a>
-        <a href="#sec-deepseek" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-deepseek"/></svg><span>DeepSeek</span></a>
-        <a href="#sec-bytedance" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-bytedance"/></svg><span>ByteDance</span></a>
-        <button type="button" class="nav-pill nav-pill-agent" data-layer="agents" onclick="switchLayer('agents')"><span class="icon">🤖</span><span data-i18n="dockAgents">AI Agents</span></button>
-        <div class="lang-switch-wrap">
-          <button type="button" class="lang-btn" data-lang="zh" onclick="setLanguage('zh')">中文</button>
-          <button type="button" class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
-        </div>
-        <div class="nav-social-actions">
-          <button type="button" class="nav-share-btn" onclick="shareMatrix()" title="Share AI Frontier Matrix">
-            <span class="icon">🔗</span>
-            <span class="btn-label" data-i18n="shareBtn">Share</span>
-          </button>
-          <a href="https://github.com/WilChew/ai-matrix" target="_blank" rel="noopener noreferrer" class="nav-star-pill" title="Star on GitHub">
-            <svg class="brand-svg-sm" aria-hidden="true" style="width:13px;height:13px;fill:currentColor;"><use href="#logo-github"/></svg>
-            <span class="btn-label">Star</span>
-            <span class="star-icon">⭐</span>
-          </a>
-        </div>
-      </div>
-    </nav>
+            <a href="#sec-timeline" class="nav-pill active" data-layer="models" aria-current="page"><span class="icon">⏳</span><span data-i18n="navTimeline">Timeline</span></a>
+            <a href="#sec-gemini" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-gemini"/></svg><span>Gemini</span></a>
+            <a href="#sec-chatgpt" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-openai"/></svg><span>ChatGPT</span></a>
+            <a href="#sec-claude" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-claude"/></svg><span>Claude</span></a>
+            <a href="#sec-copilot" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-copilot"/></svg><span>Copilot</span></a>
+            <a href="#sec-grok" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-grok"/></svg><span>Grok</span></a>
+            <a href="#sec-deepseek" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-deepseek"/></svg><span>DeepSeek</span></a>
+            <a href="#sec-bytedance" class="nav-pill" data-layer="models"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-bytedance"/></svg><span>ByteDance</span></a>
+            <button type="button" class="nav-pill nav-pill-agent" data-layer="agents" onclick="switchLayer('agents')"><span class="icon">🤖</span><span data-i18n="dockAgents">AI Agents</span></button>
+          </nav>
 
-
-
-          <!-- Bilingual Switcher: EN / 中文 -->
-
-          <div class="lang-switcher" aria-label="Language Selector">
-
-            <button type="button" class="lang-btn" data-lang="zh">中文</button>
-
-            <button type="button" class="lang-btn active" data-lang="en">EN</button>
-
+          <div class="nav-social-actions">
+            <button type="button" class="nav-share-btn" onclick="shareMatrix()" title="Share AI Frontier Matrix">
+              <span class="icon">🔗</span>
+              <span class="btn-label" data-i18n="shareBtn">Share</span>
+            </button>
+            <a href="https://github.com/WilChew/ai-matrix" target="_blank" rel="noopener noreferrer" class="nav-star-pill" title="Star on GitHub">
+              <svg class="brand-svg-sm" aria-hidden="true" style="width:13px;height:13px;fill:currentColor;"><use href="#logo-github"/></svg>
+              <span class="btn-label">Star</span>
+              <span class="star-icon">⭐</span>
+            </a>
           </div>
 
+          <!-- Bilingual Switcher: EN / 中文 -->
+          <div class="lang-switcher" aria-label="Language Selector">
+            <button type="button" class="lang-btn" data-lang="zh" onclick="setLanguage('zh')">中文</button>
+            <button type="button" class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
+          </div>
         </div>
-
       </div>
-
     </header>
 
 
