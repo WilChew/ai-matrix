@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.7] - 2026-11-30
+
+### 🚀 Google Antigravity v2.36.0 Multi-agent Pipeline Update (2026-11-30)
+
+Following official release synchronization, updated Google Antigravity to the latest stable release:
+
+- **Google Antigravity Desktop `v2.36.0`** (2026.11.28):
+  - Enhanced multi-agent staged pipeline orchestration via `run_workflow` with branch decision trees.
+  - Native scheduled background automation service with reactive event-driven wakeups.
+  - Split terminal support for side-by-side live log monitoring and interactive debugging.
+  - Preserved full lineage with previous releases (`v2.35.1`, `v2.35.0`, `v2.34.0`, etc.).
+- **Cloud Sync Health**:
+  - GitHub Actions 24/7 cloud workflow verified active and running on schedule.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.6] - 2026-11-28
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-11-28)
