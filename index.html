@@ -7255,7 +7255,7 @@
 
 
 
-    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V15';
+    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V16';
 
     const RADAR_CHECKPOINT_KEY = 'RADAR_CHECKPOINT_KEY_V3';
 
@@ -7273,7 +7273,7 @@
 
     let brandSubFilters = { gemini: 'all', chatgpt: 'all', claude: 'all', qwen: 'all', mistral: 'all', deepseek: 'all', copilot: 'all', grok: 'all', muse: 'all', bytedance: 'all' };
 
-    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V11';
+    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V12';
 
     const AGENT_SYNC_CHECKPOINT_KEY = 'AGENT_SYNC_CHECKPOINT_V3';
 
@@ -8753,6 +8753,25 @@
     const DEFAULT_AGENT_RELEASES = {
 
       antigravity: [
+        {
+          id: "agy-2.36.0",
+          tag: "v2.36.0",
+          date: "2026.11.28",
+          source: "Antigravity Desktop",
+          url: "https://antigravity.google/docs/changelog",
+          headline_zh: "多 Agent 编排流水线增强、自动工作流调度与全新终端分屏",
+          headline_en: "Multi-agent Orchestration Pipeline, Workflow Scheduler & Split Terminal",
+          bullets_zh: [
+            "增强基于 run_workflow 的多 Agent 阶段性流水线调度，支持更复杂的并行扇出与分支决策。",
+            "原生集成全新任务调度定时器与自动化巡检服务，支持免轮询的事件唤醒机制。",
+            "升级集成终端体验，支持在对话侧边直接分屏运行实时日志监控与交互调试。"
+          ],
+          bullets_en: [
+            "Enhanced multi-agent staged pipeline orchestration via run_workflow with branch decision trees.",
+            "Native scheduled background automation service with reactive event-driven wakeups.",
+            "Split terminal support for side-by-side live log monitoring and interactive debugging."
+          ]
+        },
 
         {
 
