@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.6",
-  "title": "v2.3.6 - Automated Frontier Sync: GitHub Copilot CLI",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-11-28)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **GitHub Copilot CLI `v1.0.118-2`** (2026.11.28): 1.0.118-2\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.7",
+  "title": "v2.3.7 - Google Antigravity v2.36.0 Multi-agent Pipeline Update",
+  "release_notes": "### 🚀 Google Antigravity v2.36.0 Multi-agent Pipeline Update (2026-11-30)\n\nFollowing official release synchronization, updated Google Antigravity to the latest stable release:\n\n- **Google Antigravity Desktop `v2.36.0`** (2026.11.28):\n  - Enhanced multi-agent staged pipeline orchestration via `run_workflow` with branch decision trees.\n  - Native scheduled background automation service with reactive event-driven wakeups.\n  - Split terminal support for side-by-side live log monitoring and interactive debugging.\n  - Preserved full lineage with previous releases (`v2.35.1`, `v2.35.0`, `v2.34.0`, etc.).\n- **Cloud Sync Health**:\n  - GitHub Actions 24/7 cloud workflow verified active and running on schedule.\n- **Author**: `Wil Chew@2026`"
 }
