@@ -3,6 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-00e5ff?style=for-the-badge&logo=github)](https://wilchew.github.io/ai-matrix/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 [![Latest Release](https://img.shields.io/github/v/release/WilChew/ai-matrix?style=for-the-badge&color=10a37f)](https://github.com/WilChew/ai-matrix/releases)
+[![Visitors](https://komarev.com/ghpvc/?username=WilChew-ai-matrix&label=Visitors&color=00e5ff&style=for-the-badge)](https://github.com/WilChew/ai-matrix)
 
 A high-performance, responsive frontier intelligence dashboard tracking global top AI laboratories that provide official native **Desktop Applications** and **Desktop / Autonomous AI Agents**.
 
@@ -10,7 +11,7 @@ A high-performance, responsive frontier intelligence dashboard tracking global t
 
 ---
 
-## ✨ Features (v2.3.4 Frontier Model Generational Calibration)
+## ✨ Features (v2.3.7 Desktop & Native AI Agents Roster)
 
 - **Top 7 Desktop & Native Agent AI Ecosystems**:
   1. **Google DeepMind** (Gemini 4 Neon / Argon / Carbon · Native App: *Google Antigravity Desktop Orchestrator*)
