@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.8] - 2026-11-30
+
+### 🎨 Desktop & Mobile Responsive Header Perfection (2026-11-30)
+
+Resolved layout wrapping ('跑位') and alignment issues across desktop, laptop, and mobile viewports:
+
+- **Desktop Single-Row Architecture**:
+  - Expanded maximum wrapper width to 1400px so all 8 quick jump navigation links (`Timeline`, `Gemini`, `ChatGPT`, `Claude`, `Copilot`, `Grok`, `DeepSeek`, `ByteDance`, `AI Agents`) fit smoothly alongside `Share`, `Star ⭐`, and language switchers.
+  - Locked `.header-inner` and `.header-right` to `flex-wrap: nowrap` preventing multiline stair-stepping.
+  - Removed duplicate floating language switcher on desktop.
+- **Mobile & Tablet Optimization**:
+  - Clean mobile header displaying brand title on left and language toggle on right, with seamless thumb dock navigation at bottom.
+  - Verified zero layout overflow and zero console errors across 1440px, 1280px, 1024px, and 390px viewports.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.7] - 2026-11-30
 
 ### 🚀 Google Antigravity v2.36.0 Multi-agent Pipeline Update (2026-11-30)
