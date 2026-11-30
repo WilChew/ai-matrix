@@ -10,7 +10,25 @@
 
   <title>AI Frontier Matrix · Autonomous AI Models & Agents Dashboard</title>
 
-  <meta name="description" content="100% autonomous real-time AI model & agent dashboard tracking Google Gemini, OpenAI, Claude, Qwen, and Mistral ecosystems.">
+    <meta name="description" content="24/7 automated intelligence matrix tracking global top desktop AI ecosystems & autonomous agents: Google Antigravity, OpenAI Codex, Claude Code, Copilot, Grok Bot, DeepSeek Harness, Trae.">
+  <meta name="keywords" content="AI models, AI agents, Claude Code, DeepSeek Harness, OpenAI Codex, Google Antigravity, Copilot Workspace, Grok Bot, Trae AI, frontier models, LLM ranking">
+  <meta name="author" content="Wil Chew@2026">
+  <link rel="canonical" href="https://wilchew.github.io/ai-matrix/">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wilchew.github.io/ai-matrix/">
+  <meta property="og:title" content="AI Frontier Matrix 🌐 Top Desktop AI & Autonomous Agents">
+  <meta property="og:description" content="24/7 automated tracking of top desktop-enabled AI ecosystems: Antigravity, Codex, Claude Code, Copilot, Grok Bot, DeepSeek Harness, Trae.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/WilChew/ai-matrix/main/.github/social-preview.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://wilchew.github.io/ai-matrix/">
+  <meta name="twitter:title" content="AI Frontier Matrix 🌐 Top Desktop AI & Autonomous Agents">
+  <meta name="twitter:description" content="24/7 automated tracking of top desktop-enabled AI ecosystems: Antigravity, Codex, Claude Code, Copilot, Grok Bot, DeepSeek Harness, Trae.">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/WilChew/ai-matrix/main/.github/social-preview.png">
+
 
   <style>
 
@@ -5710,7 +5728,83 @@
 
     }
 
-  </style>
+  
+    /* Social Actions & Star Button in Jump Nav */
+    .nav-social-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: 4px;
+    }
+    .nav-share-btn, .nav-star-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 30px;
+      padding: 0 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .nav-share-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--text-secondary);
+    }
+    .nav-share-btn:hover {
+      background: rgba(0, 229, 255, 0.12);
+      border-color: rgba(0, 229, 255, 0.35);
+      color: var(--accent-cyan);
+      transform: translateY(-1px);
+    }
+    .nav-star-pill {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.15), rgba(245, 158, 11, 0.25));
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      color: #fef3c7;
+      box-shadow: 0 2px 8px rgba(245, 158, 11, 0.15);
+    }
+    .nav-star-pill:hover {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.25), rgba(245, 158, 11, 0.4));
+      border-color: rgba(251, 191, 36, 0.7);
+      color: #fff;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+    }
+    .nav-star-pill .star-icon {
+      font-size: 12px;
+      filter: drop-shadow(0 0 4px rgba(251, 191, 36, 0.8));
+    }
+    /* Cyber Toast Notification */
+    .cyber-toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(0, 229, 255, 0.4);
+      box-shadow: 0 8px 32px rgba(0, 229, 255, 0.25);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 99999;
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      pointer-events: none;
+    }
+    .cyber-toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+</style>
 
 </head>
 
@@ -5775,6 +5869,12 @@
       </linearGradient>
 
     </defs>
+
+    <!-- GitHub Official Octocat Symbol -->
+    <symbol id="logo-github" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+    </symbol>
+
 
 
 
@@ -5982,6 +6082,17 @@
         <div class="lang-switch-wrap">
           <button type="button" class="lang-btn" data-lang="zh" onclick="setLanguage('zh')">中文</button>
           <button type="button" class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
+        </div>
+        <div class="nav-social-actions">
+          <button type="button" class="nav-share-btn" onclick="shareMatrix()" title="Share AI Frontier Matrix">
+            <span class="icon">🔗</span>
+            <span class="btn-label" data-i18n="shareBtn">Share</span>
+          </button>
+          <a href="https://github.com/WilChew/ai-matrix" target="_blank" rel="noopener noreferrer" class="nav-star-pill" title="Star on GitHub">
+            <svg class="brand-svg-sm" aria-hidden="true" style="width:13px;height:13px;fill:currentColor;"><use href="#logo-github"/></svg>
+            <span class="btn-label">Star</span>
+            <span class="star-icon">⭐</span>
+          </a>
         </div>
       </div>
     </nav>
@@ -7550,6 +7661,8 @@
         dockModels: "Models",
 
         dockAgents: "AI Agents",
+        shareBtn: "Share",
+        shareBtn: "分享",
 
         dockTop: "Top",
 
@@ -11506,7 +11619,45 @@
 
     });
 
-  </script>
+  
+    function showToast(message) {
+      let toast = document.getElementById('cyberToast');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.id = 'cyberToast';
+        toast.className = 'cyber-toast';
+        document.body.appendChild(toast);
+      }
+      toast.innerHTML = `<span class="icon">✨</span><span>${message}</span>`;
+      toast.classList.add('show');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2500);
+    }
+
+    function shareMatrix() {
+      const isZh = currentLang === 'zh';
+      const shareUrl = window.location.href.split('#')[0];
+      const title = isZh 
+        ? "AI Frontier Matrix 🌐 追踪全球 Top 7 桌面与原生 AI 智能体生态矩阵"
+        : "AI Frontier Matrix 🌐 24/7 Automated Top Desktop AI & Autonomous Agents Matrix";
+      const text = isZh
+        ? "实时追踪 Google Antigravity、OpenAI Codex、Claude Code、Copilot、Grok Bot、DeepSeek Harness 与 Trae："
+        : "Real-time tracking of Google Antigravity, OpenAI Codex, Claude Code, Copilot, Grok Bot, DeepSeek Harness & Trae:";
+
+      if (navigator.share) {
+        navigator.share({ title, text, url: shareUrl }).catch(() => {});
+      } else {
+        navigator.clipboard.writeText(`${title}
+${shareUrl}`).then(() => {
+          showToast(isZh ? "链接已复制到剪贴板！快去分享吧 🚀" : "Link copied to clipboard! Ready to share 🚀");
+        }).catch(() => {
+          showToast(isZh ? "链接已复制！" : "URL Copied!");
+        });
+      }
+    }
+</script>
 
 </body>
 
