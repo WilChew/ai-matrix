@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.10] - 2026-12-01
+
+### 🚀 Google Antigravity v2.37.0 Update (2026-12-01)
+
+Synchronized Google Antigravity Desktop to the latest official release (`v2.37.0`, released 2026.11.30):
+
+- **Google Antigravity Desktop `v2.37.0`** (2026.11.30):
+  - Model selector upgrade prompts & low-quota (≤20%) highlights in View Usage.
+  - Drag-in sidebar conversations to mention in message box & auto-title for dragged links.
+  - 7 core fixes including large-artifact turn stalls, dictation cutoff, MCP App reply visibility, and Swarm reconnecting stalls.
+  - Preserved full lineage with `v2.36.0`, `v2.35.1`, `v2.35.0`, etc.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.9] - 2026-12-01
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-01)
