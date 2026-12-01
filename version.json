@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.8",
-  "title": "v2.3.8 - Desktop & Mobile Responsive Header Perfection",
-  "release_notes": "### 🎨 Desktop & Mobile Responsive Header Perfection (2026-11-30)\n\nResolved layout wrapping ('跑位') and alignment issues across desktop, laptop, and mobile viewports:\n\n- **Desktop Single-Row Architecture**:\n  - Expanded maximum wrapper width to 1400px so all 8 quick jump navigation links (`Timeline`, `Gemini`, `ChatGPT`, `Claude`, `Copilot`, `Grok`, `DeepSeek`, `ByteDance`, `AI Agents`) fit smoothly alongside `Share`, `Star ⭐`, and language switchers.\n  - Locked `.header-inner` and `.header-right` to `flex-wrap: nowrap` preventing multiline stair-stepping.\n  - Removed duplicate floating language switcher on desktop.\n- **Mobile & Tablet Optimization**:\n  - Clean mobile header displaying brand title on left and language toggle on right, with seamless thumb dock navigation at bottom.\n  - Verified zero layout overflow and zero console errors across 1440px, 1280px, 1024px, and 390px viewports.\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.9",
+  "title": "v2.3.9 - Automated Frontier Sync: Claude Code, OpenAI Codex CLI, GitHub Copilot CLI",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-01)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.333`** (2026.11.30): Autonomous agent capability enhancements\n- **OpenAI Codex CLI `rust-v0.174.0-alpha.11`** (2026.12.01): 0.174.0-alpha.11\n- **GitHub Copilot CLI `v1.0.118-3`** (2026.12.01): 1.0.118-3\n\n- **Author**: `Wil Chew@2026`"
 }
