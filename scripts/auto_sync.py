@@ -11,6 +11,7 @@ import os
 import sys
 import json
 import re
+import html as html_lib
 import datetime
 import urllib.request
 import urllib.error
@@ -43,11 +44,48 @@ AGENT_REPOS = [
     },
     {
         "brand_key": "deepseek",
-        "name": "DeepSeek Harness & CLI",
-        "repo": "deepseek-ai/DeepSeek-Coder",
-        "url_prefix": "https://github.com/deepseek-ai/DeepSeek-Coder/releases/tag/"
+        "name": "DeepSeek Harness",
+        "repo": "deepseek-ai/deepseek-harness",
+        "url_prefix": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/"
     }
 ]
+
+MONTH_MAP = {
+    "january": "01", "jan": "01",
+    "february": "02", "feb": "02",
+    "march": "03", "mar": "03",
+    "april": "04", "apr": "04",
+    "may": "05",
+    "june": "06", "jun": "06",
+    "july": "07", "jul": "07",
+    "august": "08", "aug": "08",
+    "september": "09", "sep": "09", "sept": "09",
+    "october": "10", "oct": "10",
+    "november": "11", "nov": "11",
+    "december": "12", "dec": "12",
+}
+
+def parse_english_date(date_str):
+    """Convert 'November 30, 2026' or 'Nov 2, 2026' to '2026.11.30'."""
+    m = re.match(r'([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})', date_str.strip())
+    if not m:
+        return datetime.datetime.now(datetime.timezone.utc).strftime("%Y.%m.%d")
+    mon, day, year = m.groups()
+    mm = MONTH_MAP.get(mon.lower(), "01")
+    return f"{year}.{mm}.{int(day):02d}"
+
+def fetch_text(url, timeout=15):
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            if resp.status == 200:
+                return resp.read().decode("utf-8", errors="ignore")
+    except Exception as e:
+        print(f"[Warning] Failed to fetch {url}: {e}")
+    return None
 
 def make_request(url, timeout=10):
     headers = {
@@ -67,8 +105,100 @@ def make_request(url, timeout=10):
         print(f"[Warning] Failed to fetch {url}: {e}")
     return None
 
+def fetch_antigravity_latest():
+    """Fetch latest Google Antigravity release from official changelog."""
+    url = "https://antigravity.google/docs/changelog"
+    raw = fetch_text(url)
+    if not raw:
+        return None
+    m = re.search(r'id="rel-hub-(\d+\.\d+\.\d+)"', raw)
+    if not m:
+        return None
+    ver = m.group(1)
+    tag = f"v{ver}"
+    section = raw[m.start():m.start() + 3000]
+    text = re.sub(r'<[^>]+>', '\n', section)
+    lines = [html_lib.unescape(l.strip()) for l in text.splitlines() if l.strip()]
+    date_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y.%m.%d")
+    headline = f"Google Antigravity {tag} release"
+    for i, line in enumerate(lines):
+        if re.match(r'^[A-Za-z]+\s+\d{1,2},\s+\d{4}$', line):
+            date_str = parse_english_date(line)
+            if i + 1 < len(lines):
+                headline = lines[i + 1]
+            break
+    print(f"✓ Found Google Antigravity latest release: {tag} ({date_str})")
+    return {
+        "brand_key": "antigravity",
+        "tag": tag,
+        "date": date_str,
+        "headline": headline[:120],
+        "url": f"{url}#rel-hub-{ver}",
+        "source": "Antigravity Desktop"
+    }
+
+def fetch_trae_latest():
+    """Fetch latest Trae AI release from official docs changelog."""
+    url = "https://docs.trae.ai/ide/changelog?_lang=en"
+    raw = fetch_text(url, timeout=20)
+    if not raw:
+        return None
+    m = re.search(
+        r'([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\(([^)]+)\).*?TRAE\s+v(\d+\.\d+\.\d+)',
+        raw,
+        re.DOTALL
+    )
+    if not m:
+        return None
+    date_raw, summary, ver = m.groups()
+    tag = f"v{ver}"
+    date_str = parse_english_date(date_raw)
+    headline = html_lib.unescape(summary.strip())
+    print(f"✓ Found Trae AI latest release: {tag} ({date_str})")
+    return {
+        "brand_key": "trae",
+        "tag": tag,
+        "date": date_str,
+        "headline": headline[:120],
+        "url": "https://docs.trae.ai/ide/changelog?_lang=en",
+        "source": "Trae AI Desktop"
+    }
+
+def fetch_grok_latest():
+    """Fetch latest xAI / Grok release notes update."""
+    url = "https://docs.grok.com/developers/release-notes"
+    raw = fetch_text(url)
+    if not raw:
+        return None
+    clean = re.sub(r'<script[\s\S]*?</script>', ' ', raw)
+    clean = re.sub(r'<style[\s\S]*?</style>', ' ', clean)
+    clean = re.sub(r'<[^>]+>', '\n', clean)
+    lines = [html_lib.unescape(l.strip()) for l in clean.splitlines() if l.strip()]
+    last_updated = None
+    for i, line in enumerate(lines):
+        if "Last updated:" in line:
+            candidate = line.replace("Last updated:", "").strip()
+            if not candidate and i + 1 < len(lines):
+                candidate = lines[i + 1]
+            if re.match(r'^[A-Za-z]+\s+\d{1,2},\s+\d{4}$', candidate):
+                last_updated = parse_english_date(candidate)
+                break
+    if not last_updated:
+        return None
+    tag = f"v{last_updated}"
+    headline = "xAI Grok Platform & Agent Release Notes Update"
+    print(f"✓ Found Grok / xAI latest release notes: {tag} ({last_updated})")
+    return {
+        "brand_key": "grok",
+        "tag": tag,
+        "date": last_updated,
+        "headline": headline,
+        "url": "https://docs.grok.com/developers/release-notes",
+        "source": "Grok Bot (xAI Cloud Teammate)"
+    }
+
 def fetch_agent_releases():
-    """Fetch latest releases for tracked agent repos."""
+    """Fetch latest releases for all 7 tracked agent ecosystems."""
     results = {}
     for agent in AGENT_REPOS:
         repo = agent["repo"]
@@ -78,7 +208,6 @@ def fetch_agent_releases():
             latest = data[0]
             tag = latest.get("tag_name", "").strip()
             published_at = latest.get("published_at", "")[:10].replace("-", ".")
-            body = (latest.get("body") or "").strip()
             headline = latest.get("name") or tag
             headline = headline.replace(tag, "").strip(" -:") or "Autonomous agent capability enhancements"
             results[agent["brand_key"]] = {
@@ -90,6 +219,12 @@ def fetch_agent_releases():
                 "source": agent["name"]
             }
             print(f"✓ Found {agent['name']} latest release: {tag} ({published_at})")
+
+    for fetcher in (fetch_antigravity_latest, fetch_trae_latest, fetch_grok_latest):
+        rel = fetcher()
+        if rel:
+            results[rel["brand_key"]] = rel
+
     return results
 
 def fetch_openrouter_frontier_models():
@@ -118,7 +253,7 @@ def fetch_openrouter_frontier_models():
 
 def get_current_tracked_releases(html_content):
     """Extract known agent tags from DEFAULT_AGENT_RELEASES in index.html."""
-    pattern = r'tag:\s*["\']([^"\']+)["\']'
+    pattern = r'["\']?tag["\']?\s*:\s*["\']([^"\']+)["\']'
     known_tags = set(re.findall(pattern, html_content))
     return known_tags
 
