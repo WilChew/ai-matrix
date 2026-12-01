@@ -6808,7 +6808,6 @@
           <a href="#sec-agent-antigravity" class="agent-jump-pill theme-antigravity"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-antigravity"/></svg><span>Antigravity</span></a>
           <a href="#sec-agent-codex" class="agent-jump-pill theme-codex"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-openai"/></svg><span>Codex</span></a>
           <a href="#sec-agent-claudecode" class="agent-jump-pill theme-claudecode"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-claude"/></svg><span>Claude Code</span></a>
-          <a href="#sec-agent-copilot" class="agent-jump-pill theme-copilot"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-copilot"/></svg><span>Copilot</span></a>
           <a href="#sec-agent-grok" class="agent-jump-pill theme-grok"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-grok"/></svg><span>Grok Bot</span></a>
           <a href="#sec-agent-deepseek" class="agent-jump-pill theme-deepseek"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-deepseek"/></svg><span>DeepSeek Harness</span></a>
           <a href="#sec-agent-trae" class="agent-jump-pill theme-trae"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-bytedance"/></svg><span>Trae</span></a>
@@ -7119,70 +7118,6 @@
 
 
           <div class="lineage-inspector-panel" id="agent-inspector-deepseek"></div>
-
-        </div>
-
-      </section>
-
-
-
-      <!-- AGENT 7: GITHUB COPILOT WORKSPACE & CLI -->
-
-      <section class="dashboard-section" id="sec-agent-copilot" aria-labelledby="title-agent-copilot">
-
-        <header class="section-header">
-
-          <div class="section-title-wrap">
-
-            <svg class="brand-svg-lg" aria-hidden="true"><use href="#logo-copilot"/></svg>
-
-            <h2 class="section-title" id="title-agent-copilot">GitHub Copilot Workspace &amp; CLI</h2>
-
-          </div>
-
-          <div class="agent-model-badge theme-copilot">
-
-            <span>🧠 Copilot Workspace &amp; Phi-4</span>
-
-          </div>
-
-          <div class="agent-plans-group">
-
-            <span class="chip-tier-pill tier-free">Free ($0)</span>
-
-            <span class="chip-tier-pill tier-pro">Pro ($10)</span>
-
-            <span class="chip-tier-pill tier-ultra">Enterprise ($39)</span>
-
-          </div>
-
-        </header>
-
-
-
-        <div class="auto-lineage-wrap">
-
-          <div class="lineage-chips-panel">
-
-            <div class="lineage-panel-header">
-
-              <div class="lineage-panel-title">
-
-                <span class="icon">🚀</span>
-
-                <span data-i18n="agentReleasesTitle">Desktop &amp; CLI Releases</span>
-
-              </div>
-
-            </div>
-
-            <div class="version-list" id="agent-versions-copilot"></div>
-
-          </div>
-
-
-
-          <div class="lineage-inspector-panel" id="agent-inspector-copilot"></div>
 
         </div>
 
@@ -7514,7 +7449,7 @@
 
     let brandSubFilters = { gemini: 'all', chatgpt: 'all', claude: 'all', qwen: 'all', mistral: 'all', deepseek: 'all', copilot: 'all', grok: 'all', muse: 'all', bytedance: 'all' };
 
-    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V14';
+    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V15';
 
     const AGENT_SYNC_CHECKPOINT_KEY = 'AGENT_SYNC_CHECKPOINT_V3';
 
@@ -8943,16 +8878,6 @@
         model_zh: "🧠 Opus 5.5 / Sonnet 5.5",
         model_en: "🧠 Opus 5.5 / Sonnet 5.5"
       },
-      copilot: {
-        key: "copilot",
-        icon: `<svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-copilot"/></svg>`,
-        name: "GitHub Copilot Workspace & CLI",
-        themeClass: "theme-copilot",
-        url: "https://github.com/github/copilot-cli/releases",
-        plans: ["Free ($0)", "Pro ($10)", "Enterprise ($39)"],
-        model_zh: "🧠 Copilot Workspace & Phi-4",
-        model_en: "🧠 Copilot Workspace & Phi-4"
-      },
       grok: {
         key: "grok",
         icon: `<svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-grok"/></svg>`,
@@ -9810,175 +9735,6 @@
 
 ],
 
-      copilot: [
-
-        {
-          id: "copilot-v1.0.118-3",
-          tag: "v1.0.118-3",
-          date: "2026.12.01",
-          source: "GitHub Copilot CLI",
-          url: "https://github.com/github/copilot-cli/releases/tag/v1.0.118-3",
-          headline_zh: "官方版本发布：1.0.118-3",
-          headline_en: "Official release: 1.0.118-3",
-          bullets_zh: [
-            "通过 GitHub Actions 云端定时检测发现的新官方版本发布。",
-            "支持多轮复杂代理自主规划与更深度的终端/IDE交互协同。"
-          ],
-          bullets_en: [
-            "Official agent release detected via automated GitHub Actions cloud sync.",
-            "Enhanced autonomous tool usage, execution workflows, and deep IDE synergy."
-          ]
-        },
-        {
-          id: "copilot-v1.0.118-2",
-          tag: "v1.0.118-2",
-          date: "2026.11.28",
-          source: "GitHub Copilot CLI",
-          url: "https://github.com/github/copilot-cli/releases/tag/v1.0.118-2",
-          headline_zh: "官方版本发布：1.0.118-2",
-          headline_en: "Official release: 1.0.118-2",
-          bullets_zh: [
-            "通过 GitHub Actions 云端定时检测发现的新官方版本发布。",
-            "支持多轮复杂代理自主规划与更深度的终端/IDE交互协同。"
-          ],
-          bullets_en: [
-            "Official agent release detected via automated GitHub Actions cloud sync.",
-            "Enhanced autonomous tool usage, execution workflows, and deep IDE synergy."
-          ]
-        },
-        {
-          id: "copilot-v1.0.118-0",
-          tag: "v1.0.118-0",
-          date: "2026.11.27",
-          source: "GitHub Copilot CLI",
-          url: "https://github.com/github/copilot-cli/releases/tag/v1.0.118-0",
-          headline_zh: "官方版本发布：1.0.118-0",
-          headline_en: "Official release: 1.0.118-0",
-          bullets_zh: [
-            "通过 GitHub Actions 云端定时检测发现的新官方版本发布。",
-            "支持多轮复杂代理自主规划与更深度的终端/IDE交互协同。"
-          ],
-          bullets_en: [
-            "Official agent release detected via automated GitHub Actions cloud sync.",
-            "Enhanced autonomous tool usage, execution workflows, and deep IDE synergy."
-          ]
-        },
-        {
-
-                "id": "cop-0.2.8",
-
-                "tag": "v0.2.8",
-
-                "date": "2026.11.22",
-
-                "source": "GitHub Copilot CLI",
-
-                "url": "https://github.com/github/copilot-cli/releases",
-
-                "headline_zh": "\u81ea\u7136\u8bed\u8a00\u5de5\u4f5c\u6d41\u89c4\u5212\u4e0e GitHub Actions CI \u65e0\u7f1d\u8054\u52a8",
-
-                "headline_en": "Natural Language Workflow Plans & GitHub Actions Integration",
-
-                "bullets_zh": [
-
-                        "\u652f\u6301\u5c06\u590d\u6742 Issue \u62c6\u89e3\u4e3a\u53ef\u4ea4\u4e92\u786e\u8ba4\u7684\u591a\u6b65\u5b9e\u65bd\u8ba1\u5212\uff08Spec Plan\uff09\u3002",
-
-                        "\u4e0e GitHub Actions \u6df1\u5ea6\u96c6\u6210\uff0cCI \u62a5\u9519\u81ea\u52a8\u751f\u6210\u8865\u4e01\u5206\u652f\u5e76\u63d0\u4ea4 PR\u3002",
-
-                        "\u5f15\u5165 Phi-4 \u8f7b\u91cf\u6a21\u578b\u9a71\u52a8\u672c\u5730\u547d\u4ee4\u884c\u5feb\u901f\u89e3\u6790\uff0c\u8282\u7701\u7f51\u7edc\u4ea4\u4e92\u8017\u65f6\u3002"
-
-                ],
-
-                "bullets_en": [
-
-                        "Generates structured, step-by-step specification plans directly from issue descriptions.",
-
-                        "Seamless GitHub Actions integration: auto-generates patch branches for failing CI checks.",
-
-                        "Local Phi-4 SLM integration for instant command synthesis without cloud latency."
-
-                ]
-
-        },
-
-        {
-
-                "id": "cop-0.2.7",
-
-                "tag": "v0.2.7",
-
-                "date": "2026.11.16",
-
-                "source": "GitHub Copilot CLI",
-
-                "url": "https://github.com/github/copilot-cli/releases",
-
-                "headline_zh": "\u591a\u6587\u4ef6\u4ed3\u5e93\u7ea7\u91cd\u6784\u4e0e\u5b8c\u6574 Pull Request \u751f\u6210",
-
-                "headline_en": "Multi-File Repo Refactoring & Pull Request Synthesis",
-
-                "bullets_zh": [
-
-                        "\u652f\u6301\u8de8\u6570\u5341\u4e2a\u6587\u4ef6\u7684\u7b26\u53f7\u91cd\u547d\u540d\u4e0e\u5927\u578b\u63a5\u53e3\u8fc1\u79fb\u91cd\u6784\u3002",
-
-                        "\u81ea\u52a8\u9075\u5faa\u4ed3\u5e93\u73b0\u6709\u7684\u4ee3\u7801\u98ce\u683c\u4e0e ESLint / Prettier \u89c4\u8303\u3002",
-
-                        "\u4f18\u5316\u4e86\u57fa\u4e8e\u5bc6\u94a5\u548c\u654f\u611f\u8bcd\u7684\u73af\u5883\u53d8\u91cf\u81ea\u52a8\u8131\u654f\u8fc7\u6ee4\u3002"
-
-                ],
-
-                "bullets_en": [
-
-                        "Full-repository semantic refactoring across dozens of source files simultaneously.",
-
-                        "Automatic lint alignment matching existing repository ESLint and Prettier configs.",
-
-                        "Enhanced secret redacting guardrail preventing credentials from entering context logs."
-
-                ]
-
-        },
-
-        {
-
-                "id": "cop-0.2.6",
-
-                "tag": "v0.2.6",
-
-                "date": "2026.11.08",
-
-                "source": "GitHub Copilot CLI",
-
-                "url": "https://github.com/github/copilot-cli/releases",
-
-                "headline_zh": "\u7ec8\u7aef Shell \u52a9\u624b\u4e0e\u53ef\u89e3\u91ca\u6027\u5dee\u5f02\u6bd4\u5bf9\u89c6\u56fe",
-
-                "headline_en": "Terminal Shell Assistance with Explainable Diff View",
-
-                "bullets_zh": [
-
-                        "\u652f\u6301\u901a\u8fc7 ?? \u524d\u7f00\u5feb\u901f\u5728\u4efb\u610f\u7ec8\u7aef\u67e5\u8be2\u5e76\u89e3\u91ca\u590d\u6742 Shell \u547d\u4ee4\u3002",
-
-                        "\u63d0\u4f9b\u5f69\u8272\u884c\u7ea7 Git Diff \u9884\u89c8\uff0c\u652f\u6301\u9010\u884c\u9009\u62e9\u6027\u5e94\u7528\u53d8\u66f4\u3002",
-
-                        "\u4fee\u590d\u4e86\u5728 Windows PowerShell \u73af\u5883\u4e0b\u7684\u8def\u5f84\u8f6c\u4e49\u5f02\u5e38\u3002"
-
-                ],
-
-                "bullets_en": [
-
-                        "Execute ?? queries directly in any terminal for explainable command generation.",
-
-                        "Visual colorized diff preview with interactive hunk selection before disk writes.",
-
-                        "Fixed path backslash escaping edge cases in Windows PowerShell sessions."
-
-                ]
-
-        }
-
-],
-
       grok: [
 
         {
@@ -10547,7 +10303,7 @@
 
     function renderAgentsLayer() {
 
-      ['antigravity', 'codex', 'claudecode', 'copilot', 'grok', 'deepseek', 'trae'].forEach(agentKey => {
+      ['antigravity', 'codex', 'claudecode', 'grok', 'deepseek', 'trae'].forEach(agentKey => {
 
         renderAgentSection(agentKey);
 
@@ -11911,8 +11667,8 @@
         ? "AI Frontier Matrix 🌐 追踪全球 Top 7 桌面与原生 AI 智能体生态矩阵"
         : "AI Frontier Matrix 🌐 24/7 Automated Top Desktop AI & Autonomous Agents Matrix";
       const text = isZh
-        ? "实时追踪 Google Antigravity、OpenAI Codex、Claude Code、Copilot、Grok Bot、DeepSeek Harness 与 Trae："
-        : "Real-time tracking of Google Antigravity, OpenAI Codex, Claude Code, Copilot, Grok Bot, DeepSeek Harness & Trae:";
+        ? "实时追踪 Google Antigravity、OpenAI Codex、Claude Code、Grok Bot、DeepSeek Harness 与 Trae："
+        : "Real-time tracking of Google Antigravity, OpenAI Codex, Claude Code, Grok Bot, DeepSeek Harness & Trae:";
 
       if (navigator.share) {
         navigator.share({ title, text, url: shareUrl }).catch(() => {});
