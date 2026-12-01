@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.13] - 2026-12-01
+
+### 🧹 Remove Trae AI Native Agent (2026-12-01)
+
+- **Removed `Trae AI Native Agent`** from both the AI Agents dashboard (`sec-agent-trae`, `AGENTS_META`, `DEFAULT_AGENT_RELEASES`, quick-jump bar) and `scripts/auto_sync.py` (`fetch_trae_latest`).
+- **Active Automated AI Agents (5)**: Google Antigravity, OpenAI Codex CLI, Claude Code, Grok Bot, and DeepSeek Harness.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.12] - 2026-12-01
 
 ### 🧹 Remove GitHub Copilot CLI (2026-12-01)
