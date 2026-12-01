@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.12",
-  "title": "v2.3.12 - Remove GitHub Copilot CLI & Streamline 6-Agent Automation",
-  "release_notes": "### 🧹 Remove GitHub Copilot CLI (2026-12-01)\n\n- **Removed `GitHub Copilot CLI` (`github/copilot-cli`)** from both the AI Agents dashboard (`sec-agent-copilot`, `AGENTS_META`, `DEFAULT_AGENT_RELEASES`, quick-jump bar) and `scripts/auto_sync.py`.\n- **Active Automated AI Agents (6)**: Google Antigravity, OpenAI Codex CLI, Claude Code, Grok Bot, DeepSeek Harness, and Trae AI.\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.13",
+  "title": "v2.3.13 - Remove Trae AI Native Agent & Focus 5-Agent Automation",
+  "release_notes": "### 🧹 Remove Trae AI Native Agent (2026-12-01)\n\n- **Removed `Trae AI Native Agent`** from both the AI Agents dashboard (`sec-agent-trae`, `AGENTS_META`, `DEFAULT_AGENT_RELEASES`, quick-jump bar) and `scripts/auto_sync.py` (`fetch_trae_latest`).\n- **Active Automated AI Agents (5)**: Google Antigravity, OpenAI Codex CLI, Claude Code, Grok Bot, and DeepSeek Harness.\n- **Author**: `Wil Chew@2026`"
 }
