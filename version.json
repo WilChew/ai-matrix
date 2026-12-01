@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.11",
-  "title": "v2.3.11 - Automated Frontier Sync: OpenAI Codex CLI, DeepSeek Harness, Trae AI Desktop, Grok Bot (xAI Cloud Teammate)",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-01)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **OpenAI Codex CLI `rust-v0.174.0-alpha.12`** (2026.12.01): 0.174.0-alpha.12\n- **DeepSeek Harness `dsh-v0.2.3-alpha.3`** (2026.11.28): v0.2.3-alpha.3\n- **Trae AI Desktop `v3.6.13`** (2026.10.31): Feature Optimization\n- **Grok Bot (xAI Cloud Teammate) `v2026.11.25`** (2026.11.25): xAI Grok Platform & Agent Release Notes Update\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.12",
+  "title": "v2.3.12 - Remove GitHub Copilot CLI & Streamline 6-Agent Automation",
+  "release_notes": "### 🧹 Remove GitHub Copilot CLI (2026-12-01)\n\n- **Removed `GitHub Copilot CLI` (`github/copilot-cli`)** from both the AI Agents dashboard (`sec-agent-copilot`, `AGENTS_META`, `DEFAULT_AGENT_RELEASES`, quick-jump bar) and `scripts/auto_sync.py`.\n- **Active Automated AI Agents (6)**: Google Antigravity, OpenAI Codex CLI, Claude Code, Grok Bot, DeepSeek Harness, and Trae AI.\n- **Author**: `Wil Chew@2026`"
 }
