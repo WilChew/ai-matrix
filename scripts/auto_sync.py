@@ -131,33 +131,6 @@ def fetch_antigravity_latest():
         "source": "Antigravity Desktop"
     }
 
-def fetch_trae_latest():
-    """Fetch latest Trae AI release from official docs changelog."""
-    url = "https://docs.trae.ai/ide/changelog?_lang=en"
-    raw = fetch_text(url, timeout=20)
-    if not raw:
-        return None
-    m = re.search(
-        r'([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\(([^)]+)\).*?TRAE\s+v(\d+\.\d+\.\d+)',
-        raw,
-        re.DOTALL
-    )
-    if not m:
-        return None
-    date_raw, summary, ver = m.groups()
-    tag = f"v{ver}"
-    date_str = parse_english_date(date_raw)
-    headline = html_lib.unescape(summary.strip())
-    print(f"✓ Found Trae AI latest release: {tag} ({date_str})")
-    return {
-        "brand_key": "trae",
-        "tag": tag,
-        "date": date_str,
-        "headline": headline[:120],
-        "url": "https://docs.trae.ai/ide/changelog?_lang=en",
-        "source": "Trae AI Desktop"
-    }
-
 def fetch_grok_latest():
     """Fetch latest xAI / Grok release notes update."""
     url = "https://docs.grok.com/developers/release-notes"
@@ -214,7 +187,7 @@ def fetch_agent_releases():
             }
             print(f"✓ Found {agent['name']} latest release: {tag} ({published_at})")
 
-    for fetcher in (fetch_antigravity_latest, fetch_trae_latest, fetch_grok_latest):
+    for fetcher in (fetch_antigravity_latest, fetch_grok_latest):
         rel = fetcher()
         if rel:
             results[rel["brand_key"]] = rel
