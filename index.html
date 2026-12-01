@@ -6810,7 +6810,6 @@
           <a href="#sec-agent-claudecode" class="agent-jump-pill theme-claudecode"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-claude"/></svg><span>Claude Code</span></a>
           <a href="#sec-agent-grok" class="agent-jump-pill theme-grok"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-grok"/></svg><span>Grok Bot</span></a>
           <a href="#sec-agent-deepseek" class="agent-jump-pill theme-deepseek"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-deepseek"/></svg><span>DeepSeek Harness</span></a>
-          <a href="#sec-agent-trae" class="agent-jump-pill theme-trae"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-bytedance"/></svg><span>Trae</span></a>
         </div>
 
         <div class="agents-sync-controls">
@@ -7189,74 +7188,6 @@
 
 
 
-      
-
-
-
-      <!-- AGENT 10: TRAE AI NATIVE AGENT -->
-
-      <section class="dashboard-section" id="sec-agent-trae" aria-labelledby="title-agent-trae">
-
-        <header class="section-header">
-
-          <div class="section-title-wrap">
-
-            <svg class="brand-svg-lg" aria-hidden="true"><use href="#logo-bytedance"/></svg>
-
-            <h2 class="section-title" id="title-agent-trae">Trae AI Native Agent</h2>
-
-          </div>
-
-          <div class="agent-model-badge theme-trae">
-
-            <span>🧠 Doubao-2.1-Pro / Code &amp; Thinking</span>
-
-          </div>
-
-          <div class="agent-plans-group">
-
-            <span class="chip-tier-pill tier-free">Free Preview ($0)</span>
-
-            <span class="chip-tier-pill tier-pro">Pro (即将推出)</span>
-
-            <span class="chip-tier-pill tier-ultra">火山引擎 API</span>
-
-          </div>
-
-        </header>
-
-
-
-        <div class="auto-lineage-wrap">
-
-          <div class="lineage-chips-panel">
-
-            <div class="lineage-panel-header">
-
-              <div class="lineage-panel-title">
-
-                <span class="icon">🚀</span>
-
-                <span data-i18n="agentReleasesTitle">Desktop &amp; CLI Releases</span>
-
-              </div>
-
-            </div>
-
-            <div class="version-list" id="agent-versions-trae"></div>
-
-          </div>
-
-
-
-          <div class="lineage-inspector-panel" id="agent-inspector-trae"></div>
-
-        </div>
-
-      </section>
-
-
-
     </div>
 
 
@@ -7449,7 +7380,7 @@
 
     let brandSubFilters = { gemini: 'all', chatgpt: 'all', claude: 'all', qwen: 'all', mistral: 'all', deepseek: 'all', copilot: 'all', grok: 'all', muse: 'all', bytedance: 'all' };
 
-    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V15';
+    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V16';
 
     const AGENT_SYNC_CHECKPOINT_KEY = 'AGENT_SYNC_CHECKPOINT_V3';
 
@@ -8901,16 +8832,6 @@
         plans: ["Free Web ($0)", "Open MIT (开源免费)", "API 按量计费"],
         model_zh: "🧠 DeepSeek-V4.1 / V4-Pro & R1",
         model_en: "🧠 DeepSeek-V4.1 / V4-Pro & R1"
-      },
-      trae: {
-        key: "trae",
-        icon: `<svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-bytedance"/></svg>`,
-        name: "Trae AI Native Agent",
-        themeClass: "theme-trae",
-        url: "https://trae.ai/changelog",
-        plans: ["Free Preview ($0)", "Pro (即将推出)", "火山引擎 API"],
-        model_zh: "🧠 Doubao-2.1-Pro / Code & Thinking",
-        model_en: "🧠 Doubao-2.1-Pro / Code & Thinking"
       }
     };
 
@@ -9868,142 +9789,7 @@
 
         }
 
-      ],
-
-      trae: [
-
-        {
-          id: "trae-v3.6.13",
-          tag: "v3.6.13",
-          date: "2026.10.31",
-          source: "Trae AI Desktop",
-          url: "https://docs.trae.ai/ide/changelog?_lang=en",
-          headline_zh: "官方版本发布：Feature Optimization",
-          headline_en: "Official release: Feature Optimization",
-          bullets_zh: [
-            "通过 GitHub Actions 云端定时检测发现的新官方版本发布。",
-            "支持多轮复杂代理自主规划与更深度的终端/IDE交互协同。"
-          ],
-          bullets_en: [
-            "Official agent release detected via automated GitHub Actions cloud sync.",
-            "Enhanced autonomous tool usage, execution workflows, and deep IDE synergy."
-          ]
-        },
-        {
-
-                "id": "trae-1.0.12",
-
-                "tag": "v1.0.12",
-
-                "date": "2026.11.24",
-
-                "source": "Trae AI Desktop",
-
-                "url": "https://trae.ai/changelog",
-
-                "headline_zh": "Builder Mode \u81ea\u4e3b\u9879\u76ee\u811a\u624b\u67b6\u642d\u5efa\u4e0e\u4e00\u952e\u5168\u6808\u9884\u89c8\u90e8\u7f72",
-
-                "headline_en": "Builder Mode Autonomous Scaffolding & Live Full-Stack Preview",
-
-                "bullets_zh": [
-
-                        "\u5168\u65b0\u63a8\u51fa Builder \u6a21\u5f0f\uff0c\u53ea\u9700\u4e00\u53e5\u8bdd\u9700\u6c42\u5373\u53ef\u4ece\u96f6\u751f\u6210\u5b8c\u6574\u53ef\u8fd0\u884c\u7684\u5de5\u7a0b\u9879\u76ee\u7ed3\u6784\u3002",
-
-                        "\u5185\u7f6e\u5b9e\u65f6\u7f51\u9875\u9884\u89c8\u6c99\u7bb1\uff0c\u4ee3\u7801\u4fdd\u5b58\u540e\u6beb\u79d2\u7ea7\u70ed\u91cd\u8f7d\u5448\u73b0\u754c\u9762\u6548\u679c\u3002",
-
-                        "\u6df1\u5ea6\u9002\u914d\u8c46\u5305 Doubao-1.5-Pro \u4e0e Thinking \u6a21\u578b\uff0c\u4e2d\u6587\u7f16\u7a0b\u6307\u4ee4\u7406\u89e3\u51c6\u786e\u7387\u5927\u5e45\u8dc3\u5347\u3002"
-
-                ],
-
-                "bullets_en": [
-
-                        "New Builder Mode: scaffolds complete, runnable project architectures from a single natural language prompt.",
-
-                        "Built-in live web sandbox preview with millisecond-speed hot module reloading.",
-
-                        "Fine-tuned on Doubao 1.5 Pro & Thinking models for unmatched Chinese & English coding comprehension."
-
-                ]
-
-        },
-
-        {
-
-                "id": "trae-1.0.10",
-
-                "tag": "v1.0.10",
-
-                "date": "2026.11.19",
-
-                "source": "Trae AI Desktop",
-
-                "url": "https://trae.ai/changelog",
-
-                "headline_zh": "\u539f\u751f\u591a\u6587\u4ef6\u7ec8\u7aef\u534f\u4f5c\u3001\u4e0a\u4e0b\u6587\u667a\u80fd\u81ea\u52a8\u88c5\u914d\u4e0e\u8865\u5168",
-
-                "headline_en": "Native Multi-File Collaboration & Smart Context Assembly",
-
-                "bullets_zh": [
-
-                        "\u4ee3\u7406\u80fd\u591f\u81ea\u4e3b\u8bfb\u53d6\u7ec8\u7aef\u9519\u8bef\u65e5\u5fd7\uff0c\u5e76\u5b9a\u4f4d\u4fee\u6539\u5173\u8054\u7684\u8de8\u76ee\u5f55\u6e90\u7801\u6587\u4ef6\u3002",
-
-                        "\u667a\u80fd\u4e0a\u4e0b\u6587\u81ea\u52a8\u88c5\u914d\u5f15\u64ce\uff0c\u6839\u636e\u5149\u6807\u4f4d\u7f6e\u4e0e\u7f16\u8f91\u4e60\u60ef\u5b9e\u65f6\u9884\u8f7d\u76f8\u5173\u51fd\u6570\u5b9a\u4e49\u3002",
-
-                        "\u5927\u5e45\u4f18\u5316\u5927\u578b\u5de5\u7a0b\u7d22\u5f15\u901f\u5ea6\uff0c\u542f\u52a8\u65f6\u7d22\u5f15\u5185\u5b58\u5f00\u9500\u964d\u4f4e 50%\u3002"
-
-                ],
-
-                "bullets_en": [
-
-                        "Agent reads terminal failure logs directly and locates cross-directory offending lines.",
-
-                        "Smart Context Assembly predicts and preloads related symbols based on cursor movements.",
-
-                        "Large codebase indexing speed doubled with 50% reduced idle RAM consumption."
-
-                ]
-
-        },
-
-        {
-
-                "id": "trae-1.0.8",
-
-                "tag": "v1.0.8",
-
-                "date": "2026.11.15",
-
-                "source": "Trae AI Desktop",
-
-                "url": "https://trae.ai/changelog",
-
-                "headline_zh": "\u8c46\u5305 Doubao-1.5-Thinking \u6df1\u5ea6\u601d\u7ef4\u94fe\u4ee3\u7801\u6392\u9519\u96c6\u6210",
-
-                "headline_en": "Doubao-1.5-Thinking Deep Chain-of-Thought Code Debugging",
-
-                "bullets_zh": [
-
-                        "\u5728\u6392\u67e5\u590d\u6742\u5e76\u53d1\u51b2\u7a81\u4e0e\u7b97\u6cd5\u903b\u8f91\u65f6\uff0c\u53ef\u5207\u6362\u81f3 Thinking \u6a21\u5f0f\u67e5\u770b\u8be6\u7ec6\u601d\u8003\u6b65\u9aa4\u3002",
-
-                        "\u63d0\u4f9b\u76f4\u89c2\u7684\u53ef\u89c6\u5316\u4ee3\u7801\u5dee\u5f02\u5bf9\u6bd4\u5668\uff0c\u652f\u6301\u5355\u4e2a\u53d8\u66f4\u5757\u7684\u81ea\u7531\u53d6\u820d\u3002",
-
-                        "\u4f18\u5316\u4e86 Git \u63d0\u4ea4\u4fe1\u606f\u7684\u667a\u80fd\u751f\u6210\u6a21\u677f\uff0c\u652f\u6301\u7b26\u5408 Conventional Commits \u89c4\u8303\u3002"
-
-                ],
-
-                "bullets_en": [
-
-                        "Inspect step-by-step thinking traces when debugging concurrency deadlocks and complex algorithms.",
-
-                        "Visual inline diff reviewer allowing granular per-hunk acceptance or rejection.",
-
-                        "Automated commit message generator strictly adhering to Conventional Commits standards."
-
-                ]
-
-        }
-
-]
+      ]
 
     };
 
@@ -10303,7 +10089,7 @@
 
     function renderAgentsLayer() {
 
-      ['antigravity', 'codex', 'claudecode', 'grok', 'deepseek', 'trae'].forEach(agentKey => {
+      ['antigravity', 'codex', 'claudecode', 'grok', 'deepseek'].forEach(agentKey => {
 
         renderAgentSection(agentKey);
 
@@ -11667,8 +11453,8 @@
         ? "AI Frontier Matrix 🌐 追踪全球 Top 7 桌面与原生 AI 智能体生态矩阵"
         : "AI Frontier Matrix 🌐 24/7 Automated Top Desktop AI & Autonomous Agents Matrix";
       const text = isZh
-        ? "实时追踪 Google Antigravity、OpenAI Codex、Claude Code、Grok Bot、DeepSeek Harness 与 Trae："
-        : "Real-time tracking of Google Antigravity, OpenAI Codex, Claude Code, Grok Bot, DeepSeek Harness & Trae:";
+        ? "实时追踪 Google Antigravity、OpenAI Codex、Claude Code、Grok Bot 与 DeepSeek Harness："
+        : "Real-time tracking of Google Antigravity, OpenAI Codex, Claude Code, Grok Bot & DeepSeek Harness:";
 
       if (navigator.share) {
         navigator.share({ title, text, url: shareUrl }).catch(() => {});
