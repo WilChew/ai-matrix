@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.12] - 2026-12-01
+
+### 🧹 Remove GitHub Copilot CLI (2026-12-01)
+
+- **Removed `GitHub Copilot CLI` (`github/copilot-cli`)** from both the AI Agents dashboard (`sec-agent-copilot`, `AGENTS_META`, `DEFAULT_AGENT_RELEASES`, quick-jump bar) and `scripts/auto_sync.py`.
+- **Active Automated AI Agents (6)**: Google Antigravity, OpenAI Codex CLI, Claude Code, Grok Bot, DeepSeek Harness, and Trae AI.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.11] - 2026-12-01
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-01)
