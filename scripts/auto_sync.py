@@ -37,12 +37,6 @@ AGENT_REPOS = [
         "url_prefix": "https://github.com/openai/codex/releases/tag/"
     },
     {
-        "brand_key": "copilot",
-        "name": "GitHub Copilot CLI",
-        "repo": "github/copilot-cli",
-        "url_prefix": "https://github.com/github/copilot-cli/releases/tag/"
-    },
-    {
         "brand_key": "deepseek",
         "name": "DeepSeek Harness",
         "repo": "deepseek-ai/deepseek-harness",
