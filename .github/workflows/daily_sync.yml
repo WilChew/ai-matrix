@@ -70,3 +70,7 @@ jobs:
             --title "$TITLE" \
             --notes-file release_notes.md \
             --target main
+
+      - name: Notify IndexNow Search Engines
+        if: steps.sync_step.outputs.has_updates == 'true'
+        run: python scripts/auto_sync.py --ping-indexnow
