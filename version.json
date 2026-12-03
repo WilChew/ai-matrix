@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.14",
-  "title": "v2.3.14 - Automated Frontier Sync: Claude Code, OpenAI Codex CLI",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-02)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.334`** (2026.12.01): Autonomous agent capability enhancements\n- **OpenAI Codex CLI `rust-v0.173.0`** (2026.12.02): 0.173.0\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.15",
+  "title": "v2.3.15 - Automated Frontier Sync: Claude Code",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-03)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.335`** (2026.12.03): Autonomous agent capability enhancements\n\n- **Author**: `Wil Chew@2026`"
 }
