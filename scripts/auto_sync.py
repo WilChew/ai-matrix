@@ -356,7 +356,34 @@ def update_readme_table(live_agents, today_str):
         f.write(readme)
     print(f"✓ Updated live version table in {README_MD}")
 
+def notify_indexnow():
+    """Automatically ping IndexNow (Bing, Yandex, etc.) after updates."""
+    key = "4f8e2c9a1b7d4e6f8a3c5d7e9b1a2c3d"
+    payload = json.dumps({
+        "host": "wilchew.github.io",
+        "key": key,
+        "keyLocation": f"https://wilchew.github.io/ai-matrix/{key}.txt",
+        "urlList": [
+            "https://wilchew.github.io/ai-matrix/",
+            "https://wilchew.github.io/ai-matrix/feed.xml"
+        ]
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.indexnow.org/indexnow",
+        data=payload,
+        headers={"Content-Type": "application/json; charset=utf-8"},
+        method="POST"
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            print(f"✓ IndexNow pinged successfully (HTTP {resp.status})")
+    except Exception as e:
+        print(f"[Warning] IndexNow ping skipped/failed: {e}")
+
 def main():
+    if "--ping-indexnow" in sys.argv:
+        notify_indexnow()
+        return
     dry_run = "--dry-run" in sys.argv
     force_sync = "--force" in sys.argv
     print(f"=== Starting Frontier AI & Agent Auto-Sync (Dry-run: {dry_run}, Force: {force_sync}) ===")
