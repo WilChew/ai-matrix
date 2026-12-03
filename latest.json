@@ -1,0 +1,48 @@
+{
+  "dashboard_version": "v2.3.18",
+  "updated_at": "2026-12-03",
+  "live_url": "https://wilchew.github.io/ai-matrix/",
+  "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
+  "agents": {
+    "claudecode": {
+      "brand_key": "claudecode",
+      "tag": "v2.1.335",
+      "date": "2026.12.03",
+      "headline": "Autonomous agent capability enhancements",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "source": "Claude Code"
+    },
+    "codex": {
+      "brand_key": "codex",
+      "tag": "rust-v0.173.0",
+      "date": "2026.12.02",
+      "headline": "0.173.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "source": "OpenAI Codex CLI"
+    },
+    "deepseek": {
+      "brand_key": "deepseek",
+      "tag": "dsh-v0.2.3-alpha.3",
+      "date": "2026.11.28",
+      "headline": "v0.2.3-alpha.3",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+      "source": "DeepSeek Harness"
+    },
+    "antigravity": {
+      "brand_key": "antigravity",
+      "tag": "v2.37.0",
+      "date": "2026.11.30",
+      "headline": "Model selector upgrade prompts and drag-in links and conversations",
+      "url": "https://antigravity.google/docs/changelog#rel-hub-2.37.0",
+      "source": "Antigravity Desktop"
+    },
+    "grok": {
+      "brand_key": "grok",
+      "tag": "v2026.11.25",
+      "date": "2026.11.25",
+      "headline": "xAI Grok Platform & Agent Release Notes Update",
+      "url": "https://docs.grok.com/developers/release-notes",
+      "source": "Grok Bot (xAI Cloud Teammate)"
+    }
+  }
+}
