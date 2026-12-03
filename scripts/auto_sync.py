@@ -25,6 +25,8 @@ RELEASE_NOTES_MD = os.path.join(PROJECT_ROOT, "release_notes.md")
 FEED_XML = os.path.join(PROJECT_ROOT, "feed.xml")
 SITEMAP_XML = os.path.join(PROJECT_ROOT, "sitemap.xml")
 README_MD = os.path.join(PROJECT_ROOT, "README.md")
+LLMS_TXT = os.path.join(PROJECT_ROOT, "llms.txt")
+LATEST_JSON = os.path.join(PROJECT_ROOT, "latest.json")
 
 AGENT_REPOS = [
     {
@@ -380,9 +382,73 @@ def notify_indexnow():
     except Exception as e:
         print(f"[Warning] IndexNow ping skipped/failed: {e}")
 
+def generate_llms_txt(live_agents, today_str):
+    """Generate llms.txt for AI search engines (ChatGPT, Claude, Perplexity)."""
+    order = ["antigravity", "codex", "claudecode", "grok", "deepseek"]
+    lines = [
+        "# AI Frontier Matrix",
+        "",
+        "> 24/7 automated intelligence dashboard tracking frontier AI models and autonomous AI agents.",
+        "",
+        f"Last Updated: {today_str}",
+        "Live Dashboard: https://wilchew.github.io/ai-matrix/",
+        "RSS Feed: https://wilchew.github.io/ai-matrix/feed.xml",
+        "JSON API: https://wilchew.github.io/ai-matrix/latest.json",
+        "GitHub Repository: https://github.com/WilChew/ai-matrix",
+        "",
+        "## Latest Tracked AI Agent Releases",
+        ""
+    ]
+    for key in order:
+        rel = live_agents.get(key)
+        if rel:
+            lines.append(f"- **{rel['source']}**: `{rel['tag']}` ({rel['date']}) — {rel['headline']} ([Source]({rel['url']}))")
+    lines.extend([
+        "",
+        "## Tracked Frontier Model Families",
+        "",
+        "- Google Gemini (Gemini 4 Neon / Argon / Carbon)",
+        "- OpenAI ChatGPT (GPT-6.2 Astra / Sol / Terra)",
+        "- Anthropic Claude (Claude 5.5 / 5.2 Fable / Opus / Sonnet)",
+        "- Microsoft Copilot (Copilot Workspace & Phi-4)",
+        "- xAI Grok (Grok 4.7 / Grok 4)",
+        "- DeepSeek (DeepSeek-V4.1 / V4-Pro & R1)",
+        "- ByteDance Doubao (Doubao 2.1 Pro / Turbo & 2.0 Code)",
+        ""
+    ])
+    with open(LLMS_TXT, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+    print(f"✓ Generated {LLMS_TXT}")
+
+def generate_latest_json(live_agents, new_ver, today_str):
+    """Generate public zero-auth latest.json API endpoint on GitHub Pages."""
+    payload = {
+        "dashboard_version": new_ver,
+        "updated_at": today_str,
+        "live_url": "https://wilchew.github.io/ai-matrix/",
+        "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
+        "agents": live_agents
+    }
+    with open(LATEST_JSON, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2, ensure_ascii=False)
+    print(f"✓ Generated {LATEST_JSON}")
+
 def main():
     if "--ping-indexnow" in sys.argv:
         notify_indexnow()
+        return
+    if "--refresh-feeds" in sys.argv:
+        live_agents = fetch_agent_releases()
+        today_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+        cur_ver = "v2.3.18"
+        if os.path.exists(VERSION_JSON):
+            with open(VERSION_JSON, "r", encoding="utf-8") as f:
+                cur_ver = json.load(f).get("version", cur_ver)
+        generate_rss_feed(live_agents, cur_ver, today_str)
+        generate_llms_txt(live_agents, today_str)
+        generate_latest_json(live_agents, cur_ver, today_str)
+        update_sitemap(today_str)
+        update_readme_table(live_agents, today_str)
         return
     dry_run = "--dry-run" in sys.argv
     force_sync = "--force" in sys.argv
@@ -494,8 +560,10 @@ def main():
         f.write(release_notes_text)
     print(f"✓ Written {RELEASE_NOTES_MD}")
 
-    # Update RSS feed, sitemap, and README snapshot table
+    # Update RSS feed, llms.txt, latest.json, sitemap, and README snapshot table
     generate_rss_feed(live_agents, new_ver, today_str)
+    generate_llms_txt(live_agents, today_str)
+    generate_latest_json(live_agents, new_ver, today_str)
     update_sitemap(today_str)
     update_readme_table(live_agents, today_str)
 
