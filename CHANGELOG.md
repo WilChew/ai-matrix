@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.18] - 2026-12-03
+
+### 🤖 AI Search Discovery & Open Data API (2026-12-03)
+
+- **Added `llms.txt`**: Machine-readable Markdown summary auto-synced for AI search engines (ChatGPT, Claude, Perplexity).
+- **Added `latest.json`**: Zero-auth public JSON endpoint at `https://wilchew.github.io/ai-matrix/latest.json` for developers, bots, and integrations.
+- **Added `LICENSE`**: Official MIT License file for GitHub repository recognition and open-source directory eligibility.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.17] - 2026-12-03
 
 ### 📡 Automated IndexNow Search Engine Push (2026-12-03)
