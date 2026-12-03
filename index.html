@@ -10,24 +10,44 @@
 
   <title>AI Frontier Matrix · Autonomous AI Models & Agents Dashboard</title>
 
-    <meta name="description" content="24/7 automated intelligence matrix tracking global top desktop AI ecosystems & autonomous agents: Google Antigravity, OpenAI Codex, Claude Code, Copilot, Grok Bot, DeepSeek Harness, Trae.">
-  <meta name="keywords" content="AI models, AI agents, Claude Code, DeepSeek Harness, OpenAI Codex, Google Antigravity, Copilot Workspace, Grok Bot, Trae AI, frontier models, LLM ranking">
+  <meta name="description" content="24/7 automated intelligence matrix tracking global top desktop AI models & autonomous agents: Google Antigravity, OpenAI Codex, Claude Code, Grok Bot, DeepSeek Harness.">
+  <meta name="keywords" content="AI models, AI agents, Claude Code, DeepSeek Harness, OpenAI Codex, Google Antigravity, Grok Bot, Gemini, ChatGPT, Claude, DeepSeek, Doubao, frontier models, AI changelog tracker">
   <meta name="author" content="Wil Chew@2026">
   <link rel="canonical" href="https://wilchew.github.io/ai-matrix/">
+  <link rel="alternate" type="application/rss+xml" title="AI Frontier Matrix Release Feed" href="https://wilchew.github.io/ai-matrix/feed.xml">
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://wilchew.github.io/ai-matrix/">
-  <meta property="og:title" content="AI Frontier Matrix 🌐 Top Desktop AI & Autonomous Agents">
-  <meta property="og:description" content="24/7 automated tracking of top desktop-enabled AI ecosystems: Antigravity, Codex, Claude Code, Copilot, Grok Bot, DeepSeek Harness, Trae.">
-  <meta property="og:image" content="https://raw.githubusercontent.com/WilChew/ai-matrix/main/.github/social-preview.png">
+  <meta property="og:title" content="AI Frontier Matrix 🌐 Top AI Models & Autonomous Agents Tracker">
+  <meta property="og:description" content="24/7 automated tracking of top AI models & autonomous agents: Google Antigravity, OpenAI Codex, Claude Code, Grok Bot, DeepSeek Harness.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/WilChew/ai-matrix/main/.github/preview-desktop.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://wilchew.github.io/ai-matrix/">
-  <meta name="twitter:title" content="AI Frontier Matrix 🌐 Top Desktop AI & Autonomous Agents">
-  <meta name="twitter:description" content="24/7 automated tracking of top desktop-enabled AI ecosystems: Antigravity, Codex, Claude Code, Copilot, Grok Bot, DeepSeek Harness, Trae.">
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/WilChew/ai-matrix/main/.github/social-preview.png">
+  <meta name="twitter:title" content="AI Frontier Matrix 🌐 Top AI Models & Autonomous Agents Tracker">
+  <meta name="twitter:description" content="24/7 automated tracking of top AI models & autonomous agents: Google Antigravity, OpenAI Codex, Claude Code, Grok Bot, DeepSeek Harness.">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/WilChew/ai-matrix/main/.github/preview-desktop.png">
+
+  <!-- Structured Data (JSON-LD) for Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "AI Frontier Matrix",
+    "url": "https://wilchew.github.io/ai-matrix/",
+    "description": "24/7 automated intelligence dashboard tracking frontier AI models and autonomous desktop agents (Google Antigravity, OpenAI Codex, Claude Code, Grok Bot, DeepSeek Harness).",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "All",
+    "inLanguage": ["en", "zh-CN"],
+    "author": {
+      "@type": "Person",
+      "name": "Wil Chew"
+    },
+    "license": "https://opensource.org/licenses/MIT"
+  }
+  </script>
 
 
   <style>
@@ -6225,6 +6245,9 @@
           </nav>
 
           <div class="nav-social-actions">
+            <button type="button" class="nav-share-btn" onclick="exportBriefCard()" title="Export Daily Brief Card (PNG)" aria-label="Export Brief Card PNG">
+              <span class="icon">📸</span>
+            </button>
             <button type="button" class="nav-share-btn" onclick="shareMatrix()" title="Share AI Frontier Matrix">
               <span class="icon">🔗</span>
               <span class="btn-label" data-i18n="shareBtn">Share</span>
@@ -7196,7 +7219,7 @@
 
     <footer class="dashboard-footer">
 
-      <p>Wil Chew@2026</p>
+      <p>Wil Chew@2026 · <a href="feed.xml" target="_blank" rel="noopener noreferrer" style="color: var(--neon-cyan); text-decoration: none;">📡 RSS Feed</a> · <a href="https://github.com/WilChew/ai-matrix" target="_blank" rel="noopener noreferrer" style="color: var(--text-sub); text-decoration: none;">GitHub</a></p>
 
       <p style="opacity: 0.6; margin-top: 4px;" data-i18n="footerSub">Gemini · ChatGPT · Claude · Qwen · Mistral · Autonomous cloud streaming &amp; validation</p>
 
@@ -7362,7 +7385,7 @@
 
 
 
-    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V19';
+    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V20';
 
     const RADAR_CHECKPOINT_KEY = 'RADAR_CHECKPOINT_KEY_V3';
 
@@ -7380,7 +7403,7 @@
 
     let brandSubFilters = { gemini: 'all', chatgpt: 'all', claude: 'all', qwen: 'all', mistral: 'all', deepseek: 'all', copilot: 'all', grok: 'all', muse: 'all', bytedance: 'all' };
 
-    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V17';
+    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V18';
 
     const AGENT_SYNC_CHECKPOINT_KEY = 'AGENT_SYNC_CHECKPOINT_V3';
 
@@ -9367,6 +9390,23 @@
 
       claudecode: [
 
+        {
+          id: "claudecode-v2.1.335",
+          tag: "v2.1.335",
+          date: "2026.12.03",
+          source: "Claude Code",
+          url: "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+          headline_zh: "官方版本发布：Autonomous agent capability enhancements",
+          headline_en: "Official release: Autonomous agent capability enhancements",
+          bullets_zh: [
+            "通过 GitHub Actions 云端定时检测发现的新官方版本发布。",
+            "支持多轮复杂代理自主规划与更深度的终端/IDE交互协同。"
+          ],
+          bullets_en: [
+            "Official agent release detected via automated GitHub Actions cloud sync.",
+            "Enhanced autonomous tool usage, execution workflows, and deep IDE synergy."
+          ]
+        },
         {
           id: "claudecode-v2.1.334",
           tag: "v2.1.334",
@@ -11484,8 +11524,8 @@
       const isZh = currentLang === 'zh';
       const shareUrl = window.location.href.split('#')[0];
       const title = isZh 
-        ? "AI Frontier Matrix 🌐 追踪全球 Top 7 桌面与原生 AI 智能体生态矩阵"
-        : "AI Frontier Matrix 🌐 24/7 Automated Top Desktop AI & Autonomous Agents Matrix";
+        ? "AI Frontier Matrix 🌐 追踪全球 5 大 AI 智能体与 7 大前沿模型矩阵"
+        : "AI Frontier Matrix 🌐 24/7 Automated Frontier AI Models & Agents Tracker";
       const text = isZh
         ? "实时追踪 Google Antigravity、OpenAI Codex、Claude Code、Grok Bot 与 DeepSeek Harness："
         : "Real-time tracking of Google Antigravity, OpenAI Codex, Claude Code, Grok Bot & DeepSeek Harness:";
@@ -11500,6 +11540,127 @@ ${shareUrl}`).then(() => {
           showToast(isZh ? "链接已复制！" : "URL Copied!");
         });
       }
+    }
+
+    function exportBriefCard() {
+      const isZh = currentLang === 'zh';
+      const canvas = document.createElement('canvas');
+      const w = 1080, h = 680;
+      canvas.width = w;
+      canvas.height = h;
+      const ctx = canvas.getContext('2d');
+
+      // Background gradient
+      const bg = ctx.createLinearGradient(0, 0, w, h);
+      bg.addColorStop(0, '#030812');
+      bg.addColorStop(0.5, '#071326');
+      bg.addColorStop(1, '#040a18');
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, w, h);
+
+      // Subtle glow accents
+      const g1 = ctx.createRadialGradient(180, 120, 20, 180, 120, 320);
+      g1.addColorStop(0, 'rgba(0, 229, 255, 0.16)');
+      g1.addColorStop(1, 'rgba(0, 229, 255, 0)');
+      ctx.fillStyle = g1;
+      ctx.fillRect(0, 0, w, h);
+
+      const g2 = ctx.createRadialGradient(900, 560, 20, 900, 560, 340);
+      g2.addColorStop(0, 'rgba(139, 92, 246, 0.16)');
+      g2.addColorStop(1, 'rgba(139, 92, 246, 0)');
+      ctx.fillStyle = g2;
+      ctx.fillRect(0, 0, w, h);
+
+      // Header
+      ctx.fillStyle = '#00e5ff';
+      ctx.font = 'bold 18px system-ui, -apple-system, sans-serif';
+      ctx.fillText('AI FRONTIER MATRIX · LIVE INTELLIGENCE BRIEF', 56, 68);
+
+      const today = new Date().toISOString().slice(0, 10);
+      ctx.fillStyle = '#94a3b8';
+      ctx.font = '600 18px system-ui, -apple-system, sans-serif';
+      ctx.textAlign = 'right';
+      ctx.fillText(today, w - 56, 68);
+      ctx.textAlign = 'left';
+
+      ctx.fillStyle = '#f8fafc';
+      ctx.font = 'bold 34px system-ui, -apple-system, sans-serif';
+      ctx.fillText(isZh ? '全球 5 大 AI Agent 最新版本速览' : 'Top 5 Autonomous AI Agents · Latest Releases', 56, 114);
+
+      // Divider
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.12)';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(56, 140);
+      ctx.lineTo(w - 56, 140);
+      ctx.stroke();
+
+      // Rows for 5 agents
+      const order = ['antigravity', 'codex', 'claudecode', 'grok', 'deepseek'];
+      const accents = {
+        antigravity: '#3186ff',
+        codex: '#10b981',
+        claudecode: '#f97316',
+        grok: '#e2e8f0',
+        deepseek: '#00d2ff'
+      };
+      let y = 172;
+      order.forEach((key) => {
+        const meta = AGENTS_META[key];
+        const list = (typeof LIVE_AGENT_RELEASES !== 'undefined' && LIVE_AGENT_RELEASES[key]) ? LIVE_AGENT_RELEASES[key] : (DEFAULT_AGENT_RELEASES[key] || []);
+        const latest = list[0] || {};
+        // Card box
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.78)';
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.1)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.roundRect(56, y, w - 112, 76, 12);
+        ctx.fill();
+        ctx.stroke();
+
+        // Left accent bar
+        ctx.fillStyle = accents[key] || '#00e5ff';
+        ctx.beginPath();
+        ctx.roundRect(56, y, 6, 76, [12, 0, 0, 12]);
+        ctx.fill();
+
+        // Name & headline
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = 'bold 21px system-ui, -apple-system, sans-serif';
+        ctx.fillText(meta ? meta.name : key, 82, y + 32);
+
+        const hl = isZh ? (latest.headline_zh || latest.headline_en || '') : (latest.headline_en || latest.headline_zh || '');
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = '15px system-ui, -apple-system, sans-serif';
+        ctx.fillText(hl.slice(0, 62) + (hl.length > 62 ? '…' : ''), 82, y + 58);
+
+        // Version & Date on right
+        ctx.textAlign = 'right';
+        ctx.fillStyle = accents[key] || '#00e5ff';
+        ctx.font = 'bold 20px ui-monospace, SFMono-Regular, monospace';
+        ctx.fillText(latest.tag || '-', w - 80, y + 32);
+
+        ctx.fillStyle = '#64748b';
+        ctx.font = '14px ui-monospace, SFMono-Regular, monospace';
+        ctx.fillText(latest.date || '', w - 80, y + 56);
+        ctx.textAlign = 'left';
+
+        y += 90;
+      });
+
+      // Footer
+      ctx.fillStyle = '#64748b';
+      ctx.font = '16px system-ui, -apple-system, sans-serif';
+      ctx.fillText('Live Dashboard: https://wilchew.github.io/ai-matrix/', 56, h - 32);
+      ctx.textAlign = 'right';
+      ctx.fillText('Wil Chew@2026 · 24/7 GitHub Actions Sync', w - 56, h - 32);
+      ctx.textAlign = 'left';
+
+      const link = document.createElement('a');
+      link.download = `ai-frontier-brief-${today}.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+      showToast(isZh ? '已生成并下载今日战报图 (PNG) 📸' : 'Daily Brief Card downloaded (PNG) 📸');
     }
 </script>
 
