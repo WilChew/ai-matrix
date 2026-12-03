@@ -54,7 +54,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html version.json CHANGELOG.md feed.xml sitemap.xml README.md
+          git add index.html version.json CHANGELOG.md feed.xml sitemap.xml README.md llms.txt latest.json
           git commit -m "chore(sync): automated frontier models & agent releases update [skip ci]"
           git push origin main
 
