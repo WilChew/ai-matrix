@@ -1,0 +1,27 @@
+# AI Frontier Matrix
+
+> 24/7 automated intelligence dashboard tracking frontier AI models and autonomous AI agents.
+
+Last Updated: 2026-12-03
+Live Dashboard: https://wilchew.github.io/ai-matrix/
+RSS Feed: https://wilchew.github.io/ai-matrix/feed.xml
+JSON API: https://wilchew.github.io/ai-matrix/latest.json
+GitHub Repository: https://github.com/WilChew/ai-matrix
+
+## Latest Tracked AI Agent Releases
+
+- **Antigravity Desktop**: `v2.37.0` (2026.11.30) — Model selector upgrade prompts and drag-in links and conversations ([Source](https://antigravity.google/docs/changelog#rel-hub-2.37.0))
+- **OpenAI Codex CLI**: `rust-v0.173.0` (2026.12.02) — 0.173.0 ([Source](https://github.com/openai/codex/releases/tag/rust-v0.173.0))
+- **Claude Code**: `v2.1.335` (2026.12.03) — Autonomous agent capability enhancements ([Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.335))
+- **Grok Bot (xAI Cloud Teammate)**: `v2026.11.25` (2026.11.25) — xAI Grok Platform & Agent Release Notes Update ([Source](https://docs.grok.com/developers/release-notes))
+- **DeepSeek Harness**: `dsh-v0.2.3-alpha.3` (2026.11.28) — v0.2.3-alpha.3 ([Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3))
+
+## Tracked Frontier Model Families
+
+- Google Gemini (Gemini 4 Neon / Argon / Carbon)
+- OpenAI ChatGPT (GPT-6.2 Astra / Sol / Terra)
+- Anthropic Claude (Claude 5.5 / 5.2 Fable / Opus / Sonnet)
+- Microsoft Copilot (Copilot Workspace & Phi-4)
+- xAI Grok (Grok 4.7 / Grok 4)
+- DeepSeek (DeepSeek-V4.1 / V4-Pro & R1)
+- ByteDance Doubao (Doubao 2.1 Pro / Turbo & 2.0 Code)
