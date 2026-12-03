@@ -53,9 +53,12 @@ _Last auto-synced: `2026-12-03` via GitHub Actions_
 
 ---
 
-## 📦 Versioning & Changelog
+## 📦 Open Data, RSS & Versioning
 
-All versions follow [Semantic Versioning](https://semver.org/). See [CHANGELOG.md](./CHANGELOG.md) or subscribe via [RSS Feed (`feed.xml`)](https://wilchew.github.io/ai-matrix/feed.xml).
+- **Free JSON API**: [`https://wilchew.github.io/ai-matrix/latest.json`](https://wilchew.github.io/ai-matrix/latest.json)
+- **AI Crawler Index (`llms.txt`)**: [`https://wilchew.github.io/ai-matrix/llms.txt`](https://wilchew.github.io/ai-matrix/llms.txt)
+- **RSS Feed**: [`https://wilchew.github.io/ai-matrix/feed.xml`](https://wilchew.github.io/ai-matrix/feed.xml)
+- **Changelog**: All versions follow [Semantic Versioning](https://semver.org/). See [CHANGELOG.md](./CHANGELOG.md).
 
 ---
 
