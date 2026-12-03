@@ -1,42 +1,66 @@
 # AI Frontier Matrix 🌐
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-00e5ff?style=for-the-badge&logo=github)](https://wilchew.github.io/ai-matrix/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+[![RSS Feed](https://img.shields.io/badge/RSS-Subscribe_Feed-f97316?style=for-the-badge&logo=rss)](https://wilchew.github.io/ai-matrix/feed.xml)
 [![Latest Release](https://img.shields.io/github/v/release/WilChew/ai-matrix?style=for-the-badge&color=10a37f)](https://github.com/WilChew/ai-matrix/releases)
 [![Visitors](https://komarev.com/ghpvc/?username=WilChew-ai-matrix&label=Visitors&color=00e5ff&style=for-the-badge)](https://github.com/WilChew/ai-matrix)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
-A high-performance, responsive frontier intelligence dashboard tracking global top AI laboratories that provide official native **Desktop Applications** and **Desktop / Autonomous AI Agents**.
+> **24/7 Automated Intelligence Dashboard** tracking global frontier **AI Models** (Gemini, ChatGPT, Claude, Copilot, Grok, DeepSeek, Doubao) and **Autonomous AI Agents** — zero external dependencies, single-file architecture, instant EN / 中文 switching.
+>
+> **24/7 全自动前沿 AI 情报看板**：一站式实时追踪全球主流大模型与 5 大自主 AI Agent 官方发布动态，纯原生零外部依赖，支持中英双语切换与一键导出战报图。
 
-🔗 **Live Deployment**: [https://wilchew.github.io/ai-matrix/](https://wilchew.github.io/ai-matrix/)
+🔗 **Live Deployment / 在线访问**: [https://wilchew.github.io/ai-matrix/](https://wilchew.github.io/ai-matrix/)
 
 ---
 
-## ✨ Features (v2.3.7 Desktop & Native AI Agents Roster)
+## 📸 Preview / 实机预览
 
-- **Top 7 Desktop & Native Agent AI Ecosystems**:
-  1. **Google DeepMind** (Gemini 4 Neon / Argon / Carbon · Native App: *Google Antigravity Desktop Orchestrator*)
-  2. **OpenAI** (GPT-6.2 Astra / Sol / Terra · Native App: *ChatGPT Desktop macOS/Windows* & *Codex*)
-  3. **Anthropic** (Claude 5.5 / 5.2 Fable / Opus / Sonnet · Native App: *Claude Desktop macOS/Windows with MCP* & *Claude Code*)
-  4. **Microsoft** (Copilot Workspace & Phi-4 · Native App: *Windows Copilot* & *GitHub Copilot Workspace*)
-  5. **xAI** (Grok 4.7 / Grok 4 · Official Agent: *Grok Bot* at [https://x.ai/bot](https://x.ai/bot) with 24/7 cloud execution, desktop/terminal/browser control)
-  6. **DeepSeek** (DeepSeek-V4.1 / V4-Pro & R1 · Official Agent: *DeepSeek Harness Agent* at [https://www.deepseek.com/en/harness/](https://www.deepseek.com/en/harness/))
-  7. **ByteDance** (Doubao 2.1 Pro / Turbo & 2.0 Code · Native App: *Trae AI Native Desktop IDE / Agent*)
-- **Pure Native Desktop & Agent Focus**: Excluded web-only, mobile-only, and CLI-only models without standalone desktop client or native desktop agent support.
-- **24/7 Automated Sync**: GitHub Actions scheduled cron runs 4 times daily to detect new agent releases and auto-deploy.
-- **Ultra-Compact Mobile UX**: Single-row 7-logo filter ribbon, 46px compact tiles, centered detail modals.
-- **Bilingual**: Instant English & Chinese (`EN` / `中文`) runtime localization.
-- **Zero External Dependencies**: Pure vanilla HTML5, CSS3, JavaScript.
+| Desktop (1440×900) | Mobile (390×844) |
+| :---: | :---: |
+| ![Desktop Preview](.github/preview-desktop.png) | ![Mobile Preview](.github/preview-mobile.png) |
+
+---
+
+## 🚀 Live AI Agents Tracker / 实时同步状态
+
+<!-- AUTO-SYNC-TABLE-START -->
+| Ecosystem / Agent | Latest Version | Release Date | Official Source |
+| :--- | :--- | :--- | :--- |
+| **Antigravity Desktop** | `v2.37.0` | 2026.11.30 | [Changelog](https://antigravity.google/docs/changelog#rel-hub-2.37.0) |
+| **OpenAI Codex CLI** | `rust-v0.173.0` | 2026.12.02 | [Changelog](https://github.com/openai/codex/releases/tag/rust-v0.173.0) |
+| **Claude Code** | `v2.1.335` | 2026.12.03 | [Changelog](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) |
+| **Grok Bot (xAI Cloud Teammate)** | `v2026.11.25` | 2026.11.25 | [Changelog](https://docs.grok.com/developers/release-notes) |
+| **DeepSeek Harness** | `dsh-v0.2.3-alpha.3` | 2026.11.28 | [Changelog](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3) |
+
+_Last auto-synced: `2026-12-03` via GitHub Actions_
+<!-- AUTO-SYNC-TABLE-END -->
+
+---
+
+## ✨ Key Highlights / 核心特性
+
+- **5 Automated AI Agent Ecosystems (5 大自动巡检 AI Agent)**：
+  1. **Google Antigravity** (`antigravity.google/docs/changelog`)
+  2. **OpenAI Codex CLI** (`openai/codex` GitHub Releases)
+  3. **Claude Code** (`anthropics/claude-code` GitHub Releases)
+  4. **Grok Bot / xAI** (`docs.grok.com/developers/release-notes`)
+  5. **DeepSeek Harness** (`deepseek-ai/deepseek-harness` GitHub Releases)
+- **7 Frontier Model Families (7 大基础模型谱系)**：Google Gemini, OpenAI ChatGPT, Anthropic Claude, Microsoft Copilot/Phi-4, xAI Grok, DeepSeek, ByteDance Doubao (via OpenRouter live catalog).
+- **24/7 Cloud Auto-Sync + RSS Feed**：GitHub Actions runs 4 times daily to update `index.html`, `feed.xml`, `sitemap.xml`, `CHANGELOG.md`, and this README table automatically.
+- **One-Click Daily Brief PNG (一键导出战报卡片)**：Click `📸` in the header to export a share-ready PNG snapshot card of all 5 AI Agents.
+- **Zero External Dependencies**：Pure vanilla HTML5, CSS3, JavaScript.
 
 ---
 
 ## 📦 Versioning & Changelog
 
-All versions follow [Semantic Versioning](https://semver.org/). See [CHANGELOG.md](./CHANGELOG.md) for full release details.
+All versions follow [Semantic Versioning](https://semver.org/). See [CHANGELOG.md](./CHANGELOG.md) or subscribe via [RSS Feed (`feed.xml`)](https://wilchew.github.io/ai-matrix/feed.xml).
 
 ---
 
-## 👤 Author
+## ⭐ Star History & Support
 
-**Wil Chew@2026**
-- GitHub: [@WilChew](https://github.com/WilChew)
-- Project: [ai-matrix](https://github.com/WilChew/ai-matrix)
+If this dashboard saves you time tracking AI releases, please consider giving it a **Star ⭐**!
+
+**Author**: `Wil Chew@2026` · [@WilChew](https://github.com/WilChew)
