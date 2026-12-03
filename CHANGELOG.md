@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.17] - 2026-12-03
+
+### 📡 Automated IndexNow Search Engine Push (2026-12-03)
+
+- **Zero-Touch Search Indexing**: Added IndexNow verification key (`4f8e2c9a1b7d4e6f8a3c5d7e9b1a2c3d.txt`) and `notify_indexnow()` in `scripts/auto_sync.py` + `.github/workflows/daily_sync.yml`.
+- Every automated 24/7 sync now automatically notifies Bing, Yandex, Naver, and IndexNow crawlers of updates to the dashboard and RSS feed without manual intervention.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.16] - 2026-12-03
 
 ### 🎨 UI & Localization Fixes (2026-12-03)
