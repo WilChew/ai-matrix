@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.16] - 2026-12-03
+
+### 🎨 UI & Localization Fixes (2026-12-03)
+
+- **Enlarged Timeline Filter Logos**: Fixed class/attribute mismatch (`.tl-filter-btn`, `data-filter`) so all 8 brand filter pills render with 44px+ pill height and 22px crisp vector logos, and clicking filters the timeline properly.
+- **Fixed Initial English & Share Translation**: Removed duplicate `shareBtn` overwrite in `I18N.en` and added `shareBtn: "分享"` to `I18N.zh`, ensuring initial load is 100% English (`Share`) and toggles cleanly to `分享` when switching to Chinese.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.15] - 2026-12-03
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-03)
