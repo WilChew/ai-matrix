@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.15",
-  "title": "v2.3.15 - Automated Frontier Sync: Claude Code",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-03)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.335`** (2026.12.03): Autonomous agent capability enhancements\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.16",
+  "title": "v2.3.16 - Enlarge Timeline Brand Filter Logos & Fix Share i18n",
+  "release_notes": "### 🎨 UI & Localization Fixes (2026-12-03)\n\n- **Enlarged Timeline Filter Logos**: Fixed class/attribute mismatch (`.tl-filter-btn`, `data-filter`) so all 8 brand filter pills render with 44px+ pill height and 22px crisp vector logos, and clicking filters the timeline properly.\n- **Fixed Initial English & Share Translation**: Removed duplicate `shareBtn` overwrite in `I18N.en` and added `shareBtn: \"分享\"` to `I18N.zh`, ensuring initial load is 100% English (`Share`) and toggles cleanly to `分享` when switching to Chinese.\n- **Author**: `Wil Chew@2026`"
 }
