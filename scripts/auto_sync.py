@@ -22,6 +22,9 @@ INDEX_HTML = os.path.join(PROJECT_ROOT, "index.html")
 VERSION_JSON = os.path.join(PROJECT_ROOT, "version.json")
 CHANGELOG_MD = os.path.join(PROJECT_ROOT, "CHANGELOG.md")
 RELEASE_NOTES_MD = os.path.join(PROJECT_ROOT, "release_notes.md")
+FEED_XML = os.path.join(PROJECT_ROOT, "feed.xml")
+SITEMAP_XML = os.path.join(PROJECT_ROOT, "sitemap.xml")
+README_MD = os.path.join(PROJECT_ROOT, "README.md")
 
 AGENT_REPOS = [
     {
@@ -277,6 +280,82 @@ def bump_html_cache_keys(html):
     html = re.sub(r'(DASHBOARD_AGENT_RELEASES_V)(\d+)', repl_agents, html)
     return html
 
+def generate_rss_feed(live_agents, new_ver, today_str):
+    """Generate RSS 2.0 feed.xml for search engines and RSS readers."""
+    items = []
+    sorted_agents = sorted(live_agents.values(), key=lambda x: x.get("date", ""), reverse=True)
+    now_rfc = datetime.datetime.now(datetime.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    for rel in sorted_agents:
+        title = html_lib.escape(f"{rel['source']} {rel['tag']} ({rel['date']})")
+        link = html_lib.escape(rel.get("url", "https://wilchew.github.io/ai-matrix/"))
+        desc = html_lib.escape(rel.get("headline", "Official release update"))
+        guid = html_lib.escape(f"{rel['brand_key']}-{rel['tag']}")
+        items.append(
+            f"    <item>\n"
+            f"      <title>{title}</title>\n"
+            f"      <link>{link}</link>\n"
+            f"      <guid isPermaLink=\"false\">{guid}</guid>\n"
+            f"      <description>{desc}</description>\n"
+            f"      <pubDate>{now_rfc}</pubDate>\n"
+            f"    </item>"
+        )
+    rss = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        '  <channel>\n'
+        '    <title>AI Frontier Matrix · Releases &amp; Models Feed</title>\n'
+        '    <link>https://wilchew.github.io/ai-matrix/</link>\n'
+        '    <atom:link href="https://wilchew.github.io/ai-matrix/feed.xml" rel="self" type="application/rss+xml"/>\n'
+        '    <description>24/7 automated tracking of Google Antigravity, OpenAI Codex, Claude Code, Grok Bot &amp; DeepSeek Harness.</description>\n'
+        f'    <lastBuildDate>{now_rfc}</lastBuildDate>\n'
+        + "\n".join(items) + "\n"
+        '  </channel>\n'
+        '</rss>\n'
+    )
+    with open(FEED_XML, "w", encoding="utf-8") as f:
+        f.write(rss)
+    print(f"✓ Generated {FEED_XML} ({new_ver} / {today_str})")
+
+def update_sitemap(today_str):
+    if os.path.exists(SITEMAP_XML):
+        with open(SITEMAP_XML, "r", encoding="utf-8") as f:
+            sm = f.read()
+        sm = re.sub(r'<lastmod>[^<]+</lastmod>', f'<lastmod>{today_str}</lastmod>', sm)
+        with open(SITEMAP_XML, "w", encoding="utf-8") as f:
+            f.write(sm)
+        print(f"✓ Updated {SITEMAP_XML} -> {today_str}")
+
+def update_readme_table(live_agents, today_str):
+    if not os.path.exists(README_MD):
+        return
+    with open(README_MD, "r", encoding="utf-8") as f:
+        readme = f.read()
+    start_marker = "<!-- AUTO-SYNC-TABLE-START -->"
+    end_marker = "<!-- AUTO-SYNC-TABLE-END -->"
+    if start_marker not in readme or end_marker not in readme:
+        return
+    order = ["antigravity", "codex", "claudecode", "grok", "deepseek"]
+    rows = [
+        "| Ecosystem / Agent | Latest Version | Release Date | Official Source |",
+        "| :--- | :--- | :--- | :--- |"
+    ]
+    for key in order:
+        rel = live_agents.get(key)
+        if rel:
+            rows.append(f"| **{rel['source']}** | `{rel['tag']}` | {rel['date']} | [Changelog]({rel['url']}) |")
+    rows.append("")
+    rows.append(f"_Last auto-synced: `{today_str}` via GitHub Actions_")
+    block = f"{start_marker}\n" + "\n".join(rows) + f"\n{end_marker}"
+    readme = re.sub(
+        rf"{re.escape(start_marker)}[\s\S]*?{re.escape(end_marker)}",
+        block,
+        readme,
+        count=1
+    )
+    with open(README_MD, "w", encoding="utf-8") as f:
+        f.write(readme)
+    print(f"✓ Updated live version table in {README_MD}")
+
 def main():
     dry_run = "--dry-run" in sys.argv
     force_sync = "--force" in sys.argv
@@ -387,6 +466,11 @@ def main():
     with open(RELEASE_NOTES_MD, "w", encoding="utf-8") as f:
         f.write(release_notes_text)
     print(f"✓ Written {RELEASE_NOTES_MD}")
+
+    # Update RSS feed, sitemap, and README snapshot table
+    generate_rss_feed(live_agents, new_ver, today_str)
+    update_sitemap(today_str)
+    update_readme_table(live_agents, today_str)
 
     # Set GITHUB_OUTPUT
     if "GITHUB_OUTPUT" in os.environ:
