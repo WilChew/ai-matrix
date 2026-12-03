@@ -2340,6 +2340,8 @@
 
       align-items: center;
 
+      justify-content: center;
+
       gap: 6px;
 
       background: rgba(255, 255, 255, 0.05);
@@ -2352,13 +2354,31 @@
 
       font-weight: 700;
 
-      padding: 8px 20px;
+      padding: 10px 18px;
+
+      min-height: 44px;
 
       border-radius: 999px;
 
       cursor: pointer;
 
       transition: all 0.2s var(--ease-smooth);
+
+    }
+
+    .tl-filter-btn .brand-svg-sm {
+
+      width: 22px;
+
+      height: 22px;
+
+    }
+
+    .tl-filter-btn .icon {
+
+      font-size: 1.25rem;
+
+      line-height: 1;
 
     }
 
@@ -6299,14 +6319,14 @@
       <!-- Brand Filter Tabs / Ribbon -->
 
       <div class="timeline-filter-bar" role="toolbar" aria-label="Timeline brand filter">
-          <button type="button" class="timeline-filter-btn active" data-brand="all" title="All Brands"><span class="icon">⏳</span></button>
-          <button type="button" class="timeline-filter-btn" data-brand="gemini" title="Gemini"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-gemini"/></svg></button>
-          <button type="button" class="timeline-filter-btn" data-brand="chatgpt" title="ChatGPT"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-openai"/></svg></button>
-          <button type="button" class="timeline-filter-btn" data-brand="claude" title="Claude"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-claude"/></svg></button>
-          <button type="button" class="timeline-filter-btn" data-brand="copilot" title="Copilot"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-copilot"/></svg></button>
-          <button type="button" class="timeline-filter-btn" data-brand="grok" title="Grok"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-grok"/></svg></button>
-          <button type="button" class="timeline-filter-btn" data-brand="deepseek" title="DeepSeek"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-deepseek"/></svg></button>
-          <button type="button" class="timeline-filter-btn" data-brand="bytedance" title="ByteDance"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-bytedance"/></svg></button>
+          <button type="button" class="tl-filter-btn active" data-filter="all" title="All Brands"><span class="icon">⏳</span></button>
+          <button type="button" class="tl-filter-btn" data-filter="gemini" title="Gemini"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-gemini"/></svg></button>
+          <button type="button" class="tl-filter-btn" data-filter="chatgpt" title="ChatGPT"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-openai"/></svg></button>
+          <button type="button" class="tl-filter-btn" data-filter="claude" title="Claude"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-claude"/></svg></button>
+          <button type="button" class="tl-filter-btn" data-filter="copilot" title="Copilot"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-copilot"/></svg></button>
+          <button type="button" class="tl-filter-btn" data-filter="grok" title="Grok"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-grok"/></svg></button>
+          <button type="button" class="tl-filter-btn" data-filter="deepseek" title="DeepSeek"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-deepseek"/></svg></button>
+          <button type="button" class="tl-filter-btn" data-filter="bytedance" title="ByteDance"><svg class="brand-svg-sm" aria-hidden="true"><use href="#logo-bytedance"/></svg></button>
         </div>
 
 
@@ -7511,6 +7531,8 @@
 
         dockAgents: "智能体",
 
+        shareBtn: "分享",
+
         dockTop: "回顶部",
 
         loadMoreBtn: "加载更多演进 · Load More",
@@ -7681,7 +7703,6 @@
 
         dockAgents: "AI Agents",
         shareBtn: "Share",
-        shareBtn: "分享",
 
         dockTop: "Top",
 
