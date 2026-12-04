@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.20] - 2026-12-04
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-04)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **Claude Code `v2.1.336`** (2026.12.03): Autonomous agent capability enhancements
+- **OpenAI Codex CLI `rust-v0.174.0`** (2026.12.04): 0.174.0
+- **Antigravity Desktop `v2.38.0`** (2026.12.03): Continuing automations, account privacy toggle, and context quota indicator
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.19] - 2026-12-03
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-03)
