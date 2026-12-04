@@ -1,15 +1,15 @@
 {
-  "dashboard_version": "v2.3.20",
+  "dashboard_version": "v2.3.21",
   "updated_at": "2026-12-04",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
     "claudecode": {
       "brand_key": "claudecode",
-      "tag": "v2.1.336",
-      "date": "2026.12.03",
+      "tag": "v2.1.337",
+      "date": "2026.12.04",
       "headline": "Autonomous agent capability enhancements",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "source": "Claude Code"
     },
     "codex": {

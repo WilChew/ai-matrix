@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.21] - 2026-12-04
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-04)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **Claude Code `v2.1.337`** (2026.12.04): Autonomous agent capability enhancements
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.20] - 2026-12-04
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-04)
