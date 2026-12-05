@@ -5,41 +5,41 @@
     <link>https://wilchew.github.io/ai-matrix/</link>
     <atom:link href="https://wilchew.github.io/ai-matrix/feed.xml" rel="self" type="application/rss+xml"/>
     <description>24/7 automated tracking of Google Antigravity, OpenAI Codex, Claude Code, Grok Bot &amp; DeepSeek Harness.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 07:39:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:26:15 +0000</lastBuildDate>
     <item>
-      <title>OpenAI Codex CLI rust-v0.176.0-alpha.16 (2026.12.05)</title>
-      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16</link>
-      <guid isPermaLink="false">codex-rust-v0.176.0-alpha.16</guid>
-      <description>0.176.0-alpha.16</description>
-      <pubDate>Sat, 05 Dec 2026 07:39:39 +0000</pubDate>
+      <title>OpenAI Codex CLI rust-v0.176.0-alpha.20 (2026.12.05)</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20</link>
+      <guid isPermaLink="false">codex-rust-v0.176.0-alpha.20</guid>
+      <description>0.176.0-alpha.20</description>
+      <pubDate>Sat, 05 Dec 2026 20:26:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek Harness dsh-v0.2.3-alpha.4 (2026.12.05)</title>
+      <link>https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4</link>
+      <guid isPermaLink="false">deepseek-dsh-v0.2.3-alpha.4</guid>
+      <description>v0.2.3-alpha.4</description>
+      <pubDate>Sat, 05 Dec 2026 20:26:15 +0000</pubDate>
     </item>
     <item>
       <title>Claude Code v2.1.337 (2026.12.04)</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.337</link>
       <guid isPermaLink="false">claudecode-v2.1.337</guid>
       <description>Autonomous agent capability enhancements</description>
-      <pubDate>Sat, 05 Dec 2026 07:39:39 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 20:26:15 +0000</pubDate>
     </item>
     <item>
       <title>Antigravity Desktop v2.38.0 (2026.12.03)</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.38.0</link>
       <guid isPermaLink="false">antigravity-v2.38.0</guid>
       <description>Continuing automations, account privacy toggle, and context quota indicator</description>
-      <pubDate>Sat, 05 Dec 2026 07:39:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>DeepSeek Harness dsh-v0.2.3-alpha.3 (2026.11.28)</title>
-      <link>https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3</link>
-      <guid isPermaLink="false">deepseek-dsh-v0.2.3-alpha.3</guid>
-      <description>v0.2.3-alpha.3</description>
-      <pubDate>Sat, 05 Dec 2026 07:39:39 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 20:26:15 +0000</pubDate>
     </item>
     <item>
       <title>Grok Bot (xAI Cloud Teammate) v2026.11.25 (2026.11.25)</title>
       <link>https://docs.grok.com/developers/release-notes</link>
       <guid isPermaLink="false">grok-v2026.11.25</guid>
       <description>xAI Grok Platform &amp; Agent Release Notes Update</description>
-      <pubDate>Sat, 05 Dec 2026 07:39:39 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 20:26:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
