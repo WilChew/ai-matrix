@@ -10,8 +10,8 @@ GitHub Repository: https://github.com/WilChew/ai-matrix
 
 ## Latest Tracked AI Agent Releases
 
-- **Antigravity Desktop**: `v2.38.0` (2026.12.03) — Continuing automations, account privacy toggle, and context quota indicator ([Source](https://antigravity.google/docs/changelog#rel-hub-2.38.0))
-- **OpenAI Codex CLI**: `rust-v0.176.0-alpha.38` (2026.12.08) — 0.176.0-alpha.38 ([Source](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38))
+- **Antigravity Desktop**: `v2.39.0` (2026.12.08) — Conversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions ([Source](https://antigravity.google/docs/changelog#rel-hub-2.39.0))
+- **OpenAI Codex CLI**: `rust-v0.176.0-alpha.43` (2026.12.08) — 0.176.0-alpha.43 ([Source](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43))
 - **Claude Code**: `v2.1.339` (2026.12.07) — Autonomous agent capability enhancements ([Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.339))
 - **Grok Bot (xAI Cloud Teammate)**: `v2026.11.25` (2026.11.25) — xAI Grok Platform & Agent Release Notes Update ([Source](https://docs.grok.com/developers/release-notes))
 - **DeepSeek Harness**: `dsh-v0.2.3-alpha.4` (2026.12.05) — v0.2.3-alpha.4 ([Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4))

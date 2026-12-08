@@ -27,8 +27,8 @@
 <!-- AUTO-SYNC-TABLE-START -->
 | Ecosystem / Agent | Latest Version | Release Date | Official Source |
 | :--- | :--- | :--- | :--- |
-| **Antigravity Desktop** | `v2.38.0` | 2026.12.03 | [Changelog](https://antigravity.google/docs/changelog#rel-hub-2.38.0) |
-| **OpenAI Codex CLI** | `rust-v0.176.0-alpha.38` | 2026.12.08 | [Changelog](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38) |
+| **Antigravity Desktop** | `v2.39.0` | 2026.12.08 | [Changelog](https://antigravity.google/docs/changelog#rel-hub-2.39.0) |
+| **OpenAI Codex CLI** | `rust-v0.176.0-alpha.43` | 2026.12.08 | [Changelog](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43) |
 | **Claude Code** | `v2.1.339` | 2026.12.07 | [Changelog](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) |
 | **Grok Bot (xAI Cloud Teammate)** | `v2026.11.25` | 2026.11.25 | [Changelog](https://docs.grok.com/developers/release-notes) |
 | **DeepSeek Harness** | `dsh-v0.2.3-alpha.4` | 2026.12.05 | [Changelog](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4) |
