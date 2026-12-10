@@ -1,23 +1,23 @@
 {
-  "dashboard_version": "v2.3.29",
-  "updated_at": "2026-12-09",
+  "dashboard_version": "v2.3.30",
+  "updated_at": "2026-12-10",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
     "claudecode": {
       "brand_key": "claudecode",
-      "tag": "v2.1.340",
-      "date": "2026.12.08",
+      "tag": "v2.1.341",
+      "date": "2026.12.09",
       "headline": "Autonomous agent capability enhancements",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
       "source": "Claude Code"
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.175.0",
-      "date": "2026.12.09",
-      "headline": "0.175.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "tag": "rust-v0.177.0-alpha.4",
+      "date": "2026.12.10",
+      "headline": "0.177.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
@@ -35,14 +35,6 @@
       "headline": "Conversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
       "source": "Antigravity Desktop"
-    },
-    "grok": {
-      "brand_key": "grok",
-      "tag": "v2026.11.25",
-      "date": "2026.11.25",
-      "headline": "xAI Grok Platform & Agent Release Notes Update",
-      "url": "https://docs.grok.com/developers/release-notes",
-      "source": "Grok Bot (xAI Cloud Teammate)"
     }
   }
 }
