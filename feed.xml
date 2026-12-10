@@ -5,34 +5,34 @@
     <link>https://wilchew.github.io/ai-matrix/</link>
     <atom:link href="https://wilchew.github.io/ai-matrix/feed.xml" rel="self" type="application/rss+xml"/>
     <description>24/7 automated tracking of Google Antigravity, OpenAI Codex, Claude Code, Grok Bot &amp; DeepSeek Harness.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 02:58:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:34:47 +0000</lastBuildDate>
     <item>
-      <title>OpenAI Codex CLI rust-v0.177.0-alpha.4 (2026.12.10)</title>
-      <link>https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4</link>
-      <guid isPermaLink="false">codex-rust-v0.177.0-alpha.4</guid>
-      <description>0.177.0-alpha.4</description>
-      <pubDate>Thu, 10 Dec 2026 02:58:41 +0000</pubDate>
+      <title>Claude Code v2.1.345 (2026.12.10)</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.345</link>
+      <guid isPermaLink="false">claudecode-v2.1.345</guid>
+      <description>Autonomous agent capability enhancements</description>
+      <pubDate>Thu, 10 Dec 2026 22:34:47 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Code v2.1.341 (2026.12.09)</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.341</link>
-      <guid isPermaLink="false">claudecode-v2.1.341</guid>
-      <description>Autonomous agent capability enhancements</description>
-      <pubDate>Thu, 10 Dec 2026 02:58:41 +0000</pubDate>
+      <title>OpenAI Codex CLI rust-v0.178.0-alpha.1 (2026.12.10)</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1</link>
+      <guid isPermaLink="false">codex-rust-v0.178.0-alpha.1</guid>
+      <description>0.178.0-alpha.1</description>
+      <pubDate>Thu, 10 Dec 2026 22:34:47 +0000</pubDate>
     </item>
     <item>
       <title>Antigravity Desktop v2.39.0 (2026.12.08)</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.39.0</link>
       <guid isPermaLink="false">antigravity-v2.39.0</guid>
       <description>Conversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions</description>
-      <pubDate>Thu, 10 Dec 2026 02:58:41 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 22:34:47 +0000</pubDate>
     </item>
     <item>
       <title>DeepSeek Harness dsh-v0.2.3-alpha.4 (2026.12.05)</title>
       <link>https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4</link>
       <guid isPermaLink="false">deepseek-dsh-v0.2.3-alpha.4</guid>
       <description>v0.2.3-alpha.4</description>
-      <pubDate>Thu, 10 Dec 2026 02:58:41 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 22:34:47 +0000</pubDate>
     </item>
   </channel>
 </rss>

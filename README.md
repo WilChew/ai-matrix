@@ -28,8 +28,8 @@
 | Ecosystem / Agent | Latest Version | Release Date | Official Source |
 | :--- | :--- | :--- | :--- |
 | **Antigravity Desktop** | `v2.39.0` | 2026.12.08 | [Changelog](https://antigravity.google/docs/changelog#rel-hub-2.39.0) |
-| **OpenAI Codex CLI** | `rust-v0.177.0-alpha.4` | 2026.12.10 | [Changelog](https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4) |
-| **Claude Code** | `v2.1.341` | 2026.12.09 | [Changelog](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) |
+| **OpenAI Codex CLI** | `rust-v0.178.0-alpha.1` | 2026.12.10 | [Changelog](https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1) |
+| **Claude Code** | `v2.1.345` | 2026.12.10 | [Changelog](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) |
 | **DeepSeek Harness** | `dsh-v0.2.3-alpha.4` | 2026.12.05 | [Changelog](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4) |
 
 _Last auto-synced: `2026-12-10` via GitHub Actions_
