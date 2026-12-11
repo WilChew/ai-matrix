@@ -148,11 +148,12 @@ def fetch_grok_latest():
     lines = [html_lib.unescape(l.strip()) for l in clean.splitlines() if l.strip()]
     last_updated = None
     for i, line in enumerate(lines):
-        if "Last updated:" in line:
-            candidate = line.replace("Last updated:", "").strip()
+        m_lu = re.match(r'^Last updated:?\s*(.*)$', line, re.IGNORECASE)
+        if m_lu:
+            candidate = m_lu.group(1).strip()
             if not candidate and i + 1 < len(lines):
                 candidate = lines[i + 1]
-            if re.match(r'^[A-Za-z]+\s+\d{1,2},\s+\d{4}$', candidate):
+            if re.match(r'^[A-Za-z]+\s+\d{1,2},?\s+\d{4}$', candidate):
                 last_updated = parse_english_date(candidate)
                 break
     if not last_updated:
