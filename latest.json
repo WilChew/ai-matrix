@@ -1,6 +1,6 @@
 {
-  "dashboard_version": "v2.3.31",
-  "updated_at": "2026-12-10",
+  "dashboard_version": "v2.3.32",
+  "updated_at": "2026-12-11",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
@@ -14,10 +14,10 @@
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.178.0-alpha.1",
-      "date": "2026.12.10",
-      "headline": "0.178.0-alpha.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1",
+      "tag": "rust-v0.177.0",
+      "date": "2026.12.11",
+      "headline": "0.177.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
@@ -35,6 +35,14 @@
       "headline": "Conversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions",
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
       "source": "Antigravity Desktop"
+    },
+    "grok": {
+      "brand_key": "grok",
+      "tag": "v2026.12.08",
+      "date": "2026.12.08",
+      "headline": "xAI Grok Platform & Agent Release Notes Update",
+      "url": "https://docs.grok.com/developers/release-notes",
+      "source": "Grok Bot (xAI Cloud Teammate)"
     }
   }
 }
