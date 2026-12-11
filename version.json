@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.32",
-  "title": "v2.3.32 - Automated Frontier Sync: OpenAI Codex CLI, Grok Bot (xAI Cloud Teammate)",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-11)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **OpenAI Codex CLI `rust-v0.177.0`** (2026.12.11): 0.177.0\n- **Grok Bot (xAI Cloud Teammate) `v2026.12.08`** (2026.12.08): xAI Grok Platform & Agent Release Notes Update\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.33",
+  "title": "v2.3.33 - Automated Frontier Sync: OpenAI Codex CLI, DeepSeek Harness",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-11)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **OpenAI Codex CLI `rust-v0.177.1`** (2026.12.11): 0.177.1\n- **DeepSeek Harness `dsh-v0.3.0-alpha.1`** (2026.12.11): v0.3.0-alpha.1\n\n- **Author**: `Wil Chew@2026`"
 }

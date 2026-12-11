@@ -1,5 +1,5 @@
 {
-  "dashboard_version": "v2.3.32",
+  "dashboard_version": "v2.3.33",
   "updated_at": "2026-12-11",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
@@ -14,18 +14,18 @@
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.177.0",
+      "tag": "rust-v0.177.1",
       "date": "2026.12.11",
-      "headline": "0.177.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "headline": "0.177.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
       "brand_key": "deepseek",
-      "tag": "dsh-v0.2.3-alpha.4",
-      "date": "2026.12.05",
-      "headline": "v0.2.3-alpha.4",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
+      "tag": "dsh-v0.3.0-alpha.1",
+      "date": "2026.12.11",
+      "headline": "v0.3.0-alpha.1",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
       "source": "DeepSeek Harness"
     },
     "antigravity": {
