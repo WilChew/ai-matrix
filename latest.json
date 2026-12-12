@@ -1,23 +1,23 @@
 {
-  "dashboard_version": "v2.3.33",
-  "updated_at": "2026-12-11",
+  "dashboard_version": "v2.3.34",
+  "updated_at": "2026-12-12",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
     "claudecode": {
       "brand_key": "claudecode",
-      "tag": "v2.1.345",
-      "date": "2026.12.10",
+      "tag": "v2.1.346",
+      "date": "2026.12.11",
       "headline": "Autonomous agent capability enhancements",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "source": "Claude Code"
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.177.1",
+      "tag": "rust-v0.177.3",
       "date": "2026.12.11",
-      "headline": "0.177.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "headline": "0.177.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
@@ -30,10 +30,10 @@
     },
     "antigravity": {
       "brand_key": "antigravity",
-      "tag": "v2.39.0",
-      "date": "2026.12.08",
-      "headline": "Conversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions",
-      "url": "https://antigravity.google/docs/changelog#rel-hub-2.39.0",
+      "tag": "v2.40.0",
+      "date": "2026.12.11",
+      "headline": "Built-in browser tab mute toggle, scroll to top, and new partner plugins",
+      "url": "https://antigravity.google/docs/changelog#rel-hub-2.40.0",
       "source": "Antigravity Desktop"
     },
     "grok": {

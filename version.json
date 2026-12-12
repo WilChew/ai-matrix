@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.33",
-  "title": "v2.3.33 - Automated Frontier Sync: OpenAI Codex CLI, DeepSeek Harness",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-11)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **OpenAI Codex CLI `rust-v0.177.1`** (2026.12.11): 0.177.1\n- **DeepSeek Harness `dsh-v0.3.0-alpha.1`** (2026.12.11): v0.3.0-alpha.1\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.34",
+  "title": "v2.3.34 - Automated Frontier Sync: Claude Code, OpenAI Codex CLI, Antigravity Desktop",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-12)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.346`** (2026.12.11): Autonomous agent capability enhancements\n- **OpenAI Codex CLI `rust-v0.177.3`** (2026.12.11): 0.177.3\n- **Antigravity Desktop `v2.40.0`** (2026.12.11): Built-in browser tab mute toggle, scroll to top, and new partner plugins\n\n- **Author**: `Wil Chew@2026`"
 }
