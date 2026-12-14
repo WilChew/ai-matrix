@@ -6,7 +6,7 @@
 
   <meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
 
   <title>AI Frontier Matrix · Autonomous AI Models & Agents Dashboard</title>
 
@@ -140,11 +140,17 @@
 
       line-height: 1.55;
 
-      overflow-x: hidden;
+      overflow-x: clip;
 
       min-height: 100vh;
 
       position: relative;
+
+      -webkit-text-size-adjust: 100%;
+
+      touch-action: manipulation;
+
+      -webkit-tap-highlight-color: transparent;
 
     }
 
@@ -4905,7 +4911,20 @@
       }
 
       .nav-social-actions {
+        display: flex !important;
+        align-items: center;
+        gap: 6px;
+        margin-right: 4px;
+      }
+      .nav-social-actions .nav-star-pill,
+      .nav-social-actions button[onclick="exportBriefCard()"],
+      .nav-social-actions .nav-share-btn .btn-label {
         display: none !important;
+      }
+      .nav-social-actions .nav-share-btn {
+        padding: 5px 8px;
+        min-height: 30px;
+        border-radius: 999px;
       }
 
 
@@ -4932,13 +4951,13 @@
 
         z-index: 9999;
 
-        display: flex;
+        display: grid;
 
-        justify-content: space-around;
+        grid-template-columns: repeat(4, 1fr);
 
         align-items: center;
 
-        background: rgba(5, 10, 24, 0.92);
+        background: rgba(5, 10, 24, 0.94);
 
         backdrop-filter: blur(28px);
 
@@ -4946,15 +4965,13 @@
 
         border-top: 1px solid rgba(255, 255, 255, 0.08);
 
-        padding: 6px 16px max(8px, env(safe-area-inset-bottom));
+        padding: 6px 8px max(10px, env(safe-area-inset-bottom));
 
         box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.5);
 
       }
 
       .dock-tab {
-
-        flex: 1;
 
         display: flex;
 
@@ -4966,7 +4983,9 @@
 
         gap: 2px;
 
-        padding: 5px 6px;
+        min-height: 46px;
+
+        padding: 4px 2px;
 
         background: transparent;
 
@@ -5018,12 +5037,39 @@
 
       .app-wrapper {
 
-        padding: 0 12px 20px;
+        padding: 0 12px 24px;
 
         max-width: 100%;
 
-        overflow-x: hidden;
+        overflow-x: clip;
 
+      }
+
+      .agents-subnav-bar {
+        padding: 8px 10px;
+      }
+      .agents-jump-group {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 6px;
+        padding-bottom: 2px;
+      }
+      .agents-jump-group::-webkit-scrollbar {
+        display: none;
+      }
+      .agent-jump-pill {
+        flex-shrink: 0 !important;
+        white-space: nowrap !important;
+      }
+      .release-tool-card {
+        padding: 16px;
+        border-radius: 14px;
+      }
+      .release-tool-title {
+        font-size: 1.08rem;
       }
 
       .dashboard-section {
