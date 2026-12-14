@@ -201,28 +201,147 @@ def fetch_agent_releases():
     return results
 
 def fetch_openrouter_frontier_models():
-    """Fetch top models catalog from OpenRouter."""
+    """Fetch top models catalog from OpenRouter with full metadata."""
     url = "https://openrouter.ai/api/v1/models"
     data = make_request(url, timeout=15)
     if not data or "data" not in data:
         return []
-    
+
     models = data["data"]
-    frontier_prefixes = [
+    frontier_prefixes = (
         "google/", "openai/", "anthropic/", "microsoft/", "x-ai/", "deepseek/", "bytedance/"
-    ]
+    )
     frontier_models = []
     for m in models:
         mid = m.get("id", "")
-        if any(mid.startswith(p) for p in frontier_prefixes) and ":batch" not in mid:
-            frontier_models.append({
-                "id": mid,
-                "name": m.get("name", mid),
-                "context_length": m.get("context_length", 0),
-                "created": m.get("created", 0)
-            })
+        if (
+            mid.startswith(frontier_prefixes)
+            and not mid.startswith("~")
+            and ":batch" not in mid
+            and ":tee" not in mid
+        ):
+            frontier_models.append(m)
     frontier_models.sort(key=lambda x: x.get("created", 0), reverse=True)
     return frontier_models
+
+BRAND_PREFIX_MAP = {
+    "gemini": "google/",
+    "chatgpt": "openai/",
+    "claude": "anthropic/",
+    "copilot": "microsoft/",
+    "grok": "x-ai/",
+    "deepseek": "deepseek/",
+    "bytedance": "bytedance/",
+}
+
+def _build_model_entry(brand, m):
+    mid = m.get("id", "")
+    raw_name = m.get("name", mid)
+    clean_name = re.sub(r'^(Google|OpenAI|Anthropic|Microsoft|xAI|DeepSeek|ByteDance):\s*', '', raw_name, flags=re.IGNORECASE).strip()
+    ctx = m.get("context_length") or 0
+    if ctx and ctx < 1000000:
+        ctx_str = f"{round(ctx / 1000)}K"
+        ctx_zh = f"{ctx_str} Token"
+        ctx_en = f"{ctx_str} Tokens"
+    elif ctx:
+        ctx_m = round(ctx / 1000000, 1)
+        ctx_str = f"{ctx_m}M"
+        ctx_zh = f"{round(ctx / 1000000 * 100)}万 Token"
+        ctx_en = f"{ctx_str} Tokens"
+    else:
+        ctx_str = "N/A"
+        ctx_zh = "N/A"
+        ctx_en = "N/A"
+
+    modality = (m.get("architecture") or {}).get("modality") or "text+image->text"
+    if "video" in modality or "audio" in modality:
+        mod_zh, mod_en = "全模态 (Omni)", "Omni (Audio/Video/Text)"
+    elif "image" in modality:
+        mod_zh, mod_en = "多模态 (图文)", "Text & Vision"
+    else:
+        mod_zh, mod_en = "纯文本与推演", "Text & Reasoning"
+
+    desc = (m.get("description") or f"{clean_name} frontier model via OpenRouter.").strip()[:320]
+    created_ts = int(m.get("created") or 0)
+    date_str = datetime.datetime.fromtimestamp(created_ts, tz=datetime.timezone.utc).strftime("%Y.%m.%d") if created_ts else datetime.datetime.now(datetime.timezone.utc).strftime("%Y.%m.%d")
+
+    is_ultra = any(k in mid.lower() for k in ("pro", "ultra", "opus", "astra", "fable", "neon"))
+    tier_code = "ultra" if is_ultra else "pro"
+    sub_tier = "Pro / Ultra" if is_ultra else "Plus / Pro"
+
+    return {
+        "brand": brand,
+        "date": date_str,
+        "entry": {
+            "id": mid,
+            "name": clean_name,
+            "created": created_ts,
+            "context": ctx_str,
+            "context_raw": ctx,
+            "modality": modality,
+            "description": desc,
+            "description_en": desc,
+            "description_zh": desc,
+            "modality_zh": mod_zh,
+            "modality_en": mod_en,
+            "context_zh": ctx_zh,
+            "context_en": ctx_en,
+            "status": "active",
+            "tier_code": tier_code,
+            "sub_tier_zh": sub_tier,
+            "sub_tier_en": sub_tier,
+            "sub_tier_desc_zh": "前沿旗舰推理与多模态能力",
+            "sub_tier_desc_en": "Frontier flagship reasoning & multimodal access"
+        }
+    }
+
+def detect_and_inject_new_models(html, openrouter_models, apply_changes=True):
+    """Detect newer frontier models from OpenRouter and inject into DEFAULT_LIVE_MODELS."""
+    m = re.search(r'(const DEFAULT_LIVE_MODELS\s*=\s*)(\{.*?\});', html)
+    if not m:
+        return html, []
+
+    local_data = json.loads(m.group(2))
+    new_models = []
+
+    for brand, prefix in BRAND_PREFIX_MAP.items():
+        loc_list = local_data.get(brand, [])
+        loc_ids = {x.get("id") for x in loc_list}
+        max_created = max((x.get("created", 0) for x in loc_list), default=0)
+
+        candidates = [
+            x for x in openrouter_models
+            if x.get("id", "").startswith(prefix)
+            and x.get("created", 0) > max_created
+            and x.get("id") not in loc_ids
+        ]
+        if not candidates:
+            continue
+
+        candidates.sort(key=lambda x: x.get("created", 0), reverse=True)
+        built_entries = []
+        for cand in candidates:
+            built = _build_model_entry(brand, cand)
+            built_entries.append(built["entry"])
+            new_models.append({
+                "brand": brand,
+                "id": cand["id"],
+                "name": built["entry"]["name"],
+                "date": built["date"]
+            })
+            print(f"🔥 NEW MODEL DETECTED [{brand}]: {built['entry']['name']} ({cand['id']}, {built['date']})!")
+
+        if apply_changes:
+            merged = built_entries + loc_list
+            merged.sort(key=lambda x: x.get("created", 0), reverse=True)
+            local_data[brand] = merged[:16]
+
+    if apply_changes and new_models:
+        new_json = json.dumps(local_data, ensure_ascii=False)
+        html = html[:m.start(2)] + new_json + html[m.end(2):]
+        print(f"✓ Injected {len(new_models)} new model(s) into DEFAULT_LIVE_MODELS.")
+
+    return html, new_models
 
 def get_current_tracked_releases(html_content):
     """Extract known agent tags from DEFAULT_AGENT_RELEASES in index.html."""
@@ -475,11 +594,12 @@ def main():
             print(f"🔥 NEW RELEASE DETECTED: {rel['source']} {tag}!")
             new_agent_updates.append(rel)
 
-    # 2. Fetch live OpenRouter catalog
+    # 2. Fetch live OpenRouter catalog & detect new frontier models
     frontier_models = fetch_openrouter_frontier_models()
     print(f"Fetched {len(frontier_models)} frontier models from OpenRouter catalog.")
+    updated_html_models, new_model_updates = detect_and_inject_new_models(html, frontier_models, apply_changes=not dry_run)
 
-    has_updates = len(new_agent_updates) > 0 or force_sync
+    has_updates = len(new_agent_updates) > 0 or len(new_model_updates) > 0 or force_sync
 
     if not has_updates:
         print("\n✨ All tracked models and agents are already at their latest releases. No changes needed.")
@@ -488,7 +608,7 @@ def main():
                 f.write("has_updates=false\n")
         return
 
-    print(f"\n🚀 Proceeding with update: {len(new_agent_updates)} new releases found.")
+    print(f"\n🚀 Proceeding with update: {len(new_agent_updates)} new agent releases, {len(new_model_updates)} new models found.")
 
     # Load current version
     current_ver = "v2.2.0"
@@ -499,7 +619,8 @@ def main():
 
     new_ver = bump_patch_version(current_ver)
     today_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
-    release_title = f"{new_ver} - Automated Frontier Sync: {', '.join([u['source'] for u in new_agent_updates]) or 'Daily Pulse'}"
+    summary_parts = [u['source'] for u in new_agent_updates] + [m['name'] for m in new_model_updates]
+    release_title = f"{new_ver} - Automated Frontier Sync: {', '.join(summary_parts[:4]) or 'Daily Pulse'}"
 
     # Generate release notes
     notes_lines = [
@@ -510,7 +631,9 @@ def main():
     ]
     for u in new_agent_updates:
         notes_lines.append(f"- **{u['source']} `{u['tag']}`** ({u['date']}): {u['headline']}")
-    if not new_agent_updates:
+    for m_upd in new_model_updates:
+        notes_lines.append(f"- **Model `{m_upd['name']}`** (`{m_upd['id']}`, {m_upd['date']}): Auto-synced from OpenRouter catalog")
+    if not new_agent_updates and not new_model_updates:
         notes_lines.append("- Routine daily frontier catalog synchronization and cache refresh.")
     notes_lines.append("")
     notes_lines.append("- **Author**: `Wil Chew@2026`")
@@ -524,7 +647,7 @@ def main():
         return
 
     # Update index.html
-    updated_html = html
+    updated_html = updated_html_models
     for update in new_agent_updates:
         updated_html = inject_agent_release_into_html(updated_html, update)
     updated_html = bump_html_cache_keys(updated_html)
