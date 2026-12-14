@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.39] - 2026-12-14
+
+### ✨ 3-Tab Top Navigation & New Release Tools Hub (2026-12-14)
+
+- **Clean 3-Tab Top Navigation**: Consolidated the top bar into `AI Model Updates`, `AI Agent Updates`, and `New Release` (with a quick-jump subnav inside `AI Model Updates` and 4-tab mobile bottom dock).
+- **Added `New Release` Tools Layer**: Showcases newly launched standalone AI tools & proactive companions including **Google Gemini Minis** (`2026.12.09`), **OpenAI ChatGPT Dots** (`2026.12`), **Meta Muse Spaces & Cloud VM**, **Claude Cowork & Artifacts**, **DeepSeek Harness Plugins**, and **Grok Bot & Imagine 2.0**.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.38] - 2026-12-14
 
 ### 🛠️ Major Quality & Ecosystem Update (2026-12-14)
