@@ -2,7 +2,7 @@
 
 > 24/7 automated intelligence dashboard tracking frontier AI models and autonomous AI agents.
 
-Last Updated: 2026-12-13
+Last Updated: 2026-12-14
 Live Dashboard: https://wilchew.github.io/ai-matrix/
 RSS Feed: https://wilchew.github.io/ai-matrix/feed.xml
 JSON API: https://wilchew.github.io/ai-matrix/latest.json
@@ -19,7 +19,7 @@ GitHub Repository: https://github.com/WilChew/ai-matrix
 ## Tracked Frontier Model Families
 
 - Google Gemini (Gemini 4 Neon / Argon / Carbon)
-- OpenAI ChatGPT (GPT-6.2 Astra / Sol / Terra)
+- OpenAI ChatGPT (GPT-6.3 Astra / Sol / Terra)
 - Anthropic Claude (Claude 5.5 / 5.2 Fable / Opus / Sonnet)
 - Microsoft Copilot (Copilot Workspace & Phi-4)
 - xAI Grok (Grok 4.7 / Grok 4)
