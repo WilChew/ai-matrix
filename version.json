@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.37",
-  "title": "v2.3.37 - Automated Frontier Sync: Nano Banana 3, DeepSeek V4.1 Flash 1017",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-14)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Model `Nano Banana 3`** (`google/gemini-nano-banana-3`, 2026.12.08): Auto-synced from OpenRouter catalog\n- **Model `DeepSeek V4.1 Flash 1017`** (`deepseek/deepseek-v4.1-flash-1017`, 2026.10.17): Auto-synced from OpenRouter catalog\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.38",
+  "title": "v2.3.38 - Fix DeepSeek/Grok Inspectors, Codex/Antigravity Official Notes & Add Meta Muse",
+  "release_notes": "### 🛠️ Major Quality & Ecosystem Update (2026-12-14)\n\n1. **Fixed Empty DeepSeek & Grok Inspector Panels**: Corrected DOM IDs (`insp-agent-deepseek`, `insp-agent-grok`) so both right-hand detail panels render properly.\n2. **Codex Real Changelog Parsing**: Upgraded both frontend JS and `scripts/auto_sync.py` to fetch real commit summaries via GitHub Compare API instead of pasting raw `Full Changelog: https://...` links.\n3. **Antigravity Official Changelog Alignment**: Updated `v2.40.0` and `fetch_antigravity_latest()` to extract the official release summary and Improvements/Fixes counts directly from `antigravity.google/docs/changelog`.\n4. **Added Meta Muse (`Muse Spark 1.3` & `Meta Muse Agent`)**: Integrated Meta Muse into both the Models layer (`#sec-muse`, Timeline filter, `DEFAULT_LIVE_MODELS.muse`) and AI Agents layer (`#sec-agent-muse`, `v1.3.0` / `v1.0.0`).\n- **Author**: `Wil Chew@2026`"
 }
