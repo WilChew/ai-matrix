@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.38] - 2026-12-14
+
+### 🛠️ Major Quality & Ecosystem Update (2026-12-14)
+
+1. **Fixed Empty DeepSeek & Grok Inspector Panels**: Corrected DOM IDs (`insp-agent-deepseek`, `insp-agent-grok`) so both right-hand detail panels render properly.
+2. **Codex Real Changelog Parsing**: Upgraded both frontend JS and `scripts/auto_sync.py` to fetch real commit summaries via GitHub Compare API instead of pasting raw `Full Changelog: https://...` links.
+3. **Antigravity Official Changelog Alignment**: Updated `v2.40.0` and `fetch_antigravity_latest()` to extract the official release summary and Improvements/Fixes counts directly from `antigravity.google/docs/changelog`.
+4. **Added Meta Muse (`Muse Spark 1.3` & `Meta Muse Agent`)**: Integrated Meta Muse into both the Models layer (`#sec-muse`, Timeline filter, `DEFAULT_LIVE_MODELS.muse`) and AI Agents layer (`#sec-agent-muse`, `v1.3.0` / `v1.0.0`).
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.37] - 2026-12-14
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-14)
