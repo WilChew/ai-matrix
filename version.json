@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.40",
-  "title": "v2.3.40 - Add Gemini Cloud & ChatGPT Cloud Updates to New Release Hub",
-  "release_notes": "### ☁️ Gemini Cloud & ChatGPT Cloud Updates (2026-12-14)\n\n- **Added Cloud Updates to `New Release`**:\n  - **Gemini Cloud & Vertex AI Platform Update (`2026.12`)**: Global universal Gemini agent rollout, Managed Agents Dashboard (`Observe > Agents`), and Antigravity CLI Workbench transition.\n  - **ChatGPT Cloud Platform & GPT-Live Update (`2026.12.11`)**: Unified Chat + Work cloud workspace, GPT-Live voice replacement, and 24-hour Persistent Reasoning in Responses API.\n- **Added Category Filter**: Filter between `All Updates`, `✨ New Tools`, and `☁️ Cloud Updates` in EN / 中文.\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.41",
+  "title": "v2.3.41 - Standardize YYYY.MM.DD Dates, Rename Gemini Cloud & Improve CTA Contrast",
+  "release_notes": "### 🎨 New Release Polish (2026-12-14)\n\n- **Standardized `YYYY.MM.DD` Dates**: Unified all 8 cards in `New Release` to exact `YYYY.MM.DD` release dates (`2026.12.12`, `2026.12.11`, `2026.12.09`, `2026.11.18`, `2026.11.02`, `2026.09.29`, `2026.09.16`).\n- **Renamed Brand Label**: Updated `Google Cloud · Vertex AI` to `Gemini Cloud`.\n- **Improved CTA Contrast**: Styled `Explore Official ↗` pills with crisp cyan border and bright text on dark cards.\n- **Author**: `Wil Chew@2026`"
 }
