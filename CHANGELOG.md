@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.41] - 2026-12-14
+
+### 🎨 New Release Polish (2026-12-14)
+
+- **Standardized `YYYY.MM.DD` Dates**: Unified all 8 cards in `New Release` to exact `YYYY.MM.DD` release dates (`2026.12.12`, `2026.12.11`, `2026.12.09`, `2026.11.18`, `2026.11.02`, `2026.09.29`, `2026.09.16`).
+- **Renamed Brand Label**: Updated `Google Cloud · Vertex AI` to `Gemini Cloud`.
+- **Improved CTA Contrast**: Styled `Explore Official ↗` pills with crisp cyan border and bright text on dark cards.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.40] - 2026-12-14
 
 ### ☁️ Gemini Cloud & ChatGPT Cloud Updates (2026-12-14)
