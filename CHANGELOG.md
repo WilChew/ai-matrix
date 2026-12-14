@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.36] - 2026-12-14
+
+### 🚀 OpenAI GPT-6.3 Astra Flagship Update (2026-12-14)
+
+Added OpenAI's latest flagship reasoning model **`GPT-6.3 Astra`** (`2026.12.11`) to the ChatGPT model family, dynamic Timeline, and Codex Agent model badge:
+
+- **Native Audio & Video Token Understanding**: Processes speech, tone, music, and video motion natively.
+- **24-Hour Persistent Mode**: Autonomous multi-hour execution in Work & Codex with ~3x higher usage limits.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.35] - 2026-12-13
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-13)
