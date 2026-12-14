@@ -409,7 +409,7 @@ def generate_llms_txt(live_agents, today_str):
         "## Tracked Frontier Model Families",
         "",
         "- Google Gemini (Gemini 4 Neon / Argon / Carbon)",
-        "- OpenAI ChatGPT (GPT-6.2 Astra / Sol / Terra)",
+        "- OpenAI ChatGPT (GPT-6.3 Astra / Sol / Terra)",
         "- Anthropic Claude (Claude 5.5 / 5.2 Fable / Opus / Sonnet)",
         "- Microsoft Copilot (Copilot Workspace & Phi-4)",
         "- xAI Grok (Grok 4.7 / Grok 4)",
