@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.43",
-  "title": "v2.3.43 - Update ChatGPT Card to Official ChatGPT Release Notes",
-  "release_notes": "### ✨ Official ChatGPT Release Notes Alignment (2026-12-14)\n\n- **Updated ChatGPT Card to `https://openai.com/products/release-notes/?tags=chatgpt`**:\n  - `2026.12.11`: GPT-6.3 Astra rollout & transition to GPT-Live voice.\n  - `2026.12.04`: Composer predictions out of beta & Real Estate Agent plugin.\n  - `2026.12.02`: 1Password vault integration for cloud browser tasks.\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.44",
+  "title": "v2.3.44 - Organize New Release into Categorized, Chronological Sections",
+  "release_notes": "### 🗂️ Cleaner New Release Layout (2026-12-14)\n\n- **Categorized Sections**: Split `New Release` into two clean sections: `☁️ Cloud Platform Updates` and `✨ Standalone AI Tools & Apps`.\n- **Newest First Sorting**: Strictly sorted all cards chronologically by release date descending (`YYYY.MM.DD`) within each category.\n- **Cleaner 2-Column Cards**: Widened card grid to a breathable 2-column layout with concise 2-bullet summaries.\n- **Author**: `Wil Chew@2026`"
 }
