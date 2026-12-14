@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.46] - 2026-12-14
+
+### 📱 Clean Mobile First Screen (2026-12-14)
+
+- Hid the redundant `#layer-models > .agents-subnav-bar` icon strip on mobile (`<768px`) so the `Model Evolution` header and timeline filter ribbon sit cleanly at the top without duplicate icon rows.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.45] - 2026-12-14
 
 ### 📱 iPhone / iOS Safari Mobile Layout Polish (2026-12-14)
