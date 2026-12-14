@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.41",
-  "title": "v2.3.41 - Standardize YYYY.MM.DD Dates, Rename Gemini Cloud & Improve CTA Contrast",
-  "release_notes": "### 🎨 New Release Polish (2026-12-14)\n\n- **Standardized `YYYY.MM.DD` Dates**: Unified all 8 cards in `New Release` to exact `YYYY.MM.DD` release dates (`2026.12.12`, `2026.12.11`, `2026.12.09`, `2026.11.18`, `2026.11.02`, `2026.09.29`, `2026.09.16`).\n- **Renamed Brand Label**: Updated `Google Cloud · Vertex AI` to `Gemini Cloud`.\n- **Improved CTA Contrast**: Styled `Explore Official ↗` pills with crisp cyan border and bright text on dark cards.\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.42",
+  "title": "v2.3.42 - Update Gemini Card to Official gemini.google/about/ Product",
+  "release_notes": "### ✨ Official Gemini Product Update (2026-12-14)\n\n- **Updated Gemini Card to `https://gemini.google/about/`** (`2026.11.17` from `gemini.google/release-notes/`):\n  - **Tasks in Gemini**: Free rollout powered by Hydrogen 4 for background multi-step projects and recurring routines.\n  - **Checkout with Google Pay**: Automated restock/price-drop monitoring and 1-tap approved checkout.\n- **Author**: `Wil Chew@2026`"
 }
