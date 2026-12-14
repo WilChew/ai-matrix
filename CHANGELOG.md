@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.40] - 2026-12-14
+
+### ☁️ Gemini Cloud & ChatGPT Cloud Updates (2026-12-14)
+
+- **Added Cloud Updates to `New Release`**:
+  - **Gemini Cloud & Vertex AI Platform Update (`2026.12`)**: Global universal Gemini agent rollout, Managed Agents Dashboard (`Observe > Agents`), and Antigravity CLI Workbench transition.
+  - **ChatGPT Cloud Platform & GPT-Live Update (`2026.12.11`)**: Unified Chat + Work cloud workspace, GPT-Live voice replacement, and 24-hour Persistent Reasoning in Responses API.
+- **Added Category Filter**: Filter between `All Updates`, `✨ New Tools`, and `☁️ Cloud Updates` in EN / 中文.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.39] - 2026-12-14
 
 ### ✨ 3-Tab Top Navigation & New Release Tools Hub (2026-12-14)
