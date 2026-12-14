@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.37] - 2026-12-14
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-14)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **Model `Nano Banana 3`** (`google/gemini-nano-banana-3`, 2026.12.08): Auto-synced from OpenRouter catalog
+- **Model `DeepSeek V4.1 Flash 1017`** (`deepseek/deepseek-v4.1-flash-1017`, 2026.10.17): Auto-synced from OpenRouter catalog
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.36] - 2026-12-14
 
 ### 🚀 OpenAI GPT-6.3 Astra Flagship Update (2026-12-14)
