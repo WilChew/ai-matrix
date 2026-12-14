@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.45] - 2026-12-14
+
+### 📱 iPhone / iOS Safari Mobile Layout Polish (2026-12-14)
+
+- **Fixed iOS Safari Sticky Header**: Replaced `overflow-x: hidden` with `overflow-x: clip` on `body` and `.app-wrapper` so `position: sticky` stays pinned while scrolling in WebKit.
+- **Safe Area & Viewport**: Added `viewport-fit=cover`, `-webkit-text-size-adjust: 100%`, and `touch-action: manipulation` for iPhone Dynamic Island & Home Indicator.
+- **4-Column Bottom Dock & Mobile Share**: Converted `.mobile-bottom-dock` to a 4-column equal grid (`Models` / `AI Agents` / `New Release` / `Top`) and restored a compact `🔗` Share button in the mobile header.
+- **Single-Row Subnav & Compact Cards**: Made `.agents-jump-group` smooth horizontal-scrolling on mobile and tightened `.release-tool-card` padding.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.44] - 2026-12-14
 
 ### 🗂️ Cleaner New Release Layout (2026-12-14)
