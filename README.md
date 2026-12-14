@@ -33,7 +33,7 @@
 | **Grok Bot (xAI Cloud Teammate)** | `v2026.12.08` | 2026.12.08 | [Changelog](https://docs.grok.com/developers/release-notes) |
 | **DeepSeek Harness** | `dsh-v0.3.0-rc.1` | 2026.12.12 | [Changelog](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1) |
 
-_Last auto-synced: `2026-12-13` via GitHub Actions_
+_Last auto-synced: `2026-12-14` via GitHub Actions_
 <!-- AUTO-SYNC-TABLE-END -->
 
 ---
