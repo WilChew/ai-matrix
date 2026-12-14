@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.42",
-  "title": "v2.3.42 - Update Gemini Card to Official gemini.google/about/ Product",
-  "release_notes": "### ✨ Official Gemini Product Update (2026-12-14)\n\n- **Updated Gemini Card to `https://gemini.google/about/`** (`2026.11.17` from `gemini.google/release-notes/`):\n  - **Tasks in Gemini**: Free rollout powered by Hydrogen 4 for background multi-step projects and recurring routines.\n  - **Checkout with Google Pay**: Automated restock/price-drop monitoring and 1-tap approved checkout.\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.43",
+  "title": "v2.3.43 - Update ChatGPT Card to Official ChatGPT Release Notes",
+  "release_notes": "### ✨ Official ChatGPT Release Notes Alignment (2026-12-14)\n\n- **Updated ChatGPT Card to `https://openai.com/products/release-notes/?tags=chatgpt`**:\n  - `2026.12.11`: GPT-6.3 Astra rollout & transition to GPT-Live voice.\n  - `2026.12.04`: Composer predictions out of beta & Real Estate Agent plugin.\n  - `2026.12.02`: 1Password vault integration for cloud browser tasks.\n- **Author**: `Wil Chew@2026`"
 }
