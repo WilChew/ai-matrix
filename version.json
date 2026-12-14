@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.35",
-  "title": "v2.3.35 - Automated Frontier Sync: OpenAI Codex CLI, DeepSeek Harness",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-13)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **OpenAI Codex CLI `rust-v0.177.4`** (2026.12.12): 0.177.4\n- **DeepSeek Harness `dsh-v0.3.0-rc.1`** (2026.12.12): v0.3.0-rc.1\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.36",
+  "title": "v2.3.36 - OpenAI GPT-6.3 Astra Flagship Update",
+  "release_notes": "### 🚀 OpenAI GPT-6.3 Astra Flagship Update (2026-12-14)\n\nAdded OpenAI's latest flagship reasoning model **`GPT-6.3 Astra`** (`2026.12.11`) to the ChatGPT model family, dynamic Timeline, and Codex Agent model badge:\n\n- **Native Audio & Video Token Understanding**: Processes speech, tone, music, and video motion natively.\n- **24-Hour Persistent Mode**: Autonomous multi-hour execution in Work & Codex with ~3x higher usage limits.\n- **Author**: `Wil Chew@2026`"
 }
