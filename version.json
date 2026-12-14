@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.46",
-  "title": "v2.3.46 - Hide Redundant Models Subnav Ribbon on Mobile",
-  "release_notes": "### 📱 Clean Mobile First Screen (2026-12-14)\n\n- Hid the redundant `#layer-models > .agents-subnav-bar` icon strip on mobile (`<768px`) so the `Model Evolution` header and timeline filter ribbon sit cleanly at the top without duplicate icon rows.\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.47",
+  "title": "v2.3.47 - Automated Frontier Sync: DeepSeek Harness, DeepSeek V4.1 Flash 1214",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-14)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **DeepSeek Harness `dsh-v0.3.0-rc.2`** (2026.12.14): v0.3.0-rc.2\n- **Model `DeepSeek V4.1 Flash 1214`** (`deepseek/deepseek-v4.1-flash-1214`, 2026.12.14): Auto-synced from OpenRouter catalog\n\n- **Author**: `Wil Chew@2026`"
 }

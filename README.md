@@ -31,7 +31,7 @@
 | **OpenAI Codex CLI** | `rust-v0.177.4` | 2026.12.12 | [Changelog](https://github.com/openai/codex/releases/tag/rust-v0.177.4) |
 | **Claude Code** | `v2.1.346` | 2026.12.11 | [Changelog](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) |
 | **Grok Bot (xAI Cloud Teammate)** | `v2026.12.08` | 2026.12.08 | [Changelog](https://docs.grok.com/developers/release-notes) |
-| **DeepSeek Harness** | `dsh-v0.3.0-rc.1` | 2026.12.12 | [Changelog](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1) |
+| **DeepSeek Harness** | `dsh-v0.3.0-rc.2` | 2026.12.14 | [Changelog](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2) |
 
 _Last auto-synced: `2026-12-14` via GitHub Actions_
 <!-- AUTO-SYNC-TABLE-END -->

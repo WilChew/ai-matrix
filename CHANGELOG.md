@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.47] - 2026-12-14
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-14)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **DeepSeek Harness `dsh-v0.3.0-rc.2`** (2026.12.14): v0.3.0-rc.2
+- **Model `DeepSeek V4.1 Flash 1214`** (`deepseek/deepseek-v4.1-flash-1214`, 2026.12.14): Auto-synced from OpenRouter catalog
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.46] - 2026-12-14
 
 ### 📱 Clean Mobile First Screen (2026-12-14)
