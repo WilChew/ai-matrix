@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.42] - 2026-12-14
+
+### ✨ Official Gemini Product Update (2026-12-14)
+
+- **Updated Gemini Card to `https://gemini.google/about/`** (`2026.11.17` from `gemini.google/release-notes/`):
+  - **Tasks in Gemini**: Free rollout powered by Hydrogen 4 for background multi-step projects and recurring routines.
+  - **Checkout with Google Pay**: Automated restock/price-drop monitoring and 1-tap approved checkout.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.41] - 2026-12-14
 
 ### 🎨 New Release Polish (2026-12-14)
