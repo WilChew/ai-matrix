@@ -105,7 +105,7 @@ def make_request(url, timeout=10):
     return None
 
 def fetch_antigravity_latest():
-    """Fetch latest Google Antigravity release from official changelog."""
+    """Fetch latest Google Antigravity release from official changelog with summary & counts."""
     url = "https://antigravity.google/docs/changelog"
     raw = fetch_text(url)
     if not raw:
@@ -115,23 +115,37 @@ def fetch_antigravity_latest():
         return None
     ver = m.group(1)
     tag = f"v{ver}"
-    section = raw[m.start():m.start() + 3000]
+    next_rel = re.search(r'id="rel-hub-\d+\.\d+\.\d+"', raw[m.end():])
+    end_idx = m.end() + next_rel.start() if next_rel else m.start() + 5000
+    section = raw[m.start():end_idx]
     text = re.sub(r'<[^>]+>', '\n', section)
     lines = [html_lib.unescape(l.strip()) for l in text.splitlines() if l.strip()]
     date_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y.%m.%d")
     headline = f"Google Antigravity {tag} release"
+    bullets = []
     for i, line in enumerate(lines):
         if re.match(r'^[A-Za-z]+\s+\d{1,2},\s+\d{4}$', line):
             date_str = parse_english_date(line)
             if i + 1 < len(lines):
                 headline = lines[i + 1]
+            if i + 2 < len(lines) and lines[i + 2] not in ("Improvements", "Fixes"):
+                bullets.append(lines[i + 2])
             break
+    imp_m = re.search(r'Improvements\s*\((\d+)\)', text)
+    fix_m = re.search(r'Fixes\s*\((\d+)\)', text)
+    if imp_m or fix_m:
+        imp_n = imp_m.group(1) if imp_m else "0"
+        fix_n = fix_m.group(1) if fix_m else "0"
+        bullets.append(f"Official changelog breakdown: {imp_n} improvements and {fix_n} fixes.")
+    if not bullets:
+        bullets = [headline]
     print(f"✓ Found Google Antigravity latest release: {tag} ({date_str})")
     return {
         "brand_key": "antigravity",
         "tag": tag,
         "date": date_str,
         "headline": headline[:120],
+        "bullets_en": bullets[:4],
         "url": f"{url}#rel-hub-{ver}",
         "source": "Antigravity Desktop"
     }
@@ -170,8 +184,36 @@ def fetch_grok_latest():
         "source": "Grok Bot (xAI Cloud Teammate)"
     }
 
+def _extract_github_bullets(repo, body):
+    """Extract clean release bullets from GitHub release body, falling back to Compare API."""
+    bullets = []
+    for raw_line in (body or "").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if re.match(r'^(\*\*)?Full Changelog:?\*?\*?\s*https?://', line, re.IGNORECASE):
+            continue
+        line = re.sub(r'^[-*•]\s+', '', line)
+        line = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', line)
+        if len(line) >= 6:
+            bullets.append(line[:180])
+        if len(bullets) >= 4:
+            break
+    if not bullets and body:
+        cmp_m = re.search(rf'github\.com/{re.escape(repo)}/compare/([^\s)]+)', body, re.IGNORECASE)
+        if cmp_m:
+            comp = make_request(f"https://api.github.com/repos/{repo}/compare/{cmp_m.group(1)}")
+            if comp and isinstance(comp.get("commits"), list):
+                for c in comp["commits"]:
+                    msg = (c.get("commit", {}).get("message") or "").splitlines()[0].strip()
+                    if msg:
+                        bullets.append(msg[:180])
+                    if len(bullets) >= 4:
+                        break
+    return bullets
+
 def fetch_agent_releases():
-    """Fetch latest releases for all 7 tracked agent ecosystems."""
+    """Fetch latest releases for all 5 tracked agent ecosystems."""
     results = {}
     for agent in AGENT_REPOS:
         repo = agent["repo"]
@@ -181,13 +223,17 @@ def fetch_agent_releases():
             latest = data[0]
             tag = latest.get("tag_name", "").strip()
             published_at = latest.get("published_at", "")[:10].replace("-", ".")
-            headline = latest.get("name") or tag
-            headline = headline.replace(tag, "").strip(" -:") or "Autonomous agent capability enhancements"
+            body = latest.get("body") or ""
+            bullets = _extract_github_bullets(repo, body)
+            headline = (latest.get("name") or tag).replace(tag, "").strip(" -:")
+            if not headline or re.match(r'^\d+\.\d+\.\d+', headline):
+                headline = bullets[0] if bullets else "Autonomous agent capability enhancements"
             results[agent["brand_key"]] = {
                 "brand_key": agent["brand_key"],
                 "tag": tag,
                 "date": published_at,
                 "headline": headline[:120],
+                "bullets_en": bullets if bullets else [headline[:120]],
                 "url": latest.get("html_url", f"{agent['url_prefix']}{tag}"),
                 "source": agent["name"]
             }
@@ -364,22 +410,26 @@ def inject_agent_release_into_html(html, update):
     source = update["source"]
     url = update["url"]
     headline = update["headline"].replace('"', '\\"')
-    
+    bullets_en = update.get("bullets_en") or [
+        "Official agent release detected via automated GitHub Actions cloud sync.",
+        "Enhanced autonomous tool usage, execution workflows, and deep IDE synergy."
+    ]
+    bullets_en_json = ",\n".join(f'            "{b.replace(chr(34), chr(92)+chr(34))}"' for b in bullets_en)
+    bullets_zh_json = bullets_en_json
+
     snippet = f'''        {{
           id: "{brand}-{tag}",
           tag: "{tag}",
           date: "{date_str}",
           source: "{source}",
           url: "{url}",
-          headline_zh: "官方版本发布：{headline}",
-          headline_en: "Official release: {headline}",
+          headline_zh: "{headline}",
+          headline_en: "{headline}",
           bullets_zh: [
-            "通过 GitHub Actions 云端定时检测发现的新官方版本发布。",
-            "支持多轮复杂代理自主规划与更深度的终端/IDE交互协同。"
+{bullets_zh_json}
           ],
           bullets_en: [
-            "Official agent release detected via automated GitHub Actions cloud sync.",
-            "Enhanced autonomous tool usage, execution workflows, and deep IDE synergy."
+{bullets_en_json}
           ]
         }},
 '''
