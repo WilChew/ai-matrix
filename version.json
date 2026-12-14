@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.39",
-  "title": "v2.3.39 - 3-Tab Top Navigation & New Release Tools Hub (Gemini Minis, ChatGPT Dots)",
-  "release_notes": "### ✨ 3-Tab Navigation & New Release Tools Hub (2026-12-14)\n\n- **Clean 3-Tab Top Navigation**: Consolidated the top bar into `AI Model Updates`, `AI Agent Updates`, and `New Release` (with a quick-jump subnav inside `AI Model Updates` and 4-tab mobile bottom dock).\n- **Added `New Release` Tools Layer**: Showcases newly launched standalone AI tools & proactive companions including **Google Gemini Minis** (`2026.12.09`), **OpenAI ChatGPT Dots** (`2026.12`), **Meta Muse Spaces & Cloud VM**, **Claude Cowork & Artifacts**, **DeepSeek Harness Plugins**, and **Grok Bot & Imagine 2.0**.\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.40",
+  "title": "v2.3.40 - Add Gemini Cloud & ChatGPT Cloud Updates to New Release Hub",
+  "release_notes": "### ☁️ Gemini Cloud & ChatGPT Cloud Updates (2026-12-14)\n\n- **Added Cloud Updates to `New Release`**:\n  - **Gemini Cloud & Vertex AI Platform Update (`2026.12`)**: Global universal Gemini agent rollout, Managed Agents Dashboard (`Observe > Agents`), and Antigravity CLI Workbench transition.\n  - **ChatGPT Cloud Platform & GPT-Live Update (`2026.12.11`)**: Unified Chat + Work cloud workspace, GPT-Live voice replacement, and 24-hour Persistent Reasoning in Responses API.\n- **Added Category Filter**: Filter between `All Updates`, `✨ New Tools`, and `☁️ Cloud Updates` in EN / 中文.\n- **Author**: `Wil Chew@2026`"
 }
