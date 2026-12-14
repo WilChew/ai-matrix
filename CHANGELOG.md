@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.44] - 2026-12-14
+
+### 🗂️ Cleaner New Release Layout (2026-12-14)
+
+- **Categorized Sections**: Split `New Release` into two clean sections: `☁️ Cloud Platform Updates` and `✨ Standalone AI Tools & Apps`.
+- **Newest First Sorting**: Strictly sorted all cards chronologically by release date descending (`YYYY.MM.DD`) within each category.
+- **Cleaner 2-Column Cards**: Widened card grid to a breathable 2-column layout with concise 2-bullet summaries.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.43] - 2026-12-14
 
 ### ✨ Official ChatGPT Release Notes Alignment (2026-12-14)
