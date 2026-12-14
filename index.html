@@ -7414,6 +7414,11 @@
             Newly launched standalone AI tools, mini-apps &amp; proactive companions (Gemini Minis, ChatGPT Dots, Meta Muse &amp; more)
           </p>
         </header>
+        <div class="lineage-filter-group" id="releases-filter-group" style="margin-bottom: 16px;">
+          <button type="button" class="lineage-sub-btn active" data-relcat="all" onclick="filterReleases('all', this)" data-i18n="relFilterAll">All Updates</button>
+          <button type="button" class="lineage-sub-btn" data-relcat="tool" onclick="filterReleases('tool', this)" data-i18n="relFilterTools">✨ New Tools</button>
+          <button type="button" class="lineage-sub-btn" data-relcat="cloud" onclick="filterReleases('cloud', this)" data-i18n="relFilterCloud">☁️ Cloud Updates</button>
+        </div>
         <div class="releases-grid" id="new-releases-grid"></div>
       </section>
     </div>
@@ -7730,9 +7735,15 @@
 
         dockReleases: "新工具",
 
-        newReleasesTitle: "New Release · 最新前沿 AI 工具与产品",
+        newReleasesTitle: "New Release · 最新前沿 AI 工具与云端更新",
 
-        newReleasesSub: "汇聚各大实验室最新发布的独立 AI 工具、轻量协作者与新形态应用（Gemini Minis、ChatGPT Dots 等）",
+        newReleasesSub: "汇聚各大实验室最新发布的独立 AI 工具（Gemini Minis、ChatGPT Dots）及 Gemini Cloud / ChatGPT Cloud 平台级云端更新",
+
+        relFilterAll: "全部动态",
+
+        relFilterTools: "✨ 新工具发布",
+
+        relFilterCloud: "☁️ 云端更新",
 
         shareBtn: "分享",
 
@@ -7914,9 +7925,15 @@
 
         dockReleases: "New Release",
 
-        newReleasesTitle: "New Release · Standalone AI Tools",
+        newReleasesTitle: "New Release · Standalone AI Tools & Cloud Updates",
 
-        newReleasesSub: "Newly launched standalone AI tools, proactive companions & mini-apps (Gemini Minis, ChatGPT Dots, Meta Muse & more)",
+        newReleasesSub: "Newly launched AI tools (Gemini Minis, ChatGPT Dots) & major Gemini Cloud / ChatGPT Cloud platform updates",
+
+        relFilterAll: "All Updates",
+
+        relFilterTools: "✨ New Tools",
+
+        relFilterCloud: "☁️ Cloud Updates",
 
         shareBtn: "Share",
 
@@ -11338,7 +11355,56 @@
 
     const NEW_RELEASES_TOOLS = [
       {
+        id: "gemini-cloud-updates",
+        category: "cloud",
+        brand: "Google Cloud · Vertex AI",
+        logo: "#logo-gemini",
+        date: "2026.12",
+        title_en: "Gemini Cloud & Vertex AI Platform Update",
+        title_zh: "Gemini Cloud 与 Vertex AI 云端更新",
+        tagline_en: "Global rollout of the universal Gemini agent on Google Cloud alongside the new Managed Agents Dashboard and Antigravity Workbench.",
+        tagline_zh: "Google Cloud 面向全球企业开放通用 Gemini 智能体，上线 Managed Agents 监控面板并全面切换至 Antigravity CLI。",
+        bullets_en: [
+          "Managed Agents Dashboard (Observe > Agents) in Google AI Studio & Vertex AI to monitor tool calls, multi-turn runs & token usage.",
+          "Universal Gemini agent (powered by Gemini 4 Neon) integrates deeply with Workspace & centralized enterprise governance.",
+          "Agent Platform Workbench VM images replaced legacy Gemini CLI with Antigravity CLI; Vertex AI Extensions sunset completed."
+        ],
+        bullets_zh: [
+          "在 Google AI Studio 与 Vertex AI 上线 Managed Agents 面板（Observe > Agents），实时追踪多轮调用与 Token 消耗。",
+          "基于 Gemini 4 Neon 的通用企业智能体全面开放，深度打通 Workspace 与集中式安全合规护栏。",
+          "Agent Platform Workbench 镜像正式以 Antigravity CLI 取代旧版 Gemini CLI，并完成旧版 Extensions 下线迁移。"
+        ],
+        tier_en: "☁️ Cloud Update · Google Cloud / Vertex AI",
+        tier_zh: "☁️ 云端更新 · Google Cloud / Vertex AI",
+        url: "https://cloud.google.com/vertex-ai"
+      },
+      {
+        id: "chatgpt-cloud-updates",
+        category: "cloud",
+        brand: "OpenAI Cloud · ChatGPT",
+        logo: "#logo-openai",
+        date: "2026.12.11",
+        title_en: "ChatGPT Cloud Platform & GPT-Live Update",
+        title_zh: "ChatGPT Cloud 云端工作区与 GPT-Live 更新",
+        tagline_en: "Unified Chat + Work cloud workspace, GPT-Live voice transition, and 24-hour Persistent Reasoning in the Responses API.",
+        tagline_zh: "ChatGPT 聊天与 Work 工作区合并为统一云端界面，全面升级 GPT-Live 语音，并在 Responses API 开放 24 小时持久化推理。",
+        bullets_en: [
+          "Consolidated ChatGPT Chat and Work into a single cloud interface with unified usage allowances and Salesforce / 1Password integrations.",
+          "Retired legacy Advanced & Standard voice modes on Dec 11, shifting all mobile & desktop voice exclusively to GPT-Live.",
+          "Responses API updated with GPT-6.3 Astra 24-hour Persistent mode (beta) plus Astra / Terra Healthcare configurations."
+        ],
+        bullets_zh: [
+          "将 ChatGPT 对话与 Work 合并为统一云端界面与共享额度体系，并扩展 Salesforce 与 1Password 企业插件。",
+          "12 月 11 日起正式退役旧版语音模式，移动端与桌面端全部切换至新一代 GPT-Live 实时语音。",
+          "Responses API 上线 GPT-6.3 Astra 24 小时持久化推理（Beta）及 Healthcare 医疗检索配置。"
+        ],
+        tier_en: "☁️ Cloud Update · ChatGPT & Responses API",
+        tier_zh: "☁️ 云端更新 · ChatGPT & Responses API",
+        url: "https://openai.com/news/"
+      },
+      {
         id: "gemini-minis",
+        category: "tool",
         brand: "Google Workspace",
         logo: "#logo-gemini",
         date: "2026.12.09",
@@ -11469,11 +11535,21 @@
       }
     ];
 
+    let currentReleaseFilter = 'all';
+
+    function filterReleases(cat, btnEl) {
+      currentReleaseFilter = cat || 'all';
+      document.querySelectorAll('#releases-filter-group .lineage-sub-btn').forEach(b => b.classList.remove('active'));
+      if (btnEl) btnEl.classList.add('active');
+      renderReleasesLayer();
+    }
+
     function renderReleasesLayer() {
       const grid = document.getElementById('new-releases-grid');
       if (!grid) return;
       const isZh = currentLang === 'zh';
-      grid.innerHTML = NEW_RELEASES_TOOLS.map(item => {
+      const items = NEW_RELEASES_TOOLS.filter(item => currentReleaseFilter === 'all' || (item.category || 'tool') === currentReleaseFilter);
+      grid.innerHTML = items.map(item => {
         const title = isZh ? item.title_zh : item.title_en;
         const tagline = isZh ? item.tagline_zh : item.tagline_en;
         const bullets = isZh ? item.bullets_zh : item.bullets_en;
