@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.43] - 2026-12-14
+
+### ✨ Official ChatGPT Release Notes Alignment (2026-12-14)
+
+- **Updated ChatGPT Card to `https://openai.com/products/release-notes/?tags=chatgpt`**:
+  - `2026.12.11`: GPT-6.3 Astra rollout & transition to GPT-Live voice.
+  - `2026.12.04`: Composer predictions out of beta & Real Estate Agent plugin.
+  - `2026.12.02`: 1Password vault integration for cloud browser tasks.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.42] - 2026-12-14
 
 ### ✨ Official Gemini Product Update (2026-12-14)
