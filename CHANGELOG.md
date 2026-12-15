@@ -7,15 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [v2.3.47] - 2026-12-14
+## [v2.3.47] - 2026-12-15
 
-### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-14)
+### ⏱️ Hourly Automated Sync Schedule (2026-12-15)
 
-This update was automatically discovered, verified, and released via GitHub Actions:
-
-- **DeepSeek Harness `dsh-v0.3.0-rc.2`** (2026.12.14): v0.3.0-rc.2
-- **Model `DeepSeek V4.1 Flash 1214`** (`deepseek/deepseek-v4.1-flash-1214`, 2026.12.14): Auto-synced from OpenRouter catalog
-
+- Updated `.github/workflows/daily_sync.yml` cron from 4 times daily (`15 0,6,12,18 * * *`) to **every hour** (`17 * * * *`, running at minute 17 past each hour to avoid top-of-hour queue spikes).
 - **Author**: `Wil Chew@2026`
 
 ---
