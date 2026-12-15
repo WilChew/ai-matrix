@@ -1,45 +1,64 @@
 {
-  "dashboard_version": "v2.3.37",
-  "updated_at": "2026-12-14",
+  "dashboard_version": "v2.3.48",
+  "updated_at": "2026-12-15",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
     "claudecode": {
       "brand_key": "claudecode",
-      "tag": "v2.1.346",
-      "date": "2026.12.11",
-      "headline": "Autonomous agent capability enhancements",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "tag": "v2.1.348",
+      "date": "2026.12.15",
+      "headline": "Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file",
+      "bullets_en": [
+        "Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image",
+        "Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it",
+        "Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting",
+        "Added a warning on stderr when `claude -p` continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows, only with text output in a terminal)"
+      ],
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
       "source": "Claude Code"
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.177.4",
-      "date": "2026.12.12",
-      "headline": "0.177.4",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "tag": "rust-v0.179.0-alpha.4",
+      "date": "2026.12.15",
+      "headline": "Release 0.179.0-alpha.4",
+      "bullets_en": [
+        "Release 0.179.0-alpha.4"
+      ],
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
       "brand_key": "deepseek",
-      "tag": "dsh-v0.3.0-rc.1",
-      "date": "2026.12.12",
-      "headline": "v0.3.0-rc.1",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+      "tag": "dsh-v0.3.0-rc.2",
+      "date": "2026.12.14",
+      "headline": "v0.3.0-rc.2",
+      "bullets_en": [
+        "中文 | English",
+        "<h3 id=\"cn-v0.3.0-rc.2\">新增功能</h3>",
+        "自动电脑操作（Computer Use）功能可在插件页的「内置插件配置」中开启。 @CreatixChu, @Tuyixiang, @Dudu-0223, @he-yufeng",
+        "针对经 NPM 发布的 Computer Use 辅助程序进行签名。 @yudshj"
+      ],
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2",
       "source": "DeepSeek Harness"
     },
     "antigravity": {
       "brand_key": "antigravity",
-      "tag": "v2.40.0",
-      "date": "2026.12.11",
-      "headline": "Built-in browser tab mute toggle, scroll to top, and new partner plugins",
-      "url": "https://antigravity.google/docs/changelog#rel-hub-2.40.0",
+      "tag": "v2.41.1",
+      "date": "2026.12.15",
+      "headline": "Reduced background disk writes",
+      "bullets_en": [
+        "This release reduces background disk I/O during active sessions and long-running background commands, and includes 2 fixes.",
+        "Official changelog breakdown: 0 improvements and 2 fixes."
+      ],
+      "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.1",
       "source": "Antigravity Desktop"
     },
     "grok": {
       "brand_key": "grok",
-      "tag": "v2026.12.08",
-      "date": "2026.12.08",
+      "tag": "v2026.12.15",
+      "date": "2026.12.15",
       "headline": "xAI Grok Platform & Agent Release Notes Update",
       "url": "https://docs.grok.com/developers/release-notes",
       "source": "Grok Bot (xAI Cloud Teammate)"

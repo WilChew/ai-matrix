@@ -2,7 +2,7 @@
 
 > 24/7 automated intelligence dashboard tracking frontier AI models and autonomous AI agents.
 
-Last Updated: 2026-12-14
+Last Updated: 2026-12-15
 Live Dashboard: https://wilchew.github.io/ai-matrix/
 RSS Feed: https://wilchew.github.io/ai-matrix/feed.xml
 JSON API: https://wilchew.github.io/ai-matrix/latest.json
@@ -10,11 +10,11 @@ GitHub Repository: https://github.com/WilChew/ai-matrix
 
 ## Latest Tracked AI Agent Releases
 
-- **Antigravity Desktop**: `v2.40.0` (2026.12.11) — Built-in browser tab mute toggle, scroll to top, and new partner plugins ([Source](https://antigravity.google/docs/changelog#rel-hub-2.40.0))
-- **OpenAI Codex CLI**: `rust-v0.177.4` (2026.12.12) — 0.177.4 ([Source](https://github.com/openai/codex/releases/tag/rust-v0.177.4))
-- **Claude Code**: `v2.1.346` (2026.12.11) — Autonomous agent capability enhancements ([Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.346))
-- **Grok Bot (xAI Cloud Teammate)**: `v2026.12.08` (2026.12.08) — xAI Grok Platform & Agent Release Notes Update ([Source](https://docs.grok.com/developers/release-notes))
-- **DeepSeek Harness**: `dsh-v0.3.0-rc.1` (2026.12.12) — v0.3.0-rc.1 ([Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1))
+- **Antigravity Desktop**: `v2.41.1` (2026.12.15) — Reduced background disk writes ([Source](https://antigravity.google/docs/changelog#rel-hub-2.41.1))
+- **OpenAI Codex CLI**: `rust-v0.179.0-alpha.4` (2026.12.15) — Release 0.179.0-alpha.4 ([Source](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4))
+- **Claude Code**: `v2.1.348` (2026.12.15) — Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file ([Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.348))
+- **Grok Bot (xAI Cloud Teammate)**: `v2026.12.15` (2026.12.15) — xAI Grok Platform & Agent Release Notes Update ([Source](https://docs.grok.com/developers/release-notes))
+- **DeepSeek Harness**: `dsh-v0.3.0-rc.2` (2026.12.14) — v0.3.0-rc.2 ([Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2))
 
 ## Tracked Frontier Model Families
 

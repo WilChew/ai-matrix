@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.47",
-  "title": "v2.3.47 - Upgrade Automated Sync Schedule to Hourly",
-  "release_notes": "### ⏱️ Hourly Automated Sync Schedule (2026-12-15)\n\n- Updated `.github/workflows/daily_sync.yml` cron from 4 times daily (`15 0,6,12,18 * * *`) to **every hour** (`17 * * * *`, running at minute 17 past each hour to avoid top-of-hour queue spikes).\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.48",
+  "title": "v2.3.48 - Automated Frontier Sync: Claude Code, OpenAI Codex CLI, DeepSeek Harness, Antigravity Desktop",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-15)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.348`** (2026.12.15): Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file\n- **OpenAI Codex CLI `rust-v0.179.0-alpha.4`** (2026.12.15): Release 0.179.0-alpha.4\n- **DeepSeek Harness `dsh-v0.3.0-rc.2`** (2026.12.14): v0.3.0-rc.2\n- **Antigravity Desktop `v2.41.1`** (2026.12.15): Reduced background disk writes\n- **Grok Bot (xAI Cloud Teammate) `v2026.12.15`** (2026.12.15): xAI Grok Platform & Agent Release Notes Update\n- **Model `DeepSeek V4.1 Flash 1214`** (`deepseek/deepseek-v4.1-flash-1214`, 2026.12.14): Auto-synced from OpenRouter catalog\n\n- **Author**: `Wil Chew@2026`"
 }

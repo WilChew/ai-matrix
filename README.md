@@ -27,13 +27,13 @@
 <!-- AUTO-SYNC-TABLE-START -->
 | Ecosystem / Agent | Latest Version | Release Date | Official Source |
 | :--- | :--- | :--- | :--- |
-| **Antigravity Desktop** | `v2.40.0` | 2026.12.11 | [Changelog](https://antigravity.google/docs/changelog#rel-hub-2.40.0) |
-| **OpenAI Codex CLI** | `rust-v0.177.4` | 2026.12.12 | [Changelog](https://github.com/openai/codex/releases/tag/rust-v0.177.4) |
-| **Claude Code** | `v2.1.346` | 2026.12.11 | [Changelog](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) |
-| **Grok Bot (xAI Cloud Teammate)** | `v2026.12.08` | 2026.12.08 | [Changelog](https://docs.grok.com/developers/release-notes) |
-| **DeepSeek Harness** | `dsh-v0.3.0-rc.1` | 2026.12.12 | [Changelog](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1) |
+| **Antigravity Desktop** | `v2.41.1` | 2026.12.15 | [Changelog](https://antigravity.google/docs/changelog#rel-hub-2.41.1) |
+| **OpenAI Codex CLI** | `rust-v0.179.0-alpha.4` | 2026.12.15 | [Changelog](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4) |
+| **Claude Code** | `v2.1.348` | 2026.12.15 | [Changelog](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) |
+| **Grok Bot (xAI Cloud Teammate)** | `v2026.12.15` | 2026.12.15 | [Changelog](https://docs.grok.com/developers/release-notes) |
+| **DeepSeek Harness** | `dsh-v0.3.0-rc.2` | 2026.12.14 | [Changelog](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2) |
 
-_Last auto-synced: `2026-12-14` via GitHub Actions_
+_Last auto-synced: `2026-12-15` via GitHub Actions_
 <!-- AUTO-SYNC-TABLE-END -->
 
 ---
