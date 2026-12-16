@@ -12,7 +12,7 @@ GitHub Repository: https://github.com/WilChew/ai-matrix
 
 - **Antigravity Desktop**: `v2.41.1` (2026.12.15) — Manual plan refresh, Overview browser launcher, and new partner plugins ([Source](https://antigravity.google/docs/changelog#rel-hub-2.41.1))
 - **OpenAI Codex CLI**: `rust-v0.180.0-alpha.2` (2026.12.16) — Release 0.180.0-alpha.2 ([Source](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2))
-- **Claude Code**: `v2.1.348` (2026.12.15) — Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file ([Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.348))
+- **Claude Code**: `v2.1.350` (2026.12.16) — Bug fixes and reliability improvements ([Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.350))
 - **Grok Bot (xAI Cloud Teammate)**: `v2026.12.15` (2026.12.15) — xAI Grok Platform & Agent Release Notes Update ([Source](https://docs.grok.com/developers/release-notes))
 - **DeepSeek Harness**: `dsh-v0.3.0-rc.3` (2026.12.16) — v0.3.0-rc.3 ([Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3))
 
