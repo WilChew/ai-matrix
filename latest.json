@@ -1,6 +1,6 @@
 {
-  "dashboard_version": "v2.3.48",
-  "updated_at": "2026-12-15",
+  "dashboard_version": "v2.3.49",
+  "updated_at": "2026-12-16",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
@@ -20,37 +20,37 @@
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.179.0-alpha.4",
-      "date": "2026.12.15",
-      "headline": "Release 0.179.0-alpha.4",
+      "tag": "rust-v0.180.0-alpha.2",
+      "date": "2026.12.16",
+      "headline": "Release 0.180.0-alpha.2",
       "bullets_en": [
-        "Release 0.179.0-alpha.4"
+        "Release 0.180.0-alpha.2"
       ],
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
       "brand_key": "deepseek",
-      "tag": "dsh-v0.3.0-rc.2",
-      "date": "2026.12.14",
-      "headline": "v0.3.0-rc.2",
+      "tag": "dsh-v0.3.0-rc.3",
+      "date": "2026.12.16",
+      "headline": "v0.3.0-rc.3",
       "bullets_en": [
         "中文 | English",
-        "<h3 id=\"cn-v0.3.0-rc.2\">新增功能</h3>",
-        "自动电脑操作（Computer Use）功能可在插件页的「内置插件配置」中开启。 @CreatixChu, @Tuyixiang, @Dudu-0223, @he-yufeng",
-        "针对经 NPM 发布的 Computer Use 辅助程序进行签名。 @yudshj"
+        "<h3 id=\"cn-v0.3.0-rc.3\">新增功能</h3>",
+        "默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。 @Tuyixiang, @CreatixChu",
+        "优化自动电脑操作（CUA）投屏预览，并在界面中显示虚拟指针，呈现智能体操作移动轨迹和点击位置 @CreatixChu, @yudshj"
       ],
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3",
       "source": "DeepSeek Harness"
     },
     "antigravity": {
       "brand_key": "antigravity",
       "tag": "v2.41.1",
       "date": "2026.12.15",
-      "headline": "Reduced background disk writes",
+      "headline": "Manual plan refresh, Overview browser launcher, and new partner plugins",
       "bullets_en": [
-        "This release reduces background disk I/O during active sessions and long-running background commands, and includes 2 fixes.",
-        "Official changelog breakdown: 0 improvements and 2 fixes."
+        "This release adds manual plan and quota refresh across settings and menus, a built-in browser launcher in the Overview panel, and four new partner plugins in the Marketplace. It also enforces enterprise browser URL allowlists, adds Add to Chat quoting in inline widgets, and reduces background disk writes. Includes 13 improvements and 26 fixes.",
+        "Official changelog breakdown: 13 improvements and 26 fixes."
       ],
       "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.1",
       "source": "Antigravity Desktop"
