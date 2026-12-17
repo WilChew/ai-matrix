@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.51] - 2026-12-17
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-17)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **Claude Code `v2.1.351`** (2026.12.16): Bug fixes and reliability improvements
+- **Antigravity Desktop `v2.41.2`** (2026.12.15): Fixes an issue that could cause unexpected sign-outs
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.50] - 2026-12-16
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-16)

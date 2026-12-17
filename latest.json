@@ -1,18 +1,18 @@
 {
-  "dashboard_version": "v2.3.50",
-  "updated_at": "2026-12-16",
+  "dashboard_version": "v2.3.51",
+  "updated_at": "2026-12-17",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
     "claudecode": {
       "brand_key": "claudecode",
-      "tag": "v2.1.350",
+      "tag": "v2.1.351",
       "date": "2026.12.16",
       "headline": "Bug fixes and reliability improvements",
       "bullets_en": [
         "Bug fixes and reliability improvements"
       ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
       "source": "Claude Code"
     },
     "codex": {
@@ -42,14 +42,14 @@
     },
     "antigravity": {
       "brand_key": "antigravity",
-      "tag": "v2.41.1",
+      "tag": "v2.41.2",
       "date": "2026.12.15",
-      "headline": "Manual plan refresh, Overview browser launcher, and new partner plugins",
+      "headline": "Fixes an issue that could cause unexpected sign-outs",
       "bullets_en": [
-        "This release adds manual plan and quota refresh across settings and menus, a built-in browser launcher in the Overview panel, and four new partner plugins in the Marketplace. It also enforces enterprise browser URL allowlists, adds Add to Chat quoting in inline widgets, and reduces background disk writes. Includes 13 improvements and 26 fixes.",
-        "Official changelog breakdown: 13 improvements and 26 fixes."
+        "Antigravity App 2.41.2 fixes an issue that could unexpectedly sign users out of active sessions.",
+        "Official changelog breakdown: 0 improvements and 1 fixes."
       ],
-      "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.1",
+      "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.2",
       "source": "Antigravity Desktop"
     },
     "grok": {

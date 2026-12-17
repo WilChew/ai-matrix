@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.50",
-  "title": "v2.3.50 - Automated Frontier Sync: Claude Code",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-16)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.350`** (2026.12.16): Bug fixes and reliability improvements\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.51",
+  "title": "v2.3.51 - Automated Frontier Sync: Claude Code, Antigravity Desktop",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-17)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.351`** (2026.12.16): Bug fixes and reliability improvements\n- **Antigravity Desktop `v2.41.2`** (2026.12.15): Fixes an issue that could cause unexpected sign-outs\n\n- **Author**: `Wil Chew@2026`"
 }
