@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.52] - 2026-12-17
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-17)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **OpenAI Codex CLI `rust-v0.179.0-alpha.5.1`** (2026.12.17): Release 0.179.0-alpha.5.1
+- **Gemini App (2026.12.15)**: Try computer use in the Gemini app for Mac at no charge
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.51] - 2026-12-17
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-17)
