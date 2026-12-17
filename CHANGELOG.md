@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.54] - 2026-12-17
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-17)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **Claude Code `v2.1.352`** (2026.12.17): Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. 
+- **OpenAI Codex CLI `rust-v0.179.0-alpha.5.2`** (2026.12.17): Release 0.179.0-alpha.5.2
+- **Grok Bot (xAI Cloud Teammate) `v2026.12.16`** (2026.12.16): xAI Grok Platform & Agent Release Notes Update
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.53] - 2026-12-17
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-17)

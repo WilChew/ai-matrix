@@ -7806,7 +7806,7 @@
 
 
 
-    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V46';
+    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V47';
 
     const RADAR_CHECKPOINT_KEY = 'RADAR_CHECKPOINT_KEY_V3';
 
@@ -7824,7 +7824,7 @@
 
     let brandSubFilters = { gemini: 'all', chatgpt: 'all', claude: 'all', qwen: 'all', mistral: 'all', deepseek: 'all', copilot: 'all', grok: 'all', muse: 'all', bytedance: 'all' };
 
-    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V43';
+    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V44';
 
     const AGENT_SYNC_CHECKPOINT_KEY = 'AGENT_SYNC_CHECKPOINT_V3';
 
@@ -9681,6 +9681,21 @@
       codex: [
 
         {
+          id: "codex-rust-v0.179.0-alpha.5.2",
+          tag: "rust-v0.179.0-alpha.5.2",
+          date: "2026.12.17",
+          source: "OpenAI Codex CLI",
+          url: "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+          headline_zh: "版本 0.179.0-alpha.5.2",
+          headline_en: "Release 0.179.0-alpha.5.2",
+          bullets_zh: [
+            "版本 0.179.0-alpha.5.2"
+          ],
+          bullets_en: [
+            "Release 0.179.0-alpha.5.2"
+          ]
+        },
+        {
           id: "codex-rust-v0.179.0-alpha.5.1",
           tag: "rust-v0.179.0-alpha.5.1",
           date: "2026.12.17",
@@ -10263,6 +10278,27 @@
 
       claudecode: [
 
+        {
+          id: "claudecode-v2.1.352",
+          tag: "v2.1.352",
+          date: "2026.12.17",
+          source: "Claude Code",
+          url: "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+          headline_zh: "添加了“/code-review --stack”来审查分支及其在一次运行中堆叠的分支，并按分支对结果进行分组。",
+          headline_en: "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. ",
+          bullets_zh: [
+            "添加了“/code-review --stack”来审查分支及其在一次运行中堆叠的分支，并按分支对结果进行分组。使用“--comment”，每个发现都会进入其自己的分支的拉动",
+            "在设置文件中添加了对 MCP 工具的一个参数的拒绝和询问规则的支持，例如“mcp__github__create_pull_request(repo:acme*)”",
+            "添加了“pluginRedirects”托管设置：组织可以将用户从插件移动到他们管理的市场中经过审查的副本，保持其启用状态和非秘密选项",
+            "向会话存储库的“/diff”添加了选项卡，例如使用“/add-dir”添加的选项卡，以及对在包含多个存储库的文件夹中启动的会话的“/diff”支持"
+          ],
+          bullets_en: [
+            "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull",
+            "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`",
+            "Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options",
+            "Added tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repositories"
+          ]
+        },
         {
           id: "claudecode-v2.1.351",
           tag: "v2.1.351",
@@ -10889,6 +10925,23 @@
 
       grok: [
 
+        {
+          id: "grok-v2026.12.16",
+          tag: "v2026.12.16",
+          date: "2026.12.16",
+          source: "Grok Bot (xAI Cloud Teammate)",
+          url: "https://docs.grok.com/developers/release-notes",
+          headline_zh: "xAI Grok 平台和代理发行说明更新",
+          headline_en: "xAI Grok Platform & Agent Release Notes Update",
+          bullets_zh: [
+            "通过自动 GitHub Actions 云同步检测到官方代理版本。",
+            "增强的自主工具使用、执行工作流程和深度 IDE 协同作用。"
+          ],
+          bullets_en: [
+            "Official agent release detected via automated GitHub Actions cloud sync.",
+            "Enhanced autonomous tool usage, execution workflows, and deep IDE synergy."
+          ]
+        },
         {
           id: "grok-v2026.12.15",
           tag: "v2026.12.15",
