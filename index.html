@@ -6182,6 +6182,121 @@
       border-color: var(--neon-cyan);
       color: #ffffff;
     }
+
+    /* Global Search Bar & 48h Freshness Badge */
+    .global-search-wrap {
+      position: relative;
+      margin: 0 auto 16px auto;
+      max-width: 720px;
+    }
+    .global-search-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(10, 20, 40, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 999px;
+      padding: 8px 16px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .global-search-box:focus-within {
+      border-color: rgba(0, 229, 255, 0.55);
+      box-shadow: 0 0 18px rgba(0, 229, 255, 0.14);
+    }
+    .global-search-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #f8fafc;
+      font-size: 0.92rem;
+      font-family: inherit;
+    }
+    @media (max-width: 768px) {
+      .global-search-input {
+        font-size: 16px; /* Prevents iOS Safari auto-zoom on focus */
+      }
+      .global-search-wrap {
+        margin-bottom: 12px;
+      }
+    }
+    .global-search-input::placeholder {
+      color: #64748b;
+    }
+    .global-search-clear {
+      display: none;
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #cbd5e1;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 0.75rem;
+      align-items: center;
+      justify-content: center;
+    }
+    .global-search-clear.visible {
+      display: inline-flex;
+    }
+    .global-search-results {
+      display: none;
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      right: 0;
+      z-index: 950;
+      background: rgba(7, 15, 32, 0.97);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(0, 229, 255, 0.28);
+      border-radius: 16px;
+      padding: 8px;
+      max-height: 360px;
+      overflow-y: auto;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+    }
+    .global-search-results.open {
+      display: block;
+    }
+    .search-result-item {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      color: #e2e8f0;
+      font-family: inherit;
+      transition: background 0.15s ease;
+    }
+    .search-result-item:hover {
+      background: rgba(0, 229, 255, 0.1);
+    }
+    .search-result-meta {
+      font-size: 0.74rem;
+      color: var(--neon-cyan);
+      white-space: nowrap;
+      font-weight: 600;
+    }
+    .fresh-new-pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.62rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #00e5ff, #10b981);
+      color: #030812;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
 </style>
 
 </head>
@@ -6465,7 +6580,15 @@
       </div>
     </header>
 
-
+    <!-- Global Quick Search Bar -->
+    <div class="global-search-wrap" role="search">
+      <div class="global-search-box">
+        <span aria-hidden="true" style="opacity:0.75;">🔍</span>
+        <input type="search" id="global-search-input" class="global-search-input" placeholder="Search models, agents, versions (e.g. Astra, Lyria 4, 2.41.2, Minis)..." autocomplete="off" aria-label="Search AI models, agents and releases">
+        <button type="button" id="global-search-clear" class="global-search-clear" aria-label="Clear search">✕</button>
+      </div>
+      <div id="global-search-results" class="global-search-results" role="listbox"></div>
+    </div>
 
     <div class="view-layer active" id="layer-models" role="region" aria-label="AI Models">
 
@@ -7683,7 +7806,7 @@
 
 
 
-    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V44';
+    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V45';
 
     const RADAR_CHECKPOINT_KEY = 'RADAR_CHECKPOINT_KEY_V3';
 
@@ -7701,7 +7824,7 @@
 
     let brandSubFilters = { gemini: 'all', chatgpt: 'all', claude: 'all', qwen: 'all', mistral: 'all', deepseek: 'all', copilot: 'all', grok: 'all', muse: 'all', bytedance: 'all' };
 
-    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V41';
+    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V42';
 
     const AGENT_SYNC_CHECKPOINT_KEY = 'AGENT_SYNC_CHECKPOINT_V3';
 
@@ -9557,6 +9680,21 @@
 
       codex: [
 
+        {
+          id: "codex-rust-v0.179.0-alpha.5.1",
+          tag: "rust-v0.179.0-alpha.5.1",
+          date: "2026.12.17",
+          source: "OpenAI Codex CLI",
+          url: "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+          headline_zh: "版本 0.179.0-alpha.5.1",
+          headline_en: "Release 0.179.0-alpha.5.1",
+          bullets_zh: [
+            "版本 0.179.0-alpha.5.1"
+          ],
+          bullets_en: [
+            "Release 0.179.0-alpha.5.1"
+          ]
+        },
         {
           id: "codex-rust-v0.180.0-alpha.2",
           tag: "rust-v0.180.0-alpha.2",
@@ -11615,11 +11753,11 @@
         category: "cloud",
         brand: "Gemini · gemini.google",
         logo: "#logo-gemini",
-        date: "2026.11.17",
-        title_en: "Gemini App · Tasks & Google Pay Checkout",
-        title_zh: "Gemini 云端应用 · Tasks 免费开放与 Google Pay 结账",
-        tagline_en: "Tasks in Gemini rolls out free of charge on Hydrogen 4 alongside Google Pay automated checkout for restocks and price drops.",
-        tagline_zh: "Gemini Tasks 面向数亿用户免费开放（由 Hydrogen 4 驱动），并上线 Google Pay 自动化比价下单结账功能。",
+        date: "2026.12.15",
+        title_en: "Gemini App · Try computer use in the Gemini app for Mac at no charge",
+        title_zh: "Gemini 应用程序 · 免费在 Mac 版 Gemini 应用程序中尝试使用计算机",
+        tagline_en: "Offload tedious, multi-step desktop chores without giving up your screen. Computer use in the Gemini app for Mac is expanding beyond paid plans so users can have Gemini handle repetitive work at no charge across local fi",
+        tagline_zh: "无需放弃屏幕即可卸下繁琐、多步骤的桌面杂务。 Mac 版 Gemini 应用程序中的计算机使用范围已超出付费计划，因此用户可以让 Gemini 在本地网络中免费处理重复性工作",
         bullets_en: [
           "Tasks in Gemini runs in the background on Hydrogen 4 to handle multi-step projects, daily briefings, trip itineraries & research.",
           "Checkout with Google Pay: watches restocks/price drops within budget cap and completes checkout after 1-tap device approval.",
@@ -11979,6 +12117,8 @@
       renderAgentsLayer();
 
       renderReleasesLayer();
+
+      updateFreshnessBadges();
 
     }
 
@@ -12544,11 +12684,159 @@
 
 
 
+    function isWithin48Hours(dateStr) {
+      if (!dateStr) return false;
+      const m = String(dateStr).match(/(\d{4})\.(\d{2})\.(\d{2})/);
+      if (!m) return false;
+      const ts = Date.UTC(parseInt(m[1], 10), parseInt(m[2], 10) - 1, parseInt(m[3], 10), 12, 0, 0);
+      return (Date.now() - ts) <= 48 * 3600 * 1000 && (Date.now() - ts) >= -24 * 3600 * 1000;
+    }
+
+    function updateFreshnessBadges() {
+      document.querySelectorAll('.fresh-new-pill').forEach(el => el.remove());
+
+      let hasFreshModel = false;
+      Object.values(LIVE_MODELS || {}).forEach(list => {
+        if (Array.isArray(list) && list.some(m => m.created && (Date.now() / 1000 - m.created) <= 48 * 3600)) {
+          hasFreshModel = true;
+        }
+      });
+
+      let hasFreshAgent = false;
+      ['antigravity', 'codex', 'claudecode', 'grok', 'deepseek', 'muse'].forEach(key => {
+        const list = LIVE_AGENT_RELEASES[key] || [];
+        if (list[0] && isWithin48Hours(list[0].date)) {
+          hasFreshAgent = true;
+          const jumpPill = document.querySelector(`.agent-jump-pill[href="#sec-agent-${key}"]`);
+          if (jumpPill && !jumpPill.querySelector('.fresh-new-pill')) {
+            jumpPill.insertAdjacentHTML('beforeend', '<span class="fresh-new-pill">NEW</span>');
+          }
+        }
+      });
+
+      const hasFreshRelease = NEW_RELEASES_TOOLS.some(t => isWithin48Hours(t.date));
+
+      const tabFlags = { models: hasFreshModel, agents: hasFreshAgent, releases: hasFreshRelease };
+      Object.entries(tabFlags).forEach(([layer, isFresh]) => {
+        if (isFresh) {
+          const btn = document.querySelector(`.jump-nav .nav-pill[data-layer="${layer}"]`);
+          if (btn && !btn.querySelector('.fresh-new-pill')) {
+            btn.insertAdjacentHTML('beforeend', '<span class="fresh-new-pill">NEW</span>');
+          }
+        }
+      });
+    }
+
+    function initGlobalSearch() {
+      const input = document.getElementById('global-search-input');
+      const clearBtn = document.getElementById('global-search-clear');
+      const resultsBox = document.getElementById('global-search-results');
+      if (!input || !resultsBox) return;
+
+      const closeResults = () => {
+        resultsBox.classList.remove('open');
+        resultsBox.innerHTML = '';
+      };
+
+      const runSearch = () => {
+        const q = input.value.trim().toLowerCase();
+        if (clearBtn) clearBtn.classList.toggle('visible', q.length > 0);
+        if (!q) {
+          closeResults();
+          return;
+        }
+
+        const hits = [];
+        // 1. Models
+        Object.entries(LIVE_MODELS || {}).forEach(([brand, list]) => {
+          (list || []).forEach(m => {
+            const hay = `${m.name || ''} ${m.id || ''} ${brand}`.toLowerCase();
+            if (hay.includes(q)) {
+              hits.push({
+                layer: 'models',
+                target: `#sec-${brand}`,
+                title: m.name || m.id,
+                badge: `${brand.toUpperCase()} · ${m.context || ''}`
+              });
+            }
+          });
+        });
+
+        // 2. Agents
+        ['antigravity', 'codex', 'claudecode', 'grok', 'deepseek', 'muse'].forEach(key => {
+          const meta = AGENTS_META[key];
+          (LIVE_AGENT_RELEASES[key] || []).forEach((rel, idx) => {
+            const hay = `${meta ? meta.name : key} ${rel.tag} ${rel.headline_en || ''} ${rel.headline_zh || ''}`.toLowerCase();
+            if (hay.includes(q)) {
+              hits.push({
+                layer: 'agents',
+                target: `#sec-agent-${key}`,
+                agentKey: key,
+                agentIdx: idx,
+                title: `${meta ? meta.name : key} · ${rel.tag}`,
+                badge: `Agent · ${rel.date}`
+              });
+            }
+          });
+        });
+
+        // 3. New Releases
+        NEW_RELEASES_TOOLS.forEach(t => {
+          const hay = `${t.brand} ${t.title_en} ${t.title_zh} ${t.tagline_en} ${t.tagline_zh}`.toLowerCase();
+          if (hay.includes(q)) {
+            hits.push({
+              layer: 'releases',
+              target: '#sec-new-releases',
+              title: currentLang === 'zh' ? t.title_zh : t.title_en,
+              badge: `${t.brand} · ${t.date}`
+            });
+          }
+        });
+
+        const top = hits.slice(0, 10);
+        if (!top.length) {
+          resultsBox.innerHTML = `<div style="padding:12px;color:#94a3b8;font-size:0.85rem;text-align:center;">${currentLang === 'zh' ? '未找到匹配结果' : 'No matching models, agents or tools found'}</div>`;
+        } else {
+          resultsBox.innerHTML = top.map((h, i) => `
+            <button type="button" class="search-result-item" data-hit="${i}">
+              <span>${escapeHtmlText(h.title)}</span>
+              <span class="search-result-meta">${escapeHtmlText(h.badge)}</span>
+            </button>
+          `).join('');
+          resultsBox.querySelectorAll('.search-result-item').forEach(btn => {
+            btn.addEventListener('click', () => {
+              const hit = top[parseInt(btn.getAttribute('data-hit'), 10)];
+              if (hit.agentKey !== undefined) {
+                agentSelectedRelIdx[hit.agentKey] = hit.agentIdx;
+                renderAgentSection(hit.agentKey);
+              }
+              switchLayer(hit.layer, hit.target);
+              closeResults();
+            });
+          });
+        }
+        resultsBox.classList.add('open');
+      };
+
+      input.addEventListener('input', runSearch);
+      if (clearBtn) {
+        clearBtn.addEventListener('click', () => {
+          input.value = '';
+          runSearch();
+          input.focus();
+        });
+      }
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('.global-search-wrap')) closeResults();
+      });
+    }
+
     /* DOM Ready Initialization */
 
     document.addEventListener('DOMContentLoaded', () => {
 
       // 0. Layer Switcher & Jump Nav Handler
+      initGlobalSearch();
 
       document.querySelectorAll('.jump-nav .nav-pill').forEach(link => {
 
