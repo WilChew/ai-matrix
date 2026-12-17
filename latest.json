@@ -1,5 +1,5 @@
 {
-  "dashboard_version": "v2.3.52",
+  "dashboard_version": "v2.3.53",
   "updated_at": "2026-12-17",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
@@ -28,16 +28,16 @@
     },
     "deepseek": {
       "brand_key": "deepseek",
-      "tag": "dsh-v0.3.0-rc.3",
-      "date": "2026.12.16",
-      "headline": "v0.3.0-rc.3",
+      "tag": "dsh-v0.3.0-rc.4",
+      "date": "2026.12.17",
+      "headline": "v0.3.0-rc.4",
       "bullets_en": [
         "中文 | English",
-        "<h3 id=\"cn-v0.3.0-rc.3\">新增功能</h3>",
-        "默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。 @Tuyixiang, @CreatixChu",
-        "优化自动电脑操作（CUA）投屏预览，并在界面中显示虚拟指针，呈现智能体操作移动轨迹和点击位置 @CreatixChu, @yudshj"
+        "<h3 id=\"cn-v0.3.0-rc.4\">体验优化</h3>",
+        "优化 Bash 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令。 @koalazf99",
+        "<h3 id=\"en-v0.3.0-rc.4\">Improvements</h3>"
       ],
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4",
       "source": "DeepSeek Harness"
     },
     "antigravity": {

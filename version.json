@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.52",
-  "title": "v2.3.52 - Automated Frontier Sync: OpenAI Codex CLI, Gemini App (2026.12.15)",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-17)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **OpenAI Codex CLI `rust-v0.179.0-alpha.5.1`** (2026.12.17): Release 0.179.0-alpha.5.1\n- **Gemini App (2026.12.15)**: Try computer use in the Gemini app for Mac at no charge\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.53",
+  "title": "v2.3.53 - Automated Frontier Sync: DeepSeek Harness",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-17)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **DeepSeek Harness `dsh-v0.3.0-rc.4`** (2026.12.17): v0.3.0-rc.4\n\n- **Author**: `Wil Chew@2026`"
 }
