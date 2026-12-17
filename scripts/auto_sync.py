@@ -15,6 +15,33 @@ import html as html_lib
 import datetime
 import urllib.request
 import urllib.error
+import urllib.parse
+
+_ZH_CACHE = {}
+
+def translate_to_zh(text):
+    """Lightweight English->Chinese translation via Google Translate GTX with safe fallback."""
+    if not text or not isinstance(text, str):
+        return text
+    if text in _ZH_CACHE:
+        return _ZH_CACHE[text]
+    # Skip if already contains CJK characters
+    if re.search(r'[\u4e00-\u9fff]', text):
+        return text
+    try:
+        q = urllib.parse.quote(text[:450])
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-CN&dt=t&q={q}"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=5) as resp:
+            if resp.status == 200:
+                arr = json.loads(resp.read().decode("utf-8"))
+                translated = "".join(seg[0] for seg in arr[0] if seg and seg[0]).strip()
+                if translated:
+                    _ZH_CACHE[text] = translated
+                    return translated
+    except Exception:
+        pass
+    return text
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.dirname(SCRIPT_DIR)
@@ -308,6 +335,7 @@ def _build_model_entry(brand, m):
         mod_zh, mod_en = "纯文本与推演", "Text & Reasoning"
 
     desc = (m.get("description") or f"{clean_name} frontier model via OpenRouter.").strip()[:320]
+    desc_zh = translate_to_zh(desc)
     created_ts = int(m.get("created") or 0)
     date_str = datetime.datetime.fromtimestamp(created_ts, tz=datetime.timezone.utc).strftime("%Y.%m.%d") if created_ts else datetime.datetime.now(datetime.timezone.utc).strftime("%Y.%m.%d")
 
@@ -327,7 +355,7 @@ def _build_model_entry(brand, m):
             "modality": modality,
             "description": desc,
             "description_en": desc,
-            "description_zh": desc,
+            "description_zh": desc_zh,
             "modality_zh": mod_zh,
             "modality_en": mod_en,
             "context_zh": ctx_zh,
@@ -410,12 +438,14 @@ def inject_agent_release_into_html(html, update):
     source = update["source"]
     url = update["url"]
     headline = update["headline"].replace('"', '\\"')
+    headline_zh = translate_to_zh(update["headline"]).replace('"', '\\"')
     bullets_en = update.get("bullets_en") or [
         "Official agent release detected via automated GitHub Actions cloud sync.",
         "Enhanced autonomous tool usage, execution workflows, and deep IDE synergy."
     ]
+    bullets_zh = [translate_to_zh(b) for b in bullets_en]
     bullets_en_json = ",\n".join(f'            "{b.replace(chr(34), chr(92)+chr(34))}"' for b in bullets_en)
-    bullets_zh_json = bullets_en_json
+    bullets_zh_json = ",\n".join(f'            "{b.replace(chr(34), chr(92)+chr(34))}"' for b in bullets_zh)
 
     snippet = f'''        {{
           id: "{brand}-{tag}",
@@ -423,7 +453,7 @@ def inject_agent_release_into_html(html, update):
           date: "{date_str}",
           source: "{source}",
           url: "{url}",
-          headline_zh: "{headline}",
+          headline_zh: "{headline_zh}",
           headline_en: "{headline}",
           bullets_zh: [
 {bullets_zh_json}
@@ -590,14 +620,100 @@ def generate_llms_txt(live_agents, today_str):
         f.write("\n".join(lines))
     print(f"✓ Generated {LLMS_TXT}")
 
-def generate_latest_json(live_agents, new_ver, today_str):
+def fetch_gemini_app_release():
+    """Fetch latest Gemini App release note from gemini.google/release-notes/."""
+    url = "https://gemini.google/release-notes/"
+    raw = fetch_text(url)
+    if not raw:
+        return None
+    clean = re.sub(r'<script[\s\S]*?</script>', ' ', raw)
+    clean = re.sub(r'<style[\s\S]*?</style>', ' ', clean)
+    clean = re.sub(r'<[^>]+>', '\n', clean)
+    lines = [html_lib.unescape(l.strip()) for l in clean.splitlines() if l.strip()]
+    for i, line in enumerate(lines):
+        if re.match(r'^202\d\.\d{2}\.\d{2}$', line):
+            date_str = line
+            title = lines[i + 1] if i + 1 < len(lines) else "Gemini App Update"
+            summary = ""
+            for j in range(i + 2, min(i + 8, len(lines))):
+                if lines[j] not in ("What:", "Why:") and len(lines[j]) > 30:
+                    summary = lines[j][:220]
+                    break
+            print(f"✓ Found Gemini App latest release note: {date_str}")
+            return {"date": date_str, "title": title[:100], "summary": summary or title}
+    return None
+
+def sync_new_releases_tools(html, apply_changes=True):
+    """Sync Gemini App release note into NEW_RELEASES_TOOLS if newer."""
+    gem_rel = fetch_gemini_app_release()
+    if not gem_rel:
+        return html, []
+    m = re.search(r'(id:\s*"gemini-cloud-updates"[\s\S]*?date:\s*")(\d{4}\.\d{2}\.\d{2})(")', html)
+    if not m:
+        return html, []
+    current_date = m.group(2)
+    if gem_rel["date"] <= current_date:
+        return html, []
+    print(f"🔥 NEW RELEASE NOTE DETECTED [Gemini App]: {gem_rel['date']} -> {gem_rel['title']}")
+    if apply_changes:
+        title_en = f"Gemini App · {gem_rel['title']}"[:90].replace('"', '\\"')
+        title_zh = translate_to_zh(title_en).replace('"', '\\"')
+        tag_en = gem_rel["summary"].replace('"', '\\"')
+        tag_zh = translate_to_zh(gem_rel["summary"]).replace('"', '\\"')
+        html = html[:m.start(2)] + gem_rel["date"] + html[m.end(2):]
+        html = re.sub(
+            r'(id:\s*"gemini-cloud-updates"[\s\S]*?title_en:\s*")[^"]*(")',
+            rf'\g<1>{title_en}\g<2>',
+            html,
+            count=1
+        )
+        html = re.sub(
+            r'(id:\s*"gemini-cloud-updates"[\s\S]*?title_zh:\s*")[^"]*(")',
+            rf'\g<1>{title_zh}\g<2>',
+            html,
+            count=1
+        )
+        html = re.sub(
+            r'(id:\s*"gemini-cloud-updates"[\s\S]*?tagline_en:\s*")[^"]*(")',
+            rf'\g<1>{tag_en}\g<2>',
+            html,
+            count=1
+        )
+        html = re.sub(
+            r'(id:\s*"gemini-cloud-updates"[\s\S]*?tagline_zh:\s*")[^"]*(")',
+            rf'\g<1>{tag_zh}\g<2>',
+            html,
+            count=1
+        )
+    return html, [{"name": f"Gemini App ({gem_rel['date']})", "title": gem_rel["title"]}]
+
+def generate_latest_json(live_agents, html_content, new_ver, today_str):
     """Generate public zero-auth latest.json API endpoint on GitHub Pages."""
+    latest_models = {}
+    m = re.search(r'const DEFAULT_LIVE_MODELS\s*=\s*(\{.*?\});', html_content)
+    if m:
+        try:
+            m_data = json.loads(m.group(1))
+            for brand, lst in m_data.items():
+                if isinstance(lst, list) and lst:
+                    top = lst[0]
+                    ts = int(top.get("created") or 0)
+                    d_str = datetime.datetime.fromtimestamp(ts, tz=datetime.timezone.utc).strftime("%Y.%m.%d") if ts else ""
+                    latest_models[brand] = {
+                        "id": top.get("id"),
+                        "name": top.get("name"),
+                        "date": d_str,
+                        "context": top.get("context")
+                    }
+        except Exception:
+            pass
     payload = {
         "dashboard_version": new_ver,
         "updated_at": today_str,
         "live_url": "https://wilchew.github.io/ai-matrix/",
         "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
-        "agents": live_agents
+        "agents": live_agents,
+        "models": latest_models
     }
     with open(LATEST_JSON, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, ensure_ascii=False)
@@ -614,9 +730,13 @@ def main():
         if os.path.exists(VERSION_JSON):
             with open(VERSION_JSON, "r", encoding="utf-8") as f:
                 cur_ver = json.load(f).get("version", cur_ver)
+        html_raw = ""
+        if os.path.exists(INDEX_HTML):
+            with open(INDEX_HTML, "r", encoding="utf-8") as f:
+                html_raw = f.read()
         generate_rss_feed(live_agents, cur_ver, today_str)
         generate_llms_txt(live_agents, today_str)
-        generate_latest_json(live_agents, cur_ver, today_str)
+        generate_latest_json(live_agents, html_raw, cur_ver, today_str)
         update_sitemap(today_str)
         update_readme_table(live_agents, today_str)
         return
@@ -649,16 +769,19 @@ def main():
     print(f"Fetched {len(frontier_models)} frontier models from OpenRouter catalog.")
     updated_html_models, new_model_updates = detect_and_inject_new_models(html, frontier_models, apply_changes=not dry_run)
 
-    has_updates = len(new_agent_updates) > 0 or len(new_model_updates) > 0 or force_sync
+    # 3. Check Gemini App release notes for New Release tab
+    updated_html_all, new_release_updates = sync_new_releases_tools(updated_html_models, apply_changes=not dry_run)
+
+    has_updates = len(new_agent_updates) > 0 or len(new_model_updates) > 0 or len(new_release_updates) > 0 or force_sync
 
     if not has_updates:
-        print("\n✨ All tracked models and agents are already at their latest releases. No changes needed.")
+        print("\n✨ All tracked models, agents, and tools are already at their latest releases. No changes needed.")
         if "GITHUB_OUTPUT" in os.environ:
             with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
                 f.write("has_updates=false\n")
         return
 
-    print(f"\n🚀 Proceeding with update: {len(new_agent_updates)} new agent releases, {len(new_model_updates)} new models found.")
+    print(f"\n🚀 Proceeding with update: {len(new_agent_updates)} new agent releases, {len(new_model_updates)} new models, {len(new_release_updates)} new tool updates found.")
 
     # Load current version
     current_ver = "v2.2.0"
@@ -669,7 +792,7 @@ def main():
 
     new_ver = bump_patch_version(current_ver)
     today_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
-    summary_parts = [u['source'] for u in new_agent_updates] + [m['name'] for m in new_model_updates]
+    summary_parts = [u['source'] for u in new_agent_updates] + [m['name'] for m in new_model_updates] + [r['name'] for r in new_release_updates]
     release_title = f"{new_ver} - Automated Frontier Sync: {', '.join(summary_parts[:4]) or 'Daily Pulse'}"
 
     # Generate release notes
@@ -683,7 +806,9 @@ def main():
         notes_lines.append(f"- **{u['source']} `{u['tag']}`** ({u['date']}): {u['headline']}")
     for m_upd in new_model_updates:
         notes_lines.append(f"- **Model `{m_upd['name']}`** (`{m_upd['id']}`, {m_upd['date']}): Auto-synced from OpenRouter catalog")
-    if not new_agent_updates and not new_model_updates:
+    for r_upd in new_release_updates:
+        notes_lines.append(f"- **{r_upd['name']}**: {r_upd['title']}")
+    if not new_agent_updates and not new_model_updates and not new_release_updates:
         notes_lines.append("- Routine daily frontier catalog synchronization and cache refresh.")
     notes_lines.append("")
     notes_lines.append("- **Author**: `Wil Chew@2026`")
@@ -697,7 +822,7 @@ def main():
         return
 
     # Update index.html
-    updated_html = updated_html_models
+    updated_html = updated_html_all
     for update in new_agent_updates:
         updated_html = inject_agent_release_into_html(updated_html, update)
     updated_html = bump_html_cache_keys(updated_html)
@@ -737,7 +862,7 @@ def main():
     # Update RSS feed, llms.txt, latest.json, sitemap, and README snapshot table
     generate_rss_feed(live_agents, new_ver, today_str)
     generate_llms_txt(live_agents, today_str)
-    generate_latest_json(live_agents, new_ver, today_str)
+    generate_latest_json(live_agents, updated_html, new_ver, today_str)
     update_sitemap(today_str)
     update_readme_table(live_agents, today_str)
 
