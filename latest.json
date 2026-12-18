@@ -1,5 +1,5 @@
 {
-  "dashboard_version": "v2.3.55",
+  "dashboard_version": "v2.3.56",
   "updated_at": "2026-12-18",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
@@ -20,16 +20,13 @@
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.179.0",
-      "date": "2026.12.17",
-      "headline": "Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)",
+      "tag": "rust-v0.180.0-alpha.5",
+      "date": "2026.12.18",
+      "headline": "Release 0.180.0-alpha.5",
       "bullets_en": [
-        "Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)",
-        "Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667)",
-        "Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)",
-        "Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294)"
+        "Release 0.180.0-alpha.5"
       ],
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
