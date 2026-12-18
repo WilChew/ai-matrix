@@ -1,5 +1,5 @@
 {
-  "dashboard_version": "v2.3.56",
+  "dashboard_version": "v2.3.57",
   "updated_at": "2026-12-18",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
@@ -20,13 +20,13 @@
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.180.0-alpha.5",
+      "tag": "rust-v0.180.0-alpha.7",
       "date": "2026.12.18",
-      "headline": "Release 0.180.0-alpha.5",
+      "headline": "Release 0.180.0-alpha.7",
       "bullets_en": [
-        "Release 0.180.0-alpha.5"
+        "Release 0.180.0-alpha.7"
       ],
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
@@ -66,9 +66,9 @@
   },
   "models": {
     "gemini": {
-      "id": "google/lyria-4",
-      "name": "Lyria 4",
-      "date": "2026.12.15",
+      "id": "google/gemini-helium",
+      "name": "Gemini Helium",
+      "date": "2026.12.18",
       "context": "1.0M"
     },
     "chatgpt": {
