@@ -1,32 +1,32 @@
 {
-  "dashboard_version": "v2.3.57",
+  "dashboard_version": "v2.3.58",
   "updated_at": "2026-12-18",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
     "claudecode": {
       "brand_key": "claudecode",
-      "tag": "v2.1.352",
-      "date": "2026.12.17",
-      "headline": "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. ",
+      "tag": "v2.1.353",
+      "date": "2026.12.18",
+      "headline": "Skills from MCP servers are now generally available",
       "bullets_en": [
-        "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull",
-        "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`",
-        "Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options",
-        "Added tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repositories"
+        "Skills from MCP servers are now generally available",
+        "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
+        "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt",
+        "Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them of"
       ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "source": "Claude Code"
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.180.0-alpha.7",
+      "tag": "rust-v0.180.0-alpha.8",
       "date": "2026.12.18",
-      "headline": "Release 0.180.0-alpha.7",
+      "headline": "Release 0.180.0-alpha.8",
       "bullets_en": [
-        "Release 0.180.0-alpha.7"
+        "Release 0.180.0-alpha.8"
       ],
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {

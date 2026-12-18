@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.58] - 2026-12-18
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-18)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **Claude Code `v2.1.353`** (2026.12.18): Skills from MCP servers are now generally available
+- **OpenAI Codex CLI `rust-v0.180.0-alpha.8`** (2026.12.18): Release 0.180.0-alpha.8
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.57] - 2026-12-18
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-18)

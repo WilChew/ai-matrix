@@ -7806,7 +7806,7 @@
 
 
 
-    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V50';
+    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V51';
 
     const RADAR_CHECKPOINT_KEY = 'RADAR_CHECKPOINT_KEY_V3';
 
@@ -7824,7 +7824,7 @@
 
     let brandSubFilters = { gemini: 'all', chatgpt: 'all', claude: 'all', qwen: 'all', mistral: 'all', deepseek: 'all', copilot: 'all', grok: 'all', muse: 'all', bytedance: 'all' };
 
-    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V47';
+    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V48';
 
     const AGENT_SYNC_CHECKPOINT_KEY = 'AGENT_SYNC_CHECKPOINT_V3';
 
@@ -9698,6 +9698,21 @@
       codex: [
 
         {
+          id: "codex-rust-v0.180.0-alpha.8",
+          tag: "rust-v0.180.0-alpha.8",
+          date: "2026.12.18",
+          source: "OpenAI Codex CLI",
+          url: "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+          headline_zh: "版本 0.180.0-alpha.8",
+          headline_en: "Release 0.180.0-alpha.8",
+          bullets_zh: [
+            "版本 0.180.0-alpha.8"
+          ],
+          bullets_en: [
+            "Release 0.180.0-alpha.8"
+          ]
+        },
+        {
           id: "codex-rust-v0.180.0-alpha.7",
           tag: "rust-v0.180.0-alpha.7",
           date: "2026.12.18",
@@ -10346,6 +10361,27 @@
 
       claudecode: [
 
+        {
+          id: "claudecode-v2.1.353",
+          tag: "v2.1.353",
+          date: "2026.12.18",
+          source: "Claude Code",
+          url: "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+          headline_zh: "MCP服务器的技能现在普遍可用",
+          headline_en: "Skills from MCP servers are now generally available",
+          bullets_zh: [
+            "MCP服务器的技能现在普遍可用",
+            "将“earlier_results”添加到“claude -p --output-format json”：当后台工作开始另一个回合时，先前回合的答案",
+            "添加了“ctrl+x d”以拒绝被阻止的站点或命令并继续下一个提示",
+            "在 Ghostty 和 kitty 中的全屏文字记录中添加了图像缩略图，第三方提供商除外；单击放大，或设置“CLAUDE_CODE_IMAGE_THUMBNAILS=0”将其关闭"
+          ],
+          bullets_en: [
+            "Skills from MCP servers are now generally available",
+            "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
+            "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt",
+            "Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them of"
+          ]
+        },
         {
           id: "claudecode-v2.1.352",
           tag: "v2.1.352",
