@@ -2,7 +2,7 @@
 
 > 24/7 automated intelligence dashboard tracking frontier AI models and autonomous AI agents.
 
-Last Updated: 2026-12-17
+Last Updated: 2026-12-18
 Live Dashboard: https://wilchew.github.io/ai-matrix/
 RSS Feed: https://wilchew.github.io/ai-matrix/feed.xml
 JSON API: https://wilchew.github.io/ai-matrix/latest.json
@@ -10,8 +10,8 @@ GitHub Repository: https://github.com/WilChew/ai-matrix
 
 ## Latest Tracked AI Agent Releases
 
-- **Antigravity Desktop**: `v2.41.2` (2026.12.15) — Fixes an issue that could cause unexpected sign-outs ([Source](https://antigravity.google/docs/changelog#rel-hub-2.41.2))
-- **OpenAI Codex CLI**: `rust-v0.179.0-alpha.5.2` (2026.12.17) — Release 0.179.0-alpha.5.2 ([Source](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2))
+- **Antigravity Desktop**: `v2.42.0` (2026.12.17) — Sectioned settings, browser picker Add to Chat, and image pinch zoom ([Source](https://antigravity.google/docs/changelog#rel-hub-2.42.0))
+- **OpenAI Codex CLI**: `rust-v0.179.0` (2026.12.17) — Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006) ([Source](https://github.com/openai/codex/releases/tag/rust-v0.179.0))
 - **Claude Code**: `v2.1.352` (2026.12.17) — Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch.  ([Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.352))
 - **Grok Bot (xAI Cloud Teammate)**: `v2026.12.16` (2026.12.16) — xAI Grok Platform & Agent Release Notes Update ([Source](https://docs.grok.com/developers/release-notes))
 - **DeepSeek Harness**: `dsh-v0.3.0-rc.4` (2026.12.17) — v0.3.0-rc.4 ([Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4))

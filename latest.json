@@ -1,6 +1,6 @@
 {
-  "dashboard_version": "v2.3.54",
-  "updated_at": "2026-12-17",
+  "dashboard_version": "v2.3.55",
+  "updated_at": "2026-12-18",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
@@ -20,13 +20,16 @@
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.179.0-alpha.5.2",
+      "tag": "rust-v0.179.0",
       "date": "2026.12.17",
-      "headline": "Release 0.179.0-alpha.5.2",
+      "headline": "Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)",
       "bullets_en": [
-        "Release 0.179.0-alpha.5.2"
+        "Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)",
+        "Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667)",
+        "Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)",
+        "Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294)"
       ],
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
@@ -45,14 +48,14 @@
     },
     "antigravity": {
       "brand_key": "antigravity",
-      "tag": "v2.41.2",
-      "date": "2026.12.15",
-      "headline": "Fixes an issue that could cause unexpected sign-outs",
+      "tag": "v2.42.0",
+      "date": "2026.12.17",
+      "headline": "Sectioned settings, browser picker Add to Chat, and image pinch zoom",
       "bullets_en": [
-        "Antigravity App 2.41.2 fixes an issue that could unexpectedly sign users out of active sessions.",
-        "Official changelog breakdown: 0 improvements and 1 fixes."
+        "This release adds sectioned settings organized into Preferences, Agent, and System, Add to Chat context from the built-in browser picker, trackpad pinch zoom on images, interactive in-chat automation cards, and sixteen new partner plugins in the Marketplace. It also improves Review Changes and conversation switching speed, hardens browser safety and enterprise permission policies, and includes 17 improvements and 21 fixes.",
+        "Official changelog breakdown: 17 improvements and 21 fixes."
       ],
-      "url": "https://antigravity.google/docs/changelog#rel-hub-2.41.2",
+      "url": "https://antigravity.google/docs/changelog#rel-hub-2.42.0",
       "source": "Antigravity Desktop"
     },
     "grok": {

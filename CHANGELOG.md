@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.55] - 2026-12-18
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-18)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **OpenAI Codex CLI `rust-v0.179.0`** (2026.12.17): Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)
+- **Antigravity Desktop `v2.42.0`** (2026.12.17): Sectioned settings, browser picker Add to Chat, and image pinch zoom
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.54] - 2026-12-17
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-17)

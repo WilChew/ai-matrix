@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.54",
-  "title": "v2.3.54 - Automated Frontier Sync: Claude Code, OpenAI Codex CLI, Grok Bot (xAI Cloud Teammate)",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-17)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.352`** (2026.12.17): Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. \n- **OpenAI Codex CLI `rust-v0.179.0-alpha.5.2`** (2026.12.17): Release 0.179.0-alpha.5.2\n- **Grok Bot (xAI Cloud Teammate) `v2026.12.16`** (2026.12.16): xAI Grok Platform & Agent Release Notes Update\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.55",
+  "title": "v2.3.55 - Automated Frontier Sync: OpenAI Codex CLI, Antigravity Desktop",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-18)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **OpenAI Codex CLI `rust-v0.179.0`** (2026.12.17): Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)\n- **Antigravity Desktop `v2.42.0`** (2026.12.17): Sectioned settings, browser picker Add to Chat, and image pinch zoom\n\n- **Author**: `Wil Chew@2026`"
 }
