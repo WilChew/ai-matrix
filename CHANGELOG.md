@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.60] - 2026-12-21
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-21)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **OpenAI Codex CLI `rust-v0.180.0-alpha.15`** (2026.12.21): Release 0.180.0-alpha.15
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.59] - 2026-12-21
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-21)
