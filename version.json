@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.60",
-  "title": "v2.3.60 - Automated Frontier Sync: OpenAI Codex CLI",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-21)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **OpenAI Codex CLI `rust-v0.180.0-alpha.15`** (2026.12.21): Release 0.180.0-alpha.15\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.61",
+  "title": "v2.3.61 - Automated Frontier Sync: OpenAI Codex CLI",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-21)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **OpenAI Codex CLI `rust-v0.180.0-alpha.18`** (2026.12.21): Release 0.180.0-alpha.18\n\n- **Author**: `Wil Chew@2026`"
 }
