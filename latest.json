@@ -1,29 +1,29 @@
 {
-  "dashboard_version": "v2.3.65",
+  "dashboard_version": "v2.3.66",
   "updated_at": "2026-12-22",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
     "claudecode": {
       "brand_key": "claudecode",
-      "tag": "v2.1.355",
+      "tag": "v2.1.356",
       "date": "2026.12.22",
       "headline": "Bug fixes and reliability improvements",
       "bullets_en": [
         "Bug fixes and reliability improvements"
       ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
       "source": "Claude Code"
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.180.0-alpha.27",
+      "tag": "rust-v0.181.0-alpha.1",
       "date": "2026.12.22",
-      "headline": "Release 0.180.0-alpha.27",
+      "headline": "Release 0.181.0-alpha.1",
       "bullets_en": [
-        "Release 0.180.0-alpha.27"
+        "Release 0.181.0-alpha.1"
       ],
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
