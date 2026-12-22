@@ -1,32 +1,29 @@
 {
-  "dashboard_version": "v2.3.62",
+  "dashboard_version": "v2.3.64",
   "updated_at": "2026-12-22",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
     "claudecode": {
       "brand_key": "claudecode",
-      "tag": "v2.1.354",
-      "date": "2026.12.21",
-      "headline": "Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 p",
+      "tag": "v2.1.355",
+      "date": "2026.12.22",
+      "headline": "Bug fixes and reliability improvements",
       "bullets_en": [
-        "Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
-        "Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
-        "Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use `/model claude-opus",
-        "Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over. Set it again with `/effort` or"
+        "Bug fixes and reliability improvements"
       ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
       "source": "Claude Code"
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.180.0-alpha.19",
-      "date": "2026.12.21",
-      "headline": "Release 0.180.0-alpha.19",
+      "tag": "rust-v0.180.0-alpha.24",
+      "date": "2026.12.22",
+      "headline": "Release 0.180.0-alpha.24",
       "bullets_en": [
-        "Release 0.180.0-alpha.19"
+        "Release 0.180.0-alpha.24"
       ],
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {

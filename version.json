@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.63",
-  "title": "v2.3.63 - Remove All Inaccurate Plan/Tier Badges & Improve CTA Contrast",
-  "release_notes": "### 🧹 Remove All Plan/Tier Labels (2026-12-22)\n\n- **Removed Inaccurate Plan/Pricing Badges**: Stripped all subscription plan & tier pills (`Plus`, `Pro`, `Ultra`, `Free`, `$20`, etc.) across Model chips, Model inspectors, Model detail modals, `Ultra` sub-filters, Agent headers/inspectors, and `New Release` footers.\n- **Improved Inspector CTA Contrast**: Styled `.insp-cta-btn` (`Official Lab Console ↗` / `Full Release Notes ↗`) with bright cyan-white text and border across all inspectors.\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.64",
+  "title": "v2.3.64 - Automated Frontier Sync: Claude Code, OpenAI Codex CLI",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-22)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.355`** (2026.12.22): Bug fixes and reliability improvements\n- **OpenAI Codex CLI `rust-v0.180.0-alpha.24`** (2026.12.22): Release 0.180.0-alpha.24\n\n- **Author**: `Wil Chew@2026`"
 }
