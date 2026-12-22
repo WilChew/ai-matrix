@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.63] - 2026-12-22
+
+### 🧹 Remove All Plan/Tier Labels (2026-12-22)
+
+- **Removed Inaccurate Plan/Pricing Badges**: Stripped all subscription plan & tier pills (`Plus`, `Pro`, `Ultra`, `Free`, `$20`, etc.) across Model chips, Model inspectors, Model detail modals, `Ultra` sub-filters, Agent headers/inspectors, and `New Release` footers.
+- **Improved Inspector CTA Contrast**: Styled `.insp-cta-btn` (`Official Lab Console ↗` / `Full Release Notes ↗`) with bright cyan-white text and border across all inspectors.
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.62] - 2026-12-22
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-22)
