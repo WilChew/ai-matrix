@@ -6297,6 +6297,36 @@
       margin-left: 4px;
       vertical-align: middle;
     }
+
+    /* Hide inaccurate plan/tier badges & improve inspector CTA contrast */
+    .chip-tier-pill,
+    .agent-plans-group,
+    .agent-pills-row,
+    .insp-tier-pill,
+    .insp-tier-desc-bar,
+    .modal-tier-badge,
+    .lineage-sub-btn[data-sub="ultra"] {
+      display: none !important;
+    }
+    .insp-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      color: #e0f2fe !important;
+      background: rgba(0, 229, 255, 0.12);
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.85rem;
+      transition: all 0.2s ease;
+    }
+    .insp-cta-btn:hover {
+      background: rgba(0, 229, 255, 0.24);
+      border-color: var(--neon-cyan);
+      color: #ffffff !important;
+    }
 </style>
 
 </head>
@@ -8538,8 +8568,6 @@
 
                 <span class="chip-date-tag">${dateTag}</span>
 
-                <span class="chip-tier-pill tier-${tierCode}">${tierText}</span>
-
               </div>
 
             </div>
@@ -8709,22 +8737,6 @@
         <div class="insp-top-bar">
 
           ${bannerHtml}
-
-          <div class="insp-tier-pill tier-${tierCode}">
-
-            <span>💳</span>
-
-            <span><strong>${fields.tierTitle}</strong></span>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="insp-tier-desc-bar">
-
-          <span>${fields.tierDesc}</span>
 
         </div>
 
@@ -11578,12 +11590,6 @@
 
           </div>
 
-          <div class="agent-pills-row" aria-label="${dict.lblAccessPlans}">
-
-            ${plansHtml}
-
-          </div>
-
         </div>
 
 
@@ -12211,7 +12217,9 @@
         const title = isZh ? item.title_zh : item.title_en;
         const tagline = isZh ? item.tagline_zh : item.tagline_en;
         const bullets = (isZh ? item.bullets_zh : item.bullets_en).slice(0, 2);
-        const tier = isZh ? item.tier_zh : item.tier_en;
+        const catTag = item.category === 'cloud'
+          ? (isZh ? '☁️ 云端平台更新' : '☁️ Cloud Update')
+          : (isZh ? '✨ 独立新工具' : '✨ New Tool');
         const cta = isZh ? '访问官网 ↗' : 'Explore Official ↗';
         const bulletsHtml = bullets.map(b => `<li>${escapeHtmlText(b)}</li>`).join('');
         return `
@@ -12227,7 +12235,7 @@
             <p class="release-tool-tagline">${escapeHtmlText(tagline)}</p>
             <ul class="release-tool-bullets">${bulletsHtml}</ul>
             <div class="release-tool-footer">
-              <span class="release-tool-tier">${escapeHtmlText(tier)}</span>
+              <span class="release-tool-tier">${catTag}</span>
               <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="insp-cta-btn" style="padding: 6px 14px; font-size: 0.8rem;">${cta}</a>
             </div>
           </article>
