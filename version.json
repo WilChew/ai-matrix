@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.61",
-  "title": "v2.3.61 - Automated Frontier Sync: OpenAI Codex CLI",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-21)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **OpenAI Codex CLI `rust-v0.180.0-alpha.18`** (2026.12.21): Release 0.180.0-alpha.18\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.62",
+  "title": "v2.3.62 - Automated Frontier Sync: Claude Code, OpenAI Codex CLI, GPT-6.2 Cyber, Claude Opus 5.6",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-22)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.354`** (2026.12.21): Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 p\n- **OpenAI Codex CLI `rust-v0.180.0-alpha.19`** (2026.12.21): Release 0.180.0-alpha.19\n- **Model `GPT-6.2 Cyber`** (`openai/gpt-6.2-cyber`, 2026.12.21): Auto-synced from OpenRouter catalog\n- **Model `Claude Opus 5.6`** (`anthropic/claude-opus-5.6`, 2026.12.21): Auto-synced from OpenRouter catalog\n- **Model `Claude Sonnet 5.6`** (`anthropic/claude-sonnet-5.6`, 2026.12.21): Auto-synced from OpenRouter catalog\n\n- **Author**: `Wil Chew@2026`"
 }

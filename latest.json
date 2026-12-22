@@ -1,32 +1,32 @@
 {
-  "dashboard_version": "v2.3.61",
-  "updated_at": "2026-12-21",
+  "dashboard_version": "v2.3.62",
+  "updated_at": "2026-12-22",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
     "claudecode": {
       "brand_key": "claudecode",
-      "tag": "v2.1.353",
-      "date": "2026.12.18",
-      "headline": "Skills from MCP servers are now generally available",
+      "tag": "v2.1.354",
+      "date": "2026.12.21",
+      "headline": "Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 p",
       "bullets_en": [
-        "Skills from MCP servers are now generally available",
-        "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
-        "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt",
-        "Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them of"
+        "Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+        "Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
+        "Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use `/model claude-opus",
+        "Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over. Set it again with `/effort` or"
       ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "source": "Claude Code"
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.180.0-alpha.18",
+      "tag": "rust-v0.180.0-alpha.19",
       "date": "2026.12.21",
-      "headline": "Release 0.180.0-alpha.18",
+      "headline": "Release 0.180.0-alpha.19",
       "bullets_en": [
-        "Release 0.180.0-alpha.18"
+        "Release 0.180.0-alpha.19"
       ],
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
@@ -72,15 +72,15 @@
       "context": "1.0M"
     },
     "chatgpt": {
-      "id": "openai/gpt-6.3-astra",
-      "name": "GPT-6.3 Astra",
-      "date": "2026.12.11",
+      "id": "openai/gpt-6.2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "date": "2026.12.21",
       "context": "1.1M"
     },
     "claude": {
-      "id": "anthropic/claude-fable-5.2",
-      "name": "Claude Fable 5.2",
-      "date": "2026.11.09",
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Claude Opus 5.6",
+      "date": "2026.12.21",
       "context": "1.0M"
     },
     "deepseek": {

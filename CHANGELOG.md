@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.62] - 2026-12-22
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-22)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **Claude Code `v2.1.354`** (2026.12.21): Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 p
+- **OpenAI Codex CLI `rust-v0.180.0-alpha.19`** (2026.12.21): Release 0.180.0-alpha.19
+- **Model `GPT-6.2 Cyber`** (`openai/gpt-6.2-cyber`, 2026.12.21): Auto-synced from OpenRouter catalog
+- **Model `Claude Opus 5.6`** (`anthropic/claude-opus-5.6`, 2026.12.21): Auto-synced from OpenRouter catalog
+- **Model `Claude Sonnet 5.6`** (`anthropic/claude-sonnet-5.6`, 2026.12.21): Auto-synced from OpenRouter catalog
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.61] - 2026-12-21
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-21)
