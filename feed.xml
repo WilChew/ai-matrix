@@ -5,41 +5,41 @@
     <link>https://wilchew.github.io/ai-matrix/</link>
     <atom:link href="https://wilchew.github.io/ai-matrix/feed.xml" rel="self" type="application/rss+xml"/>
     <description>24/7 automated tracking of Google Antigravity, OpenAI Codex, Claude Code, Grok Bot &amp; DeepSeek Harness.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 08:56:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:48:48 +0000</lastBuildDate>
     <item>
       <title>Claude Code v2.1.355 (2026.12.22)</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.355</link>
       <guid isPermaLink="false">claudecode-v2.1.355</guid>
       <description>Bug fixes and reliability improvements</description>
-      <pubDate>Tue, 22 Dec 2026 08:56:50 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 16:48:48 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAI Codex CLI rust-v0.180.0-alpha.24 (2026.12.22)</title>
-      <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24</link>
-      <guid isPermaLink="false">codex-rust-v0.180.0-alpha.24</guid>
-      <description>Release 0.180.0-alpha.24</description>
-      <pubDate>Tue, 22 Dec 2026 08:56:50 +0000</pubDate>
+      <title>OpenAI Codex CLI rust-v0.180.0-alpha.27 (2026.12.22)</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27</link>
+      <guid isPermaLink="false">codex-rust-v0.180.0-alpha.27</guid>
+      <description>Release 0.180.0-alpha.27</description>
+      <pubDate>Tue, 22 Dec 2026 16:48:48 +0000</pubDate>
     </item>
     <item>
       <title>DeepSeek Harness dsh-v0.3.0-rc.4 (2026.12.17)</title>
       <link>https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4</link>
       <guid isPermaLink="false">deepseek-dsh-v0.3.0-rc.4</guid>
       <description>v0.3.0-rc.4</description>
-      <pubDate>Tue, 22 Dec 2026 08:56:50 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 16:48:48 +0000</pubDate>
     </item>
     <item>
       <title>Antigravity Desktop v2.42.0 (2026.12.17)</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.42.0</link>
       <guid isPermaLink="false">antigravity-v2.42.0</guid>
       <description>Sectioned settings, browser picker Add to Chat, and image pinch zoom</description>
-      <pubDate>Tue, 22 Dec 2026 08:56:50 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 16:48:48 +0000</pubDate>
     </item>
     <item>
       <title>Grok Bot (xAI Cloud Teammate) v2026.12.16 (2026.12.16)</title>
       <link>https://docs.grok.com/developers/release-notes</link>
       <guid isPermaLink="false">grok-v2026.12.16</guid>
       <description>xAI Grok Platform &amp; Agent Release Notes Update</description>
-      <pubDate>Tue, 22 Dec 2026 08:56:50 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 16:48:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
