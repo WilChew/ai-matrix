@@ -1,18 +1,18 @@
 {
-  "dashboard_version": "v2.3.67",
+  "dashboard_version": "v2.3.68",
   "updated_at": "2026-12-23",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
     "claudecode": {
       "brand_key": "claudecode",
-      "tag": "v2.1.356",
-      "date": "2026.12.22",
+      "tag": "v2.1.357",
+      "date": "2026.12.23",
       "headline": "Bug fixes and reliability improvements",
       "bullets_en": [
         "Bug fixes and reliability improvements"
       ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
       "source": "Claude Code"
     },
     "codex": {
@@ -31,16 +31,16 @@
     },
     "deepseek": {
       "brand_key": "deepseek",
-      "tag": "dsh-v0.3.0-rc.4",
-      "date": "2026.12.17",
-      "headline": "v0.3.0-rc.4",
+      "tag": "dsh-v0.3.0-rc.5",
+      "date": "2026.12.23",
+      "headline": "v0.3.0-rc.5",
       "bullets_en": [
         "中文 | English",
-        "<h3 id=\"cn-v0.3.0-rc.4\">体验优化</h3>",
-        "优化 Bash 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令。 @koalazf99",
-        "<h3 id=\"en-v0.3.0-rc.4\">Improvements</h3>"
+        "<h3 id=\"cn-v0.3.0-rc.5\">体验优化</h3>",
+        "优化 pwsh 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令；同时优化前台命令超时转入后台时的状态显示 @mektpoy",
+        "<h3 id=\"en-v0.3.0-rc.5\">Improvements</h3>"
       ],
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5",
       "source": "DeepSeek Harness"
     },
     "antigravity": {

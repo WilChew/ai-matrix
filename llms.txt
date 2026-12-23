@@ -12,9 +12,9 @@ GitHub Repository: https://github.com/WilChew/ai-matrix
 
 - **Antigravity Desktop**: `v2.43.0` (2026.12.22) — Enhanced file viewer, custom themes, and Remote Agents on all personal plans ([Source](https://antigravity.google/docs/changelog#rel-hub-2.43.0))
 - **OpenAI Codex CLI**: `rust-v0.180.0` (2026.12.23) — Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--re ([Source](https://github.com/openai/codex/releases/tag/rust-v0.180.0))
-- **Claude Code**: `v2.1.356` (2026.12.22) — Bug fixes and reliability improvements ([Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.356))
+- **Claude Code**: `v2.1.357` (2026.12.23) — Bug fixes and reliability improvements ([Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.357))
 - **Grok Bot (xAI Cloud Teammate)**: `v2026.12.16` (2026.12.16) — xAI Grok Platform & Agent Release Notes Update ([Source](https://docs.grok.com/developers/release-notes))
-- **DeepSeek Harness**: `dsh-v0.3.0-rc.4` (2026.12.17) — v0.3.0-rc.4 ([Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4))
+- **DeepSeek Harness**: `dsh-v0.3.0-rc.5` (2026.12.23) — v0.3.0-rc.5 ([Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5))
 
 ## Tracked Frontier Model Families
 
