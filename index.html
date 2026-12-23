@@ -7836,7 +7836,7 @@
 
 
 
-    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V58';
+    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V59';
 
     const RADAR_CHECKPOINT_KEY = 'RADAR_CHECKPOINT_KEY_V3';
 
@@ -7854,7 +7854,7 @@
 
     let brandSubFilters = { gemini: 'all', chatgpt: 'all', claude: 'all', qwen: 'all', mistral: 'all', deepseek: 'all', copilot: 'all', grok: 'all', muse: 'all', bytedance: 'all' };
 
-    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V55';
+    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V56';
 
     const AGENT_SYNC_CHECKPOINT_KEY = 'AGENT_SYNC_CHECKPOINT_V3';
 
@@ -9347,6 +9347,23 @@
 
       antigravity: [
         {
+          id: "antigravity-v2.43.0",
+          tag: "v2.43.0",
+          date: "2026.12.22",
+          source: "Antigravity Desktop",
+          url: "https://antigravity.google/docs/changelog#rel-hub-2.43.0",
+          headline_zh: "所有个人计划中的增强型文件查看器、自定义主题和远程代理",
+          headline_en: "Enhanced file viewer, custom themes, and Remote Agents on all personal plans",
+          bullets_zh: [
+            "此版本添加了增强的文件查看器、自定义主题插件",
+            "官方变更日志细分：15 项改进和 4 项修复。"
+          ],
+          bullets_en: [
+            "This release adds an enhanced file viewer, custom theme plugins with",
+            "Official changelog breakdown: 15 improvements and 4 fixes."
+          ]
+        },
+        {
           id: "antigravity-v2.42.0",
           tag: "v2.42.0",
           date: "2026.12.17",
@@ -9709,6 +9726,27 @@
 
       codex: [
 
+        {
+          id: "codex-rust-v0.180.0",
+          tag: "rust-v0.180.0",
+          date: "2026.12.23",
+          source: "OpenAI Codex CLI",
+          url: "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+          headline_zh: "在“codex exec”和“codex review”中使用“--effort”设置推理工作量。本地运行还支持 `--verbosity` 和 `--re",
+          headline_en: "Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--re",
+          bullets_zh: [
+            "在“codex exec”和“codex review”中使用“--effort”设置推理工作量。本地运行还支持“--verbosity”和“--reasoning-summary”。 （#68370、#68374、#68378）",
+            "控制服务层、批准审阅者、网络搜索和直接从本地“codex exec”命令读取内存。 （#68914、#68935、#68944、#68947）",
+            "符合条件的“工作区写入”会话现在默认为自动批准审核，同时尊重明确的审核者选择和托管策略。 (#68884)",
+            "Codex 可以跟踪长时间运行的 MCP 任务来完成并在 TUI 和“codex exec”中显示实时进度。 （＃68372，＃68972）"
+          ],
+          bullets_en: [
+            "Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378)",
+            "Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947)",
+            "Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884)",
+            "Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972)"
+          ]
+        },
         {
           id: "codex-rust-v0.181.0-alpha.1",
           tag: "rust-v0.181.0-alpha.1",

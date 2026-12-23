@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.67] - 2026-12-23
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-23)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **OpenAI Codex CLI `rust-v0.180.0`** (2026.12.23): Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--re
+- **Antigravity Desktop `v2.43.0`** (2026.12.22): Enhanced file viewer, custom themes, and Remote Agents on all personal plans
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.66] - 2026-12-22
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-22)
