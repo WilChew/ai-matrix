@@ -5,41 +5,41 @@
     <link>https://wilchew.github.io/ai-matrix/</link>
     <atom:link href="https://wilchew.github.io/ai-matrix/feed.xml" rel="self" type="application/rss+xml"/>
     <description>24/7 automated tracking of Google Antigravity, OpenAI Codex, Claude Code, Grok Bot &amp; DeepSeek Harness.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 10:05:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:20:42 +0000</lastBuildDate>
     <item>
       <title>Claude Code v2.1.357 (2026.12.23)</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.357</link>
       <guid isPermaLink="false">claudecode-v2.1.357</guid>
       <description>Bug fixes and reliability improvements</description>
-      <pubDate>Wed, 23 Dec 2026 10:05:28 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 17:20:42 +0000</pubDate>
     </item>
     <item>
       <title>OpenAI Codex CLI rust-v0.180.0 (2026.12.23)</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0</link>
       <guid isPermaLink="false">codex-rust-v0.180.0</guid>
       <description>Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--re</description>
-      <pubDate>Wed, 23 Dec 2026 10:05:28 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 17:20:42 +0000</pubDate>
     </item>
     <item>
-      <title>DeepSeek Harness dsh-v0.3.0-rc.5 (2026.12.23)</title>
-      <link>https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5</link>
-      <guid isPermaLink="false">deepseek-dsh-v0.3.0-rc.5</guid>
-      <description>v0.3.0-rc.5</description>
-      <pubDate>Wed, 23 Dec 2026 10:05:28 +0000</pubDate>
+      <title>DeepSeek Harness dsh-v0.4.0-alpha.1 (2026.12.23)</title>
+      <link>https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1</link>
+      <guid isPermaLink="false">deepseek-dsh-v0.4.0-alpha.1</guid>
+      <description>v0.4.0-alpha.1</description>
+      <pubDate>Wed, 23 Dec 2026 17:20:42 +0000</pubDate>
     </item>
     <item>
       <title>Antigravity Desktop v2.43.0 (2026.12.22)</title>
       <link>https://antigravity.google/docs/changelog#rel-hub-2.43.0</link>
       <guid isPermaLink="false">antigravity-v2.43.0</guid>
       <description>Enhanced file viewer, custom themes, and Remote Agents on all personal plans</description>
-      <pubDate>Wed, 23 Dec 2026 10:05:28 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 17:20:42 +0000</pubDate>
     </item>
     <item>
       <title>Grok Bot (xAI Cloud Teammate) v2026.12.16 (2026.12.16)</title>
       <link>https://docs.grok.com/developers/release-notes</link>
       <guid isPermaLink="false">grok-v2026.12.16</guid>
       <description>xAI Grok Platform &amp; Agent Release Notes Update</description>
-      <pubDate>Wed, 23 Dec 2026 10:05:28 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 17:20:42 +0000</pubDate>
     </item>
   </channel>
 </rss>

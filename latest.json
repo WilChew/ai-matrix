@@ -1,5 +1,5 @@
 {
-  "dashboard_version": "v2.3.68",
+  "dashboard_version": "v2.3.69",
   "updated_at": "2026-12-23",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
@@ -31,16 +31,16 @@
     },
     "deepseek": {
       "brand_key": "deepseek",
-      "tag": "dsh-v0.3.0-rc.5",
+      "tag": "dsh-v0.4.0-alpha.1",
       "date": "2026.12.23",
-      "headline": "v0.3.0-rc.5",
+      "headline": "v0.4.0-alpha.1",
       "bullets_en": [
         "中文 | English",
-        "<h3 id=\"cn-v0.3.0-rc.5\">体验优化</h3>",
-        "优化 pwsh 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令；同时优化前台命令超时转入后台时的状态显示 @mektpoy",
-        "<h3 id=\"en-v0.3.0-rc.5\">Improvements</h3>"
+        "<h3 id=\"cn-v0.4.0-alpha.1\">新增功能</h3>",
+        "新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui",
+        "工作区支持配置多个本地目录。 @LegGasai"
       ],
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
       "source": "DeepSeek Harness"
     },
     "antigravity": {
