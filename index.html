@@ -7836,7 +7836,7 @@
 
 
 
-    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V62';
+    const MODELS_CACHE_KEY = 'DASHBOARD_LIVE_MODELS_V63';
 
     const RADAR_CHECKPOINT_KEY = 'RADAR_CHECKPOINT_KEY_V3';
 
@@ -7854,7 +7854,7 @@
 
     let brandSubFilters = { gemini: 'all', chatgpt: 'all', claude: 'all', qwen: 'all', mistral: 'all', deepseek: 'all', copilot: 'all', grok: 'all', muse: 'all', bytedance: 'all' };
 
-    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V59';
+    const AGENT_RELEASES_CACHE_KEY = 'DASHBOARD_AGENT_RELEASES_V60';
 
     const AGENT_SYNC_CHECKPOINT_KEY = 'AGENT_SYNC_CHECKPOINT_V3';
 
@@ -9347,6 +9347,23 @@
 
       antigravity: [
         {
+          id: "antigravity-v2.43.1",
+          tag: "v2.43.1",
+          date: "2026.12.24",
+          source: "Antigravity Desktop",
+          url: "https://antigravity.google/docs/changelog#rel-hub-2.43.1",
+          headline_zh: "恢复外观中的语言设置以返回登录用户。",
+          headline_en: "Restores the Language setting in Appearance for returning signed-in users.",
+          bullets_zh: [
+            "此版本修复了以下问题：返回登录的用户可能会错过“设置”>“外观”下的“语言”菜单，直到注销并重新登录为止。",
+            "官方变更日志细分：0 项改进和 1 项修复。"
+          ],
+          bullets_en: [
+            "This release fixes an issue where returning signed-in users could miss the Language menu under Settings > Appearance until signing out and back in.",
+            "Official changelog breakdown: 0 improvements and 1 fixes."
+          ]
+        },
+        {
           id: "antigravity-v2.43.0",
           tag: "v2.43.0",
           date: "2026.12.22",
@@ -9726,6 +9743,21 @@
 
       codex: [
 
+        {
+          id: "codex-rust-v0.181.0-alpha.15",
+          tag: "rust-v0.181.0-alpha.15",
+          date: "2026.12.24",
+          source: "OpenAI Codex CLI",
+          url: "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
+          headline_zh: "版本 0.181.0-alpha.15",
+          headline_en: "Release 0.181.0-alpha.15",
+          bullets_zh: [
+            "版本 0.181.0-alpha.15"
+          ],
+          bullets_en: [
+            "Release 0.181.0-alpha.15"
+          ]
+        },
         {
           id: "codex-rust-v0.181.0-alpha.14",
           tag: "rust-v0.181.0-alpha.14",
@@ -10531,6 +10563,21 @@
 
       claudecode: [
 
+        {
+          id: "claudecode-v2.1.358",
+          tag: "v2.1.358",
+          date: "2026.12.24",
+          source: "Claude Code",
+          url: "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+          headline_zh: "Windows：改进了自动模式，以检查 Git Bash 中未写出目标的“rm”，例如“cd out && rm -rf *”，i",
+          headline_en: "Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, i",
+          bullets_zh: [
+            "Windows：改进了自动模式，以检查 Git Bash 中未写出目标的“rm”，例如“cd out && rm -rf *”，而不是询问或拒绝"
+          ],
+          bullets_en: [
+            "Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing"
+          ]
+        },
         {
           id: "claudecode-v2.1.357",
           tag: "v2.1.357",

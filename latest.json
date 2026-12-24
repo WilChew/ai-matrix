@@ -1,29 +1,29 @@
 {
-  "dashboard_version": "v2.3.70",
+  "dashboard_version": "v2.3.71",
   "updated_at": "2026-12-24",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
     "claudecode": {
       "brand_key": "claudecode",
-      "tag": "v2.1.357",
-      "date": "2026.12.23",
-      "headline": "Bug fixes and reliability improvements",
+      "tag": "v2.1.358",
+      "date": "2026.12.24",
+      "headline": "Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, i",
       "bullets_en": [
-        "Bug fixes and reliability improvements"
+        "Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing"
       ],
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
       "source": "Claude Code"
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.181.0-alpha.14",
+      "tag": "rust-v0.181.0-alpha.15",
       "date": "2026.12.24",
-      "headline": "Release 0.181.0-alpha.14",
+      "headline": "Release 0.181.0-alpha.15",
       "bullets_en": [
-        "Release 0.181.0-alpha.14"
+        "Release 0.181.0-alpha.15"
       ],
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
@@ -42,14 +42,14 @@
     },
     "antigravity": {
       "brand_key": "antigravity",
-      "tag": "v2.43.0",
-      "date": "2026.12.22",
-      "headline": "Enhanced file viewer, custom themes, and Remote Agents on all personal plans",
+      "tag": "v2.43.1",
+      "date": "2026.12.24",
+      "headline": "Restores the Language setting in Appearance for returning signed-in users.",
       "bullets_en": [
-        "This release adds an enhanced file viewer, custom theme plugins with",
-        "Official changelog breakdown: 15 improvements and 4 fixes."
+        "This release fixes an issue where returning signed-in users could miss the Language menu under Settings > Appearance until signing out and back in.",
+        "Official changelog breakdown: 0 improvements and 1 fixes."
       ],
-      "url": "https://antigravity.google/docs/changelog#rel-hub-2.43.0",
+      "url": "https://antigravity.google/docs/changelog#rel-hub-2.43.1",
       "source": "Antigravity Desktop"
     },
     "grok": {

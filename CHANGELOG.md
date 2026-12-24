@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.71] - 2026-12-24
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-24)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **Claude Code `v2.1.358`** (2026.12.24): Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, i
+- **OpenAI Codex CLI `rust-v0.181.0-alpha.15`** (2026.12.24): Release 0.181.0-alpha.15
+- **Antigravity Desktop `v2.43.1`** (2026.12.24): Restores the Language setting in Appearance for returning signed-in users.
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.70] - 2026-12-24
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-24)
