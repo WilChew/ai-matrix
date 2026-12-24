@@ -1,5 +1,5 @@
 {
-  "version": "v2.3.71",
-  "title": "v2.3.71 - Automated Frontier Sync: Claude Code, OpenAI Codex CLI, Antigravity Desktop",
-  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-24)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **Claude Code `v2.1.358`** (2026.12.24): Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, i\n- **OpenAI Codex CLI `rust-v0.181.0-alpha.15`** (2026.12.24): Release 0.181.0-alpha.15\n- **Antigravity Desktop `v2.43.1`** (2026.12.24): Restores the Language setting in Appearance for returning signed-in users.\n\n- **Author**: `Wil Chew@2026`"
+  "version": "v2.3.72",
+  "title": "v2.3.72 - Automated Frontier Sync: OpenAI Codex CLI",
+  "release_notes": "### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-24)\n\nThis update was automatically discovered, verified, and released via GitHub Actions:\n\n- **OpenAI Codex CLI `rust-v0.181.0-alpha.18`** (2026.12.24): Release 0.181.0-alpha.18\n\n- **Author**: `Wil Chew@2026`"
 }
