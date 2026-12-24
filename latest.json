@@ -1,5 +1,5 @@
 {
-  "dashboard_version": "v2.3.72",
+  "dashboard_version": "v2.3.73",
   "updated_at": "2026-12-24",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
@@ -17,13 +17,13 @@
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.181.0-alpha.18",
+      "tag": "rust-v0.181.0-alpha.19",
       "date": "2026.12.24",
-      "headline": "Release 0.181.0-alpha.18",
+      "headline": "Release 0.181.0-alpha.19",
       "bullets_en": [
-        "Release 0.181.0-alpha.18"
+        "Release 0.181.0-alpha.19"
       ],
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
