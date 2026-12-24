@@ -2,7 +2,7 @@
 
 > 24/7 automated intelligence dashboard tracking frontier AI models and autonomous AI agents.
 
-Last Updated: 2026-12-23
+Last Updated: 2026-12-24
 Live Dashboard: https://wilchew.github.io/ai-matrix/
 RSS Feed: https://wilchew.github.io/ai-matrix/feed.xml
 JSON API: https://wilchew.github.io/ai-matrix/latest.json
@@ -11,7 +11,7 @@ GitHub Repository: https://github.com/WilChew/ai-matrix
 ## Latest Tracked AI Agent Releases
 
 - **Antigravity Desktop**: `v2.43.0` (2026.12.22) — Enhanced file viewer, custom themes, and Remote Agents on all personal plans ([Source](https://antigravity.google/docs/changelog#rel-hub-2.43.0))
-- **OpenAI Codex CLI**: `rust-v0.180.0` (2026.12.23) — Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--re ([Source](https://github.com/openai/codex/releases/tag/rust-v0.180.0))
+- **OpenAI Codex CLI**: `rust-v0.181.0-alpha.14` (2026.12.24) — Release 0.181.0-alpha.14 ([Source](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14))
 - **Claude Code**: `v2.1.357` (2026.12.23) — Bug fixes and reliability improvements ([Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.357))
 - **Grok Bot (xAI Cloud Teammate)**: `v2026.12.16` (2026.12.16) — xAI Grok Platform & Agent Release Notes Update ([Source](https://docs.grok.com/developers/release-notes))
 - **DeepSeek Harness**: `dsh-v0.4.0-alpha.1` (2026.12.23) — v0.4.0-alpha.1 ([Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1))
