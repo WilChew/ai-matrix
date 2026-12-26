@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [v2.3.76] - 2026-12-26
+
+### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-26)
+
+This update was automatically discovered, verified, and released via GitHub Actions:
+
+- **DeepSeek Harness `dsh-v0.4.0-rc.1`** (2026.12.26): v0.4.0-rc.1
+
+- **Author**: `Wil Chew@2026`
+
+---
+
 ## [v2.3.75] - 2026-12-26
 
 ### 🤖 Automated Frontier Intelligence & Agent Sync (2026-12-26)

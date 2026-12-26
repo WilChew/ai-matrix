@@ -1,5 +1,5 @@
 {
-  "dashboard_version": "v2.3.75",
+  "dashboard_version": "v2.3.76",
   "updated_at": "2026-12-26",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
@@ -28,16 +28,16 @@
     },
     "deepseek": {
       "brand_key": "deepseek",
-      "tag": "dsh-v0.4.0-alpha.2",
+      "tag": "dsh-v0.4.0-rc.1",
       "date": "2026.12.26",
-      "headline": "v0.4.0-alpha.2",
+      "headline": "v0.4.0-rc.1",
       "bullets_en": [
         "中文 | English",
-        "<h3 id=\"cn-v0.4.0-alpha.2\">新增功能</h3>",
-        "新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor",
-        "改善长会话界面在滚动、输入、输出、切换时的流畅度。 @imccyu"
+        "作为 0.4.0 系列的首个候选版本，本版本汇总了自 v0.3.0-rc.5 以来的主要用户和开发者相关变更。",
+        "<h3 id=\"cn-v0.4.0-rc.1\">新增功能</h3>",
+        "新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor"
       ],
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
       "source": "DeepSeek Harness"
     },
     "antigravity": {
