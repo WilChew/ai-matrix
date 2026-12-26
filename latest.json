@@ -1,6 +1,6 @@
 {
-  "dashboard_version": "v2.3.74",
-  "updated_at": "2026-12-25",
+  "dashboard_version": "v2.3.75",
+  "updated_at": "2026-12-26",
   "live_url": "https://wilchew.github.io/ai-matrix/",
   "rss_url": "https://wilchew.github.io/ai-matrix/feed.xml",
   "agents": {
@@ -17,27 +17,27 @@
     },
     "codex": {
       "brand_key": "codex",
-      "tag": "rust-v0.181.0-alpha.22",
-      "date": "2026.12.25",
-      "headline": "Release 0.181.0-alpha.22",
+      "tag": "rust-v0.181.0-alpha.23",
+      "date": "2026.12.26",
+      "headline": "Release 0.181.0-alpha.23",
       "bullets_en": [
-        "Release 0.181.0-alpha.22"
+        "Release 0.181.0-alpha.23"
       ],
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
       "source": "OpenAI Codex CLI"
     },
     "deepseek": {
       "brand_key": "deepseek",
-      "tag": "dsh-v0.4.0-alpha.1",
-      "date": "2026.12.23",
-      "headline": "v0.4.0-alpha.1",
+      "tag": "dsh-v0.4.0-alpha.2",
+      "date": "2026.12.26",
+      "headline": "v0.4.0-alpha.2",
       "bullets_en": [
         "中文 | English",
-        "<h3 id=\"cn-v0.4.0-alpha.1\">新增功能</h3>",
-        "新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui",
-        "工作区支持配置多个本地目录。 @LegGasai"
+        "<h3 id=\"cn-v0.4.0-alpha.2\">新增功能</h3>",
+        "新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor",
+        "改善长会话界面在滚动、输入、输出、切换时的流畅度。 @imccyu"
       ],
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2",
       "source": "DeepSeek Harness"
     },
     "antigravity": {
