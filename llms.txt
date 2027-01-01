@@ -14,7 +14,7 @@ GitHub Repository: https://github.com/WilChew/ai-matrix
 - **OpenAI Codex CLI**: `rust-v0.181.0-alpha.34` (2026.12.28) — Release 0.181.0-alpha.34 ([Source](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34))
 - **Claude Code**: `v2.1.358` (2026.12.24) — Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, i ([Source](https://github.com/anthropics/claude-code/releases/tag/v2.1.358))
 - **Grok Bot (xAI Cloud Teammate)**: `v2026.12.31` (2026.12.31) — xAI Grok Platform & Agent Release Notes Update ([Source](https://docs.grok.com/developers/release-notes))
-- **DeepSeek Harness**: `dsh-v0.4.1-alpha.1` (2026.12.29) — v0.4.1-alpha.1 ([Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1))
+- **DeepSeek Harness**: `dsh-v0.4.1-alpha.2` (2027.01.01) — v0.4.1-alpha.2 ([Source](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2))
 
 ## Tracked Frontier Model Families
 
